@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --color-primary: #f4ba4b;
+  --color-secondary: #b9d6c7;
+  --color-accent: #e48667;
+  --color-bg-light: #f2ead8;
+  --color-bg-dark: #102f2a;
+  --color-bg-muted: #d8e6d9;
+  --color-text-primary: #f7f0df;
+  --color-text-secondary: #bed0c3;
+  --color-text-muted: #7a9c8f;
+  --color-text-inverse: #153c35;
+  --color-success: #a7cf83;
+  --color-warning: #f4ba4b;
+  --color-error: #d97561;
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-bg-light: var(--color-bg-light);
+  --color-bg-dark: var(--color-bg-dark);
+  --color-bg-muted: var(--color-bg-muted);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-primary);
+}
+
+* { box-sizing: border-box; }
+
+.video-root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-bg-dark);
+  pointer-events: none;
+  user-select: none;
+}
+
+.video-noise {
+  position: absolute;
+  inset: 0;
+  opacity: .065;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+.video-wordmark {
+  position: absolute;
+  top: 5.8vmin;
+  left: 6vmin;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 1.6vmin;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 3.3vmin, 2.3rem);
+  font-weight: 700;
+  letter-spacing: -.06em;
+}
+
+.video-wordmark-mark {
+  width: 5.3vmin;
+  height: 5.3vmin;
+  min-width: 5.3vmin;
+  display: grid;
+  place-items: center;
+  border-radius: 1.7vmin 1.7vmin 1.7vmin .5vmin;
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  box-shadow: .8vmin .8vmin 0 rgba(0,0,0,.16);
+  transform: rotate(-5deg);
+}
+
+.video-wordmark-sub {
+  display: block;
+  margin-top: -.3vmin;
+  font-family: var(--font-mono);
+  font-size: clamp(.42rem, 1.1vmin, .72rem);
+  font-weight: 400;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.scene-shell {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.scene-safe {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  padding: 17vmin 6vmin 13vmin;
+}
+
+.scene-kicker {
+  font-family: var(--font-mono);
+  font-size: clamp(.54rem, 1.55vmin, .84rem);
+  line-height: 1.2;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.scene-title {
+  margin: 1.4vmin 0 0;
+  max-width: 88%;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 12vmin, 7.8rem);
+  line-height: .88;
+  letter-spacing: -.08em;
+  font-weight: 700;
+}
+
+.scene-copy {
+  max-width: 76%;
+  margin: 2.4vmin 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(.88rem, 2.7vmin, 1.55rem);
+  line-height: 1.35;
+}
+
+.hairline {
+  height: 1px;
+  background: currentColor;
+  transform-origin: left center;
+}
+
+.phone-frame {
+  position: relative;
+  overflow: hidden;
+  border: .35vmin solid rgba(247,240,223,.55);
+  border-radius: 5.2vmin;
+  background: #edf0dc;
+  box-shadow: 1.6vmin 2.4vmin 0 rgba(0,0,0,.18), 0 2.5vmin 8vmin rgba(0,0,0,.2);
+}
+
+.phone-frame::before {
+  content: '';
+  position: absolute;
+  z-index: 3;
+  top: 1.5vmin;
+  left: 50%;
+  width: 20%;
+  height: .8vmin;
+  border-radius: 99px;
+  background: #153c35;
+  transform: translateX(-50%);
+}
+
+.ui-label {
+  font-family: var(--font-mono);
+  font-size: clamp(.47rem, 1.2vmin, .7rem);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.ui-card {
+  border: 1px solid rgba(21,60,53,.12);
+  border-radius: 2.7vmin;
+  background: rgba(247,240,223,.78);
+  box-shadow: 0 1.3vmin 3vmin rgba(21,60,53,.1);
+}
+
+.scan-reticle {
+  position: absolute;
+  width: 56%;
+  aspect-ratio: 1;
+  border: .45vmin solid var(--color-primary);
+  border-radius: 2.5vmin;
+  box-shadow: 0 0 0 .35vmin rgba(244,186,75,.18);
+}
+
+.scan-reticle::after,
+.scan-reticle::before {
+  content: '';
+  position: absolute;
+  background: var(--color-primary);
+}
+
+.scan-reticle::before { width: 24%; height: .35vmin; top: 50%; left: -12%; }
+.scan-reticle::after { width: .35vmin; height: 24%; left: 50%; top: -12%; }
+
+.mini-dot {
+  width: 1vmin;
+  height: 1vmin;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 .7vmin rgba(244,186,75,.18);
+}
+
+.video-media-frame {
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  width: 100%;
+}
+
+.video-media-frame > :is(img, video) {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+.video-media-frame[data-media-fit='contain'] > :is(img, video) {
+  object-fit: contain;
+}
+
+.video-media-frame[data-media-position='top'] > :is(img, video) {
+  object-position: top;
+}
+
+.video-media-frame[data-media-position='right'] > :is(img, video) {
+  object-position: right;
+}
+
+.video-media-frame[data-media-position='bottom'] > :is(img, video) {
+  object-position: bottom;
+}
+
+.video-media-frame[data-media-position='left'] > :is(img, video) {
+  object-position: left;
+}

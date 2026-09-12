@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "9:16"
+previewPath = "/croplens-video/"
+title = "CropLens Product Video"
+description = "A vertical animated product story showing how CropLens helps Indian farmers scan crops, understand disease, check weather and prices, and get practical help offline."
+version = "1.0.0"
+id = "artifacts/croplens-video"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/croplens-video/" ]
+localPort = 20139
+
+[services.development]
+run = "pnpm --filter @workspace/croplens-video run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/croplens-video", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/croplens-video/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20139"
+BASE_PATH = "/croplens-video/"
