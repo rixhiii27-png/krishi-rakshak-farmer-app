@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "CropLens"
+description = "A mobile-first agriculture companion for Indian farmers with crop scanning, disease guidance, weather, market listings, news, voice help, languages, and offline crop information."
+version = "1.0.0"
+id = "artifacts/croplens"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26168
+
+[services.development]
+run = "pnpm --filter @workspace/croplens run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/croplens", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/croplens/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26168"
+BASE_PATH = "/"
