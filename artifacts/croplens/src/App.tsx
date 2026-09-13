@@ -44,11 +44,14 @@ import {
 } from 'lucide-react';
 import { Link, Route, Switch, useLocation, Router as WouterRouter } from 'wouter';
 import { ErrorBoundary } from '@/components/error-boundary';
+import { LocationCard } from '@/components/location-card';
+import { LocationProvider, useLocationService } from '@/components/location-context';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { copy, cropGuides, languages, marketListings, newsItems, type SupportedCopy } from '@/lib/croplens-data';
+import { marketService, demoFarmerListings, type BuyerRequest, type FarmerListing } from '@/lib/market-service';
+import { weatherService, type WeatherForecast } from '@/lib/weather-service';
 
-type Listing = (typeof marketListings)[number];
 type NoticeFn = (message: string) => void;
 
 const NoticeContext = createContext<NoticeFn>(() => undefined);
@@ -191,6 +194,7 @@ function Home({ language }: { language: SupportedCopy }) {
         </section>
         <section className="card card-padding">
           <div className="card-head"><div><span className="eyebrow">Nearby market</span><h2 className="card-title">{ui.market}</h2></div><ShoppingBasket size={21} color="hsl(var(--primary))" /></div>
+          <span className="source-label" style={{ display: 'inline-block', marginBottom: 4 }}>DEMO DATA • Hackathon prototype</span>
           <div className="data-row"><span className="data-label">Tur dal</span><span className="data-value">₹7,420</span></div>
           <div className="data-row"><span className="data-label">Paddy</span><span className="data-value">₹2,180</span></div>
           <Link href="/marketplace" className="ghost-button" style={{ marginTop: 12, width: '100%' }} data-testid="link-market-detail">Compare local listings <ChevronRight size={15} /></Link>
@@ -298,38 +302,128 @@ function CropInfoPage() {
 }
 
 function WeatherPage() {
+  const online = useOnlineStatus();
+  const { location } = useLocationService();
+  const [forecast, setForecast] = useState<WeatherForecast | null>(() =>
+    weatherService.getCached(),
+  );
+  const [loading, setLoading] = useState(false);
+  const [offlineCached, setOfflineCached] = useState(false);
+  const [error, setError] = useState('');
+  const [refreshKey, setRefreshKey] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    if (!location) {
+      setLoading(false);
+      setError('');
+      return () => {
+        cancelled = true;
+      };
+    }
+    const cached = weatherService.getCached();
+    if (!online) {
+      setForecast(cached);
+      setOfflineCached(Boolean(cached));
+      setLoading(false);
+      setError(cached ? '' : 'Internet is unavailable. Use your saved location and try again when connected.');
+      return () => {
+        cancelled = true;
+      };
+    }
+    setLoading(true);
+    setError('');
+    void weatherService
+      .getForecast(location.latitude, location.longitude)
+      .then((next) => {
+        if (cancelled) return;
+        weatherService.saveCached(next);
+        setForecast(next);
+        setOfflineCached(false);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setForecast(cached);
+        setOfflineCached(Boolean(cached));
+        setError(
+          cached
+            ? 'Live weather is temporarily unavailable. Showing your saved forecast.'
+            : 'We could not load the forecast. Please try again when internet is available.',
+        );
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [location, online, refreshKey]);
+
+  const today = forecast?.days[0];
+  const placeName = location
+    ? [location.placeName, location.district, location.state].filter(Boolean).join(', ')
+    : 'Choose your area';
+
   return (
     <Page>
-      <div className="page-header"><div><span className="eyebrow">Local forecast · Mandya, Karnataka</span><h1 className="page-title">Plan your work around the sky.</h1><p className="page-lede">A simple view of the next few days, so water and spray go on the right day.</p></div><button className="ghost-button header-action" onClick={() => window.location.reload()} data-testid="button-refresh-weather"><RotateCcw size={16} /> Refresh forecast</button></div>
-      <div className="grid-2"><section className="card weather-card" style={{ minHeight: 230 }}><div className="eyebrow" style={{ color: 'hsl(188 38% 28%)' }}>Now · 10:20 AM</div><div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 16 }}><CloudSun size={36} /><span style={{ fontSize: 16 }}>Partly cloudy</span></div><div className="weather-temp">29°</div><div style={{ fontSize: 13 }}>Feels like 31° · visibility clear</div><div className="forecast-grid" style={{ marginTop: 18 }}><div><span className="mono" style={{ fontSize: 11 }}>High</span><strong style={{ display: 'block', fontSize: 17 }}>31°</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Low</span><strong style={{ display: 'block', fontSize: 17 }}>23°</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Rain</span><strong style={{ display: 'block', fontSize: 17 }}>18%</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Wind</span><strong style={{ display: 'block', fontSize: 17 }}>11 km/h</strong></div></div></section>
-        <section className="card card-padding"><div className="card-head"><div><span className="eyebrow">Next 4 days</span><h2 className="card-title">Rain forecast</h2></div><CloudRain size={21} color="hsl(195 48% 43%)" /></div><div className="forecast-grid">{[['Tue','29°','18%'],['Wed','28°','42%'],['Thu','27°','64%'],['Fri','30°','21%']].map(([day, temp, rain]) => <div className="forecast-day" key={day}><strong>{day}</strong><span>{temp}</span><small>{rain} rain</small></div>)}</div><div className="info-block"><h3>Today’s farming note</h3><p>Good window for weeding and applying compost. If you need to spray, finish by 3 PM and avoid the rainy window tomorrow.</p></div></section>
-        <section className="card card-padding"><div className="card-head"><h2 className="section-title">At a glance</h2><Gauge size={21} color="hsl(var(--primary))" /></div><div className="data-row"><span className="data-label"><Thermometer size={17} />Temperature</span><strong className="data-value">29° C</strong></div><div className="data-row"><span className="data-label"><Droplets size={17} />Humidity</span><strong className="data-value">67%</strong></div><div className="data-row"><span className="data-label"><Wind size={17} />Wind</span><strong className="data-value">11 km/h SW</strong></div></section>
-        <section className="alert-card"><strong>Rain warning for Wednesday</strong><p>Move harvested produce under cover tonight. Delay pesticide spraying until the rain passes.</p><Link href="/crop-info" className="ghost-button" style={{ marginTop: 13 }} data-testid="link-weather-guides">Check crop guide <ArrowRight size={15} /></Link></section>
-      </div>
+      <div className="page-header"><div><span className="eyebrow">Live forecast · {placeName}</span><h1 className="page-title">Plan your work around the sky.</h1><p className="page-lede">Open-Meteo weather helps you choose the right day for water, spray and field work.</p></div><button className="ghost-button header-action" onClick={() => setRefreshKey((value) => value + 1)} disabled={loading} data-testid="button-refresh-weather"><RotateCcw size={16} className={loading ? 'spin' : ''} /> {loading ? 'Updating…' : 'Refresh forecast'}</button></div>
+      <LocationCard compact />
+      {error && <div className="alert-card" style={{ marginTop: 14 }}><strong>Weather update</strong><p>{error}</p></div>}
+      {!location ? <div className="empty-state card" style={{ marginTop: 14 }}><MapPin size={32} /><h2 className="card-title">Choose a location to see local weather</h2><p>Use live location or choose a village below. The same choice will be used on Markets.</p></div> : loading && !forecast ? <div className="grid-2" style={{ marginTop: 14 }}><div className="card card-padding skeleton" style={{ minHeight: 250 }} /><div className="card card-padding skeleton" style={{ minHeight: 250 }} /></div> : forecast && today ? <><div className="weather-update-note">{offlineCached ? `Offline — showing last available forecast from ${new Date(forecast.fetchedAt).toLocaleString('en-IN')}` : `Weather data updated: ${new Date(forecast.fetchedAt).toLocaleString('en-IN')}`}</div><div className="grid-2"><section className="card weather-card" style={{ minHeight: 250 }}><div className="eyebrow" style={{ color: 'hsl(188 38% 28%)' }}>Now · {forecast.current.condition}</div><div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 16 }}><CloudSun size={36} /><span style={{ fontSize: 16 }}>{forecast.current.condition}</span></div><div className="weather-temp">{Math.round(forecast.current.temperature)}°</div><div style={{ fontSize: 13 }}>Feels like {Math.round(forecast.current.feelsLike)}° · {forecast.current.humidity}% humidity</div><div className="forecast-grid" style={{ marginTop: 18 }}><div><span className="mono" style={{ fontSize: 11 }}>Rain</span><strong style={{ display: 'block', fontSize: 17 }}>{today.rainProbability}%</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Rainfall</span><strong style={{ display: 'block', fontSize: 17 }}>{today.rainfall.toFixed(1)} mm</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Wind</span><strong style={{ display: 'block', fontSize: 17 }}>{Math.round(forecast.current.windSpeed)} km/h</strong></div><div><span className="mono" style={{ fontSize: 11 }}>Now rain</span><strong style={{ display: 'block', fontSize: 17 }}>{forecast.current.precipitation.toFixed(1)} mm</strong></div></div></section><section className="card card-padding"><div className="card-head"><div><span className="eyebrow">Agriculture note</span><h2 className="card-title">{forecast.interpretation}</h2></div><CloudRain size={21} color="hsl(195 48% 43%)" /></div><div className="info-block"><h3>Use the forecast carefully</h3><p>Rain probability and rainfall are weather estimates. Check the field before deciding on irrigation or spraying.</p></div></section><section className="card card-padding"><div className="card-head"><h2 className="section-title">At a glance</h2><Gauge size={21} color="hsl(var(--primary))" /></div><div className="data-row"><span className="data-label"><Thermometer size={17} />Temperature</span><strong className="data-value">{Math.round(forecast.current.temperature)}° C</strong></div><div className="data-row"><span className="data-label"><Droplets size={17} />Humidity</span><strong className="data-value">{forecast.current.humidity}%</strong></div><div className="data-row"><span className="data-label"><Wind size={17} />Wind</span><strong className="data-value">{Math.round(forecast.current.windSpeed)} km/h</strong></div></section><section className="card card-padding"><div className="card-head"><div><span className="eyebrow">Today + 5 days</span><h2 className="card-title">Rain forecast</h2></div><CloudRain size={21} color="hsl(195 48% 43%)" /></div><div className="forecast-grid forecast-grid-six">{forecast.days.map((day) => <div className="forecast-day" key={day.date}><strong>{new Date(`${day.date}T12:00:00`).toLocaleDateString('en-IN', { weekday: 'short' })}</strong><span>{Math.round(day.maxTemperature)}°</span><small>{day.rainProbability}% rain</small><small>{day.minTemperature.toFixed(0)}° low</small></div>)}</div></section><section className="alert-card"><strong>{today.rainProbability >= 60 ? 'Rain likely soon' : 'Field planning note'}</strong><p>{today.rainProbability >= 60 ? 'Consider delaying irrigation and keep harvested produce covered.' : 'Good visibility for planning. Check soil moisture before irrigation.'}</p><Link href="/crop-info" className="ghost-button" style={{ marginTop: 13 }} data-testid="link-weather-guides">Check crop guide <ArrowRight size={15} /></Link></section></div></> : null}
     </Page>
   );
 }
 
 function MarketplacePage() {
   const notify = useNotice();
-  const [localListings, setLocalListings] = useStoredState<Listing[]>('croplens-market-listings', []);
+  const { location } = useLocationService();
+  const [section, setSection] = useState<'markets' | 'connections'>('markets');
+  const [localListings, setLocalListings] = useStoredState<FarmerListing[]>('croplens-farmer-listings', []);
+  const [requests, setRequests] = useStoredState<BuyerRequest[]>('croplens-buyer-requests', []);
   const [showForm, setShowForm] = useState(false);
   const [buyerView, setBuyerView] = useState(false);
-  const [form, setForm] = useState({ crop: '', quantity: '', price: '', location: 'Mandya, Karnataka' });
-  const listings = [...localListings, ...marketListings];
+  const [search, setSearch] = useState('');
+  const [cropFilter, setCropFilter] = useState('All crops');
+  const [radius, setRadius] = useState('50');
+  const [selectedMarketId, setSelectedMarketId] = useState('');
+  const [priceRows, setPriceRows] = useState<Awaited<ReturnType<typeof marketService.getMarketPrices>>['prices']>([]);
+  const [priceLoading, setPriceLoading] = useState(false);
+  const [form, setForm] = useState({ crop: '', quantity: '', expectedPrice: '', location: '', harvestDate: '', quality: '', contactPreference: 'Through CropLens' });
+  const crops = ['All crops', 'Paddy', 'Tomato', 'Tur dal', 'Cotton', 'Groundnut', 'Onion', 'Maize', 'Chilli'];
+  const nearbyMarkets = location ? marketService.getNearbyMarkets(location.latitude, location.longitude, { search, crop: cropFilter, radiusKm: Number(radius) || undefined }) : [];
+  const selectedMarket = nearbyMarkets.find((market) => market.marketId === selectedMarketId) ?? nearbyMarkets[0];
+  const listings = [...localListings, ...demoFarmerListings()];
+  useEffect(() => {
+    if (!form.location && location) {
+      setForm((current) => ({
+        ...current,
+        location: [location.placeName, location.district, location.state].filter(Boolean).join(', '),
+      }));
+    }
+  }, [form.location, location]);
   const createListing = (event: FormEvent) => {
     event.preventDefault();
-    if (!form.crop || !form.quantity || !form.price) { notify('Add crop, quantity and expected price.'); return; }
-    const item: Listing = { id: `local-${Date.now()}`, crop: form.crop, quantity: `${form.quantity} quintals`, price: `₹${form.price} / quintal`, location: form.location, seller: 'Your farm', fresh: 'Saved just now' };
-    setLocalListings([item, ...localListings]); setForm({ crop: '', quantity: '', price: '', location: 'Mandya, Karnataka' }); setShowForm(false); notify('Your crop is now visible to nearby buyers.');
+    if (!form.crop || !form.quantity || !form.expectedPrice || !form.location || !form.harvestDate || !form.quality) { notify('Add crop, quantity, price, location, harvest date and quality.'); return; }
+    const item: FarmerListing = { id: `local-${Date.now()}`, crop: form.crop, quantity: `${form.quantity} quintals`, expectedPrice: Number(form.expectedPrice), location: form.location, harvestDate: form.harvestDate, quality: form.quality, contactPreference: form.contactPreference, seller: 'Your farm', createdAt: Date.now() };
+    setLocalListings([item, ...localListings]); setForm({ crop: '', quantity: '', expectedPrice: '', location: location ? [location.placeName, location.district, location.state].filter(Boolean).join(', ') : '', harvestDate: '', quality: '', contactPreference: 'Through CropLens' }); setShowForm(false); notify('Your crop is now visible to nearby buyers.');
   };
+  const expressInterest = (listing: FarmerListing) => {
+    const request: BuyerRequest = { id: `request-${Date.now()}`, listingId: listing.id, buyerName: 'Demo city buyer', message: `Interested in your ${listing.crop}. Please reply through CropLens.`, createdAt: Date.now(), status: 'pending' };
+    setRequests([request, ...requests]); notify('Interest sent. The farmer will see a buyer request.');
+  };
+  useEffect(() => {
+    if (!location || !selectedMarket) { setPriceRows([]); return; }
+    let cancelled = false;
+    setPriceLoading(true);
+    void marketService.getMarketPrices({ latitude: location.latitude, longitude: location.longitude, crop: cropFilter, radiusKm: Number(radius) || 50 }).then((result) => { if (!cancelled) setPriceRows(result.prices); }).catch(() => { if (!cancelled) setPriceRows([]); }).finally(() => { if (!cancelled) setPriceLoading(false); });
+    return () => { cancelled = true; };
+  }, [cropFilter, location, radius, selectedMarketId, selectedMarket]);
   return (
     <Page>
-      <div className="page-header"><div><span className="eyebrow">Sell with a little more information</span><h1 className="page-title">{buyerView ? 'Find crops nearby.' : 'A fairer place to sell.'}</h1><p className="page-lede">{buyerView ? 'Browse farmer listings and connect directly. Prices are shared openly.' : 'See what farmers are offering, or add your own crop listing in under a minute.'}</p></div><div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><button className="ghost-button" onClick={() => setBuyerView(!buyerView)} data-testid="button-toggle-buyer-view"><Store size={16} /> {buyerView ? 'Farmer view' : 'Buyer view'}</button><button className="primary-button" onClick={() => setShowForm(true)} data-testid="button-create-listing"><Plus size={17} /> Add crop</button></div></div>
-      {showForm && <motion.form initial={{ opacity: 0, y: -5 }} animate={{ opacity: 1, y: 0 }} className="card card-padding" style={{ marginBottom: 16 }} onSubmit={createListing}><div className="card-head"><div><span className="eyebrow">New listing</span><h2 className="card-title">Tell buyers what you have</h2></div><button type="button" className="icon-button" onClick={() => setShowForm(false)} aria-label="Close listing form" data-testid="button-close-listing-form"><X size={18} /></button></div><div className="grid-2"><label><span className="field-label">Crop name</span><input className="text-input" value={form.crop} onChange={(event) => setForm({ ...form, crop: event.target.value })} placeholder="e.g. Paddy" data-testid="input-listing-crop" /></label><label><span className="field-label">Quantity (quintals)</span><input className="text-input" type="number" value={form.quantity} onChange={(event) => setForm({ ...form, quantity: event.target.value })} placeholder="e.g. 12" data-testid="input-listing-quantity" /></label><label><span className="field-label">Expected price per quintal</span><input className="text-input" type="number" value={form.price} onChange={(event) => setForm({ ...form, price: event.target.value })} placeholder="e.g. 2400" data-testid="input-listing-price" /></label><label><span className="field-label">Village or market</span><input className="text-input" value={form.location} onChange={(event) => setForm({ ...form, location: event.target.value })} data-testid="input-listing-location" /></label></div><button className="primary-button" type="submit" style={{ marginTop: 15 }} data-testid="button-publish-listing"><Save size={16} /> Publish listing</button></motion.form>}
-      <div className="filter-row"><button className="filter-chip active" data-testid="button-filter-all">All crops</button><button className="filter-chip" onClick={() => notify('Showing listings within 50 km.')} data-testid="button-filter-nearby"><MapPin size={13} style={{ verticalAlign: 'middle' }} /> Near me</button><button className="filter-chip" onClick={() => notify('Price comparison is updated when connected.')} data-testid="button-filter-price">Best price</button></div>
-      <div className="listing-grid">{listings.map((item) => <article className="card listing-card" key={item.id} data-testid={`card-listing-${item.id}`}><div className="listing-top"><div><span className="pill gold">{item.crop}</span><h2 className="listing-title" style={{ marginTop: 9 }}>{item.quantity}</h2><span className="listing-meta"><MapPin size={13} style={{ verticalAlign: 'middle' }} /> {item.location}</span></div><span className="listing-price">{item.price}</span></div><div className="listing-bottom"><span className="listing-meta">{item.seller} · {item.fresh}</span>{buyerView ? <button className="ghost-button" onClick={() => notify(`Connection request sent to ${item.seller}.`)} data-testid={`button-connect-${item.id}`}><Phone size={14} /> Connect</button> : item.id.startsWith('local-') ? <button className="ghost-button" onClick={() => { setLocalListings(localListings.filter((listing) => listing.id !== item.id)); notify('Listing removed.'); }} data-testid={`button-delete-${item.id}`}><Trash2 size={14} /> Remove</button> : <span className="pill">Open to buyers</span>}</div></article>)}</div>
-      <div className="card card-padding" style={{ marginTop: 14, display: 'flex', gap: 12, alignItems: 'flex-start' }}><ShieldCheck size={21} color="hsl(164 45% 34%)" /><div><strong style={{ fontFamily: 'var(--app-font-serif)', fontSize: 18 }}>A safer first conversation</strong><p className="muted" style={{ fontSize: 12, lineHeight: 1.5, margin: '5px 0 0' }}>CropLens only shares the details you choose. Meet in a public market and confirm the final rate before handing over produce.</p></div></div>
+      <div className="page-header"><div><span className="eyebrow">Local markets · farmer connections</span><h1 className="page-title">{section === 'markets' ? 'Find a fair place to sell.' : buyerView ? 'Find crops nearby.' : 'Sell your crop with confidence.'}</h1><p className="page-lede">{section === 'markets' ? 'Nearby mandis, local price discovery and your shared location in one place.' : buyerView ? 'Browse approximate village or market locations and express interest without exposing a farmer’s home.' : 'Create a farmer listing with the details a serious buyer needs.'}</p></div><div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><button className={`ghost-button ${section === 'markets' ? 'pill gold' : ''}`} onClick={() => setSection('markets')} data-testid="button-market-section"><Store size={16} /> Nearby markets</button><button className={`ghost-button ${section === 'connections' ? 'pill gold' : ''}`} onClick={() => setSection('connections')} data-testid="button-connection-section"><Phone size={16} /> Farmer ↔ buyer</button></div></div>
+      <LocationCard compact />
+      {section === 'markets' ? <><div className="filter-row market-filter-row"><label className="market-search"><Search size={15} /><input className="text-input" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search market or district" aria-label="Search markets" /></label><select className="select-input market-filter-select" value={cropFilter} onChange={(event) => setCropFilter(event.target.value)} aria-label="Filter markets by crop">{crops.map((crop) => <option key={crop}>{crop}</option>)}</select><select className="select-input market-filter-select" value={radius} onChange={(event) => setRadius(event.target.value)} aria-label="Filter markets by distance"><option value="25">Within 25 km</option><option value="50">Within 50 km</option><option value="100">Within 100 km</option><option value="500">Within 500 km</option></select></div>{!location ? <div className="empty-state card"><MapPin size={32} /><h2 className="card-title">Choose a location to sort nearby markets</h2><p>Use live location or select a village above. We will not show exact coordinates to buyers.</p></div> : <div className="market-layout"><section className="card card-padding"><div className="card-head"><div><span className="eyebrow">Sorted by Haversine distance</span><h2 className="card-title">Nearby Markets</h2></div><ShoppingBasket size={21} color="hsl(var(--primary))" /></div>{nearbyMarkets.length === 0 ? <div className="empty-state"><MapPin size={28} /><p>No markets match that search, crop or distance.</p></div> : <div className="market-list">{nearbyMarkets.map((market, index) => <article className={`market-row ${selectedMarket?.marketId === market.marketId ? 'selected' : ''}`} key={market.marketId}><div className="market-rank">{index + 1}</div><div className="market-row-main"><strong>{market.marketName}</strong><span>{market.distanceKm.toFixed(1)} km away</span><small>{market.district}, {market.state} · {market.crops.slice(0, 3).join(', ')}</small></div><button className="ghost-button" onClick={() => { setSelectedMarketId(market.marketId); notify(`Showing price discovery for ${market.marketName}.`); }} data-testid={`button-market-prices-${market.marketId}`}>View prices</button></article>)}</div>}</section><section className="card card-padding"><div className="card-head"><div><span className="eyebrow">{selectedMarket?.marketName ?? 'Select a market'}</span><h2 className="card-title">Market prices</h2></div><ShoppingBasket size={21} color="hsl(var(--primary))" /></div>{!selectedMarket ? <p className="muted">Select a nearby market to compare crop prices.</p> : priceLoading ? <div className="skeleton" style={{ minHeight: 150 }} /> : priceRows.length === 0 ? <p className="muted">No price rows available for this crop yet.</p> : <div className="price-list">{priceRows.map((price) => <article className="price-card" key={`${price.market}-${price.crop}`}><div className="price-card-head"><span className="pill gold">{price.crop}</span><span className="source-label">{price.sourceLabel}</span></div><strong>{price.market}</strong><div className="price-values"><span>Min ₹{price.minimumPrice.toLocaleString('en-IN')}</span><span>Modal ₹{price.modalPrice.toLocaleString('en-IN')}</span><span>Max ₹{price.maximumPrice.toLocaleString('en-IN')}</span></div><small>Updated {price.date} · {price.unit}</small></article>)}</div>}<p className="privacy-note">Live prices are only labelled live when a Government market data endpoint is configured. Otherwise this card is clearly marked demo data.</p></section></div>}</> : <><div className="mode-switch"><button className={`filter-chip ${!buyerView ? 'active' : ''}`} onClick={() => setBuyerView(false)} data-testid="button-farmer-mode">Farmer mode</button><button className={`filter-chip ${buyerView ? 'active' : ''}`} onClick={() => setBuyerView(true)} data-testid="button-buyer-mode">Buyer mode</button>{!buyerView && <button className="primary-button" onClick={() => { setShowForm(true); setSection('connections'); }} data-testid="button-sell-crop"><Plus size={17} /> Sell my crop</button>}</div>{!buyerView && showForm && <motion.form initial={{ opacity: 0, y: -5 }} animate={{ opacity: 1, y: 0 }} className="card card-padding" style={{ marginBottom: 16 }} onSubmit={createListing}><div className="card-head"><div><span className="eyebrow">Farmer mode</span><h2 className="card-title">Tell city buyers what you have</h2></div><button type="button" className="icon-button" onClick={() => setShowForm(false)} aria-label="Close listing form" data-testid="button-close-listing-form"><X size={18} /></button></div><div className="grid-2"><label><span className="field-label">Crop</span><input className="text-input" value={form.crop} onChange={(event) => setForm({ ...form, crop: event.target.value })} placeholder="e.g. Tomato" data-testid="input-listing-crop" /></label><label><span className="field-label">Quantity (quintals)</span><input className="text-input" type="number" value={form.quantity} onChange={(event) => setForm({ ...form, quantity: event.target.value })} placeholder="e.g. 12" data-testid="input-listing-quantity" /></label><label><span className="field-label">Expected price per quintal</span><input className="text-input" type="number" value={form.expectedPrice} onChange={(event) => setForm({ ...form, expectedPrice: event.target.value })} placeholder="e.g. 2400" data-testid="input-listing-price" /></label><label><span className="field-label">Village or market area</span><input className="text-input" value={form.location} onChange={(event) => setForm({ ...form, location: event.target.value })} placeholder="Approximate village or market" data-testid="input-listing-location" /></label><label><span className="field-label">Harvest date</span><input className="text-input" value={form.harvestDate} onChange={(event) => setForm({ ...form, harvestDate: event.target.value })} placeholder="e.g. 15 July" data-testid="input-listing-harvest-date" /></label><label><span className="field-label">Quality / grade</span><input className="text-input" value={form.quality} onChange={(event) => setForm({ ...form, quality: event.target.value })} placeholder="e.g. Grade A" data-testid="input-listing-quality" /></label><label><span className="field-label">Contact preference</span><select className="select-input" value={form.contactPreference} onChange={(event) => setForm({ ...form, contactPreference: event.target.value })}><option>Through CropLens</option><option>Phone after acceptance</option><option>Market meeting</option></select></label></div><p className="privacy-note">Use a village or market area, not your exact home location.</p><button className="primary-button" type="submit" style={{ marginTop: 15 }} data-testid="button-publish-listing"><Save size={16} /> Publish listing</button></motion.form>}{buyerView ? <div className="listing-grid">{listings.map((item) => <article className="card listing-card" key={item.id} data-testid={`card-listing-${item.id}`}><div className="listing-top"><div><span className="pill gold">{item.crop}</span><h2 className="listing-title" style={{ marginTop: 9 }}>{item.quantity}</h2><span className="listing-meta"><MapPin size={13} style={{ verticalAlign: 'middle' }} /> {item.location}</span></div><span className="listing-price">₹{item.expectedPrice.toLocaleString('en-IN')} / qtl</span></div><div className="listing-detail-grid"><span>Harvest <strong>{item.harvestDate}</strong></span><span>Quality <strong>{item.quality}</strong></span></div><div className="listing-bottom"><span className="listing-meta">{item.seller}{item.isDemo ? ' · demo listing' : ''}</span><button className="ghost-button" onClick={() => expressInterest(item)} data-testid={`button-connect-${item.id}`}><Phone size={14} /> Express Interest</button></div></article>)}</div> : <><div className="listing-grid">{localListings.map((item) => <article className="card listing-card" key={item.id}><div className="listing-top"><div><span className="pill gold">{item.crop}</span><h2 className="listing-title" style={{ marginTop: 9 }}>{item.quantity}</h2><span className="listing-meta"><MapPin size={13} style={{ verticalAlign: 'middle' }} /> {item.location}</span></div><span className="listing-price">₹{item.expectedPrice.toLocaleString('en-IN')} / qtl</span></div><div className="listing-detail-grid"><span>Harvest <strong>{item.harvestDate}</strong></span><span>Quality <strong>{item.quality}</strong></span></div><div className="listing-bottom"><span className="listing-meta">Your farm</span><button className="ghost-button" onClick={() => setLocalListings(localListings.filter((listing) => listing.id !== item.id))} data-testid={`button-delete-${item.id}`}><Trash2 size={14} /> Remove</button></div></article>)}</div><section className="card card-padding" style={{ marginTop: 14 }}><div className="card-head"><div><span className="eyebrow">Simulated buyer requests</span><h2 className="card-title">Requests to review</h2></div><Phone size={21} color="hsl(var(--primary))" /></div>{requests.length === 0 ? <p className="muted">When a buyer expresses interest, the request will appear here.</p> : <div className="request-list">{requests.map((request) => <article className="request-row" key={request.id}><div><strong>{request.buyerName}</strong><p>{request.message}</p><small>{request.status}</small></div>{request.status === 'pending' && <div style={{ display: 'flex', gap: 7 }}><button className="secondary-button" onClick={() => setRequests(requests.map((item) => item.id === request.id ? { ...item, status: 'accepted' } : item))}>Accept</button><button className="ghost-button" onClick={() => setRequests(requests.map((item) => item.id === request.id ? { ...item, status: 'rejected' } : item))}>Reject</button></div>}</article>)}</div>}</section></>}</>}
+      <div className="card card-padding" style={{ marginTop: 14, display: 'flex', gap: 12, alignItems: 'flex-start' }}><ShieldCheck size={21} color="hsl(164 45% 34%)" /><div><strong style={{ fontFamily: 'var(--app-font-serif)', fontSize: 18 }}>A safer first conversation</strong><p className="muted" style={{ fontSize: 12, lineHeight: 1.5, margin: '5px 0 0' }}>CropLens uses approximate village or market locations. Exact home coordinates are never included in public listings. Meet in a public market and confirm the final rate before handing over produce.</p></div></div>
     </Page>
   );
 }
@@ -418,7 +512,7 @@ function App() {
     return () => window.clearTimeout(timer);
   }, [notice]);
   const value = useMemo(() => ({ language, setLanguage }), [language, setLanguage]);
-  return <QueryClientlessProviders><NoticeContext.Provider value={setNotice}><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}><RoutedErrorBoundary><RouterContent language={value.language} setLanguage={value.setLanguage} /></RoutedErrorBoundary></WouterRouter><AnimatePresence>{notice && <motion.div className="toast-note" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 10 }} data-testid="status-notice">{notice}</motion.div>}</AnimatePresence></NoticeContext.Provider></QueryClientlessProviders>;
+  return <QueryClientlessProviders><NoticeContext.Provider value={setNotice}><LocationProvider><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}><RoutedErrorBoundary><RouterContent language={value.language} setLanguage={value.setLanguage} /></RoutedErrorBoundary></WouterRouter></LocationProvider><AnimatePresence>{notice && <motion.div className="toast-note" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 10 }} data-testid="status-notice">{notice}</motion.div>}</AnimatePresence></NoticeContext.Provider></QueryClientlessProviders>;
 }
 
 function QueryClientlessProviders({ children }: { children: ReactNode }) {
