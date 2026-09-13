@@ -1,0 +1,11 @@
+{
+  "name": "Krishi Rakshak - CropLens",
+  "description": "Smart crop advisory, disease scanning, weather forecasts, and marketplace for farmers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
