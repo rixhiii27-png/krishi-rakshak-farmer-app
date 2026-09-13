@@ -1,5 +1,6 @@
 import { MapPin, RefreshCw } from 'lucide-react';
 import { useLocationService } from '@/components/location-context';
+import { useI18n } from '@/components/i18n-context';
 import { manualLocations } from '@/lib/location-service';
 
 function formatTime(timestamp: number) {
@@ -10,6 +11,7 @@ function formatTime(timestamp: number) {
 }
 
 export function LocationCard({ compact = false }: { compact?: boolean }) {
+  const { t } = useI18n();
   const {
     location,
     status,
@@ -27,9 +29,9 @@ export function LocationCard({ compact = false }: { compact?: boolean }) {
     <section className={`location-card ${compact ? 'location-card-compact' : ''}`}>
       <div className="location-card-top">
         <div>
-          <span className="eyebrow">Shared location</span>
+          <span className="eyebrow">{t('location.shared')}</span>
           <h2 className="card-title">
-            <MapPin size={18} aria-hidden="true" /> {placeLine}
+            <MapPin size={18} aria-hidden="true" /> {location ? placeLine : t('location.none')}
           </h2>
         </div>
         <button
@@ -40,7 +42,7 @@ export function LocationCard({ compact = false }: { compact?: boolean }) {
           data-testid="button-refresh-location"
         >
           <RefreshCw size={15} className={status === 'requesting' ? 'spin' : ''} />
-          {status === 'requesting' ? 'Finding…' : location ? 'Refresh location' : '📍 Use my live location'}
+          {status === 'requesting' ? t('location.finding') : location ? t('location.refresh') : t('location.useLive')}
         </button>
       </div>
       {location?.source === 'live' && (
@@ -55,18 +57,18 @@ export function LocationCard({ compact = false }: { compact?: boolean }) {
       )}
       {location?.source === 'manual' && (
         <p className="location-technical">
-          Approximate village/market area · selected {formatTime(location.timestamp)}
+          {t('location.approximate')} · {t('location.updated')} {formatTime(location.timestamp)}
         </p>
       )}
       {!location && (
         <p className="muted location-help">
-          Allow one location lookup to power weather and nearby market information.
+          {t('location.allow')}
         </p>
       )}
       {message && <p className="location-message">{message}</p>}
       <div className="location-manual">
         <label className="field-label" htmlFor="manual-location">
-          {location ? 'Change village or city' : 'Choose your village or city manually'}
+          {location ? t('location.change') : t('location.choose')}
         </label>
         <select
           id="manual-location"
@@ -79,7 +81,7 @@ export function LocationCard({ compact = false }: { compact?: boolean }) {
             if (selected) selectManualLocation(selected);
           }}
         >
-          <option value="">Select a saved area</option>
+          <option value="">{t('location.selectArea')}</option>
           {manualLocations.map((item) => (
             <option key={item.placeName} value={item.placeName}>
               {item.placeName}, {item.district}, {item.state}
@@ -88,8 +90,7 @@ export function LocationCard({ compact = false }: { compact?: boolean }) {
         </select>
       </div>
       <p className="privacy-note">
-        Your location is used to provide local weather and nearby market information.
-        Exact location is not displayed publicly.
+        {t('location.privacy')}
       </p>
     </section>
   );
