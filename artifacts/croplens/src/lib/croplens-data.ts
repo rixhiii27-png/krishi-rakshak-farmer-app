@@ -1,51 +1,103 @@
-export type Language = {
-  code: string;
-  native: string;
-  english: string;
-  available: boolean;
-};
+import { PLANT_DATABASE, type PlantRecord } from './plant-database';
+import { searchPlantDatabase } from './plant-search';
 
-export const languages: Language[] = [
-  { code: 'en', native: 'English', english: 'English', available: true },
-  { code: 'hi', native: 'हिन्दी', english: 'Hindi', available: true },
-  { code: 'kn', native: 'ಕನ್ನಡ', english: 'Kannada', available: true },
-  { code: 'as', native: 'অসমীয়া', english: 'Assamese', available: false },
-  { code: 'bn', native: 'বাংলা', english: 'Bengali', available: false },
-  { code: 'brx', native: 'बड़ो', english: 'Bodo', available: false },
-  { code: 'doi', native: 'डोगरी', english: 'Dogri', available: false },
-  { code: 'gu', native: 'ગુજરાતી', english: 'Gujarati', available: false },
-  { code: 'kok', native: 'कोंकणी', english: 'Konkani', available: false },
-  { code: 'mai', native: 'मैथिली', english: 'Maithili', available: false },
-  { code: 'ml', native: 'മലയാളം', english: 'Malayalam', available: false },
-  { code: 'mni', native: 'মৈতৈলোন্', english: 'Manipuri', available: false },
-  { code: 'mr', native: 'मराठी', english: 'Marathi', available: false },
-  { code: 'ne', native: 'नेपाली', english: 'Nepali', available: false },
-  { code: 'or', native: 'ଓଡ଼ିଆ', english: 'Odia', available: false },
-  { code: 'pa', native: 'ਪੰਜਾਬੀ', english: 'Punjabi', available: false },
-  { code: 'sa', native: 'संस्कृतम्', english: 'Sanskrit', available: false },
-  { code: 'sat', native: 'ᱥᱟᱱᱛᱟᱲᱤ', english: 'Santali', available: false },
-  { code: 'sd', native: 'سنڌي', english: 'Sindhi', available: false },
-  { code: 'ta', native: 'தமிழ்', english: 'Tamil', available: false },
-  { code: 'te', native: 'తెలుగు', english: 'Telugu', available: false },
-  { code: 'ur', native: 'اُردُو', english: 'Urdu', available: false },
-];
+import { languageOptions, type LanguageOption } from './i18n';
 
-export const cropGuides = [
-  { id: 'rice', name: 'Rice', local: 'Paddy', season: 'Kharif', water: 'High', soil: 'Clay loam', icon: 'grain' },
-  { id: 'cotton', name: 'Cotton', local: 'Kapās', season: 'Kharif', water: 'Medium', soil: 'Black soil', icon: 'plant' },
-  { id: 'tomato', name: 'Tomato', local: 'Tamatar', season: 'All year', water: 'Medium', soil: 'Sandy loam', icon: 'tomato' },
-  { id: 'wheat', name: 'Wheat', local: 'Gehun', season: 'Rabi', water: 'Medium', soil: 'Loam', icon: 'sprout' },
-  { id: 'maize', name: 'Maize', local: 'Makka', season: 'Kharif', water: 'Medium', soil: 'Well-drained', icon: 'grain' },
-  { id: 'sugarcane', name: 'Sugarcane', local: 'Ganna', season: 'Annual', water: 'High', soil: 'Loam', icon: 'plant' },
-  { id: 'chilli', name: 'Chilli', local: 'Mirchi', season: 'Kharif', water: 'Low', soil: 'Sandy loam', icon: 'leaf' },
-  { id: 'groundnut', name: 'Groundnut', local: 'Moongphali', season: 'Kharif', water: 'Low', soil: 'Sandy soil', icon: 'seed' },
-];
+export type Language = LanguageOption;
+
+export const languages: Language[] = languageOptions;
+
+export interface DetailedCropKnowledge {
+  id: string;
+  name: string;
+  scientificName: string;
+  family: string;
+  category: string;
+  local: string;
+  regionalNames: Record<string, string | undefined>;
+  season: string;
+  climate: string;
+  soil: string;
+  preferredPh: string;
+  temperature: string;
+  water: string;
+  rainfall: string;
+  growthDuration: string;
+  fertilizer: string;
+  irrigation: string;
+  commonDiseases: string[];
+  commonPests: string[];
+  prevention: string[];
+  harvesting: string;
+  storage: string;
+  farmerTips: string[];
+  icon: string;
+}
+
+// Map PlantRecord into DetailedCropKnowledge for backwards and cross-component compatibility
+export function plantRecordToCropGuide(plant: PlantRecord): DetailedCropKnowledge {
+  return {
+    id: plant.id,
+    name: plant.commonName,
+    scientificName: plant.scientificName,
+    family: plant.family,
+    category: plant.category,
+    local: plant.localNames?.hindi || plant.localNames?.kannada || plant.commonName,
+    regionalNames: plant.localNames || {},
+    season: plant.season,
+    climate: plant.climate || 'Tropical / Subtropical',
+    soil: plant.soil || plant.soilRequirements || 'Well-drained fertile loam',
+    preferredPh: plant.preferredPh || '6.0 - 7.5',
+    temperature: plant.temperature || plant.temperatureRange || '18°C - 35°C',
+    water: plant.waterRequirements || 'Moderate',
+    rainfall: plant.rainfall || '600 - 1500 mm',
+    growthDuration: plant.growthDuration || 'Standard seasonal cycle',
+    fertilizer: plant.nutrientRequirements || 'Balanced organic manure & NPK',
+    irrigation: plant.waterRequirements || 'Regular scheduled irrigation',
+    commonDiseases: (plant.commonDiseases || []).map((d) => d.name),
+    commonPests: plant.commonPests || [],
+    prevention: plant.prevention || [],
+    harvesting: plant.harvestingInformation || 'Harvest at physiological maturity',
+    storage: `Store under cool, dry, well-ventilated conditions protected from direct sunlight and pest vectors.`,
+    farmerTips: plant.farmerTips || ['Monitor crops regularly for early pest and disease symptoms.'],
+    icon: plant.iconType === 'fruit' ? 'fruit' : plant.iconType === 'grain' ? 'grain' : plant.iconType === 'flower' ? 'flower' : plant.iconType === 'tree' ? 'tree' : 'sprout',
+  };
+}
+
+export const cropGuides: DetailedCropKnowledge[] = PLANT_DATABASE.map(plantRecordToCropGuide);
+
+/**
+ * Botanical Dynamic Search linking visual and textual queries to agricultural agronomy profiles.
+ * Never defaults to hardcoded Tomato!
+ */
+export function findCropKnowledge(
+  scientificName?: string,
+  commonName?: string,
+): DetailedCropKnowledge | null {
+  const query = (scientificName || commonName || '').trim();
+  if (!query) return null;
+
+  const searchRes = searchPlantDatabase(query, { maxResults: 1 });
+  if (searchRes.bestMatch) {
+    return plantRecordToCropGuide(searchRes.bestMatch.plant);
+  }
+
+  // Fallback to direct search if common name provided
+  if (commonName && commonName !== scientificName) {
+    const fallbackRes = searchPlantDatabase(commonName, { maxResults: 1 });
+    if (fallbackRes.bestMatch) {
+      return plantRecordToCropGuide(fallbackRes.bestMatch.plant);
+    }
+  }
+
+  return null;
+}
 
 export const newsItems = [
-  { id: 1, tag: 'Weather watch', title: 'Light rain likely across northern Karnataka', body: 'A short shower is expected late tomorrow. Keep harvested grain covered and avoid spraying before rain.', time: 'Today · 06:40' },
-  { id: 2, tag: 'Market', title: 'Tur dal prices steady at Kalaburagi yard', body: 'Arrivals are normal this week. Compare at least two buyers before accepting a rate.', time: 'Yesterday · 17:20' },
-  { id: 3, tag: 'Field note', title: 'Check cotton leaves after morning dew', body: 'Look under leaves for tiny pale spots. Early checking makes treatment simpler and cheaper.', time: 'Yesterday · 09:15' },
-  { id: 4, tag: 'Government', title: 'PM-KISAN instalment status can be checked online', body: 'Keep your registered mobile number ready when checking the latest instalment update.', time: '18 Jun · 11:00' },
+  { id: 1, tag: 'Weather watch', title: 'Light rain likely across northern Karnataka & Maharashtra', body: 'A short shower is expected late tomorrow. Keep harvested produce covered and avoid chemical sprays before rain.', time: 'Today · 06:40' },
+  { id: 2, tag: 'Market', title: 'Tur dal & Cotton prices steady at key yard centers', body: 'Arrivals are normal this week. Compare at least two buyers before accepting a rate.', time: 'Yesterday · 17:20' },
+  { id: 3, tag: 'Field note', title: 'Check mango panicles and vegetable leaves after morning dew', body: 'Look under leaves for tiny pale spots or hoppers. Early checking makes treatment simpler and cheaper.', time: 'Yesterday · 09:15' },
+  { id: 4, tag: 'Government', title: 'PM-KISAN instalment status can be verified online', body: 'Keep your registered mobile number ready when checking the latest instalment update on the portal.', time: '18 Jun · 11:00' },
 ];
 
 export const marketListings = [
@@ -53,6 +105,8 @@ export const marketListings = [
   { id: 'market-2', crop: 'Onion', quantity: '32 quintals', price: '₹2,680 / quintal', location: 'Nashik, Maharashtra', seller: 'Sushila K.', fresh: 'Listed 5h ago' },
   { id: 'market-3', crop: 'Cotton', quantity: '11 quintals', price: '₹7,180 / quintal', location: 'Dharwad, Karnataka', seller: 'Mahesh G.', fresh: 'Listed yesterday' },
   { id: 'market-4', crop: 'Groundnut', quantity: '9 quintals', price: '₹5,940 / quintal', location: 'Anantapur, Andhra Pradesh', seller: 'Lakshmi N.', fresh: 'Listed yesterday' },
+  { id: 'market-5', crop: 'Mango (Alphonso)', quantity: '40 crates', price: '₹1,850 / crate', location: 'Ratnagiri, Maharashtra', seller: 'Anand R.', fresh: 'Listed 4h ago' },
+  { id: 'market-6', crop: 'Rice (Sona Masoori)', quantity: '50 quintals', price: '₹3,400 / quintal', location: 'Raichur, Karnataka', seller: 'Basavaraj K.', fresh: 'Listed today' },
 ];
 
 export const copy = {
@@ -60,14 +114,14 @@ export const copy = {
     greeting: 'Good morning, farmer',
     nextStep: 'Your next good decision',
     hero: 'Look closely. Grow with confidence.',
-    heroBody: 'A simple field companion for checking crops, weather and fair market choices.',
+    heroBody: 'A simple field companion for checking crops, weather, botanical diagnosis, and fair market choices.',
     scan: 'Scan my crop',
     weather: 'Weather today',
     market: 'Market prices',
     news: 'Field news',
     voice: 'Ask CropLens',
     offline: 'Ready offline',
-    offlineBody: 'Crop guides and your saved listings work without internet.',
+    offlineBody: 'Crop guides, plant database, and your saved listings work without internet.',
     seeAll: 'See all',
     cropGuides: 'Crop guides',
     language: 'Language',
@@ -78,7 +132,7 @@ export const copy = {
     greeting: 'सुप्रभात, किसान',
     nextStep: 'आपका अगला सही फैसला',
     hero: 'ध्यान से देखें। भरोसे से उगाएँ।',
-    heroBody: 'फसल, मौसम और सही बाजार भाव समझने वाला आपका आसान साथी।',
+    heroBody: 'फसल, मौसम, रोग निदान और सही बाजार भाव समझने वाला आपका आसान साथी।',
     scan: 'फसल की जाँच करें',
     weather: 'आज का मौसम',
     market: 'बाजार भाव',

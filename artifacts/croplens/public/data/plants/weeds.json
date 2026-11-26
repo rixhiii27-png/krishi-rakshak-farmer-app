@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "parthenium",
+    "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+    "scientificName": "Parthenium hysterophorus",
+    "family": "Asteraceae",
+    "genus": "Parthenium",
+    "species": "hysterophorus",
+    "category": "Weed",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "गाजर घास / कांग्रेस घास (Gajar Ghas / Congress Ghas)",
+      "kannada": "ಕಾಂಗ್ರೆಸ್ ಗಿಡ (Congress Gida / Parthenium)",
+      "tamil": "பார்த்தீனியம் (Parthenium / Visha Poondoo)",
+      "telugu": "వయ్యారి భామ / కాంగ్రెస్ గడ్డి (Vayyari Bhama)",
+      "marathi": "गाजर गवत (Gajar Gavat)",
+      "bengali": "পার্থেনিয়াম (Parthenium)",
+      "gujarati": "ગાજર ઘાસ (Gajar Ghas)",
+      "punjabi": "ਗਾਜਰ ਬੂਟੀ (Gajar Booti)",
+      "malayalam": "പാർത്തീനിയം (Parthenium)",
+      "odia": "ଗାଜର ଘାସ (Gajara Ghasa)"
+    },
+    "season": "Invasive weed growing year-round with massive germination after monsoon rains",
+    "climate": "Highly adaptable aggressive weed thriving across all soils, wastelands, roadsides, and crop fields",
+    "soil": "Grows aggressively in all soil types, degraded wastelands, and fertile crop fields",
+    "preferredPh": "4.5 - 9.0",
+    "temperature": "10°C - 45°C",
+    "waterRequirements": "Low; extremely drought-resilient weed producing up to 25,000 seeds per plant",
+    "rainfall": "250 - 2500 mm",
+    "sowingInformation": "Invasive noxious weed; never cultivate! Disperses through wind, irrigation water, and vehicle tires",
+    "harvestingInformation": "Eradicate before flowering (within 30 days of germination) wearing protective gloves to prevent skin dermatitis",
+    "growthDuration": "Short lifecycle: 90 - 120 days per generation (multiple cycles per year)",
+    "nutrientRequirements": "Aggressive scavenger weed that robs soil moisture and essential NPK nutrients from agricultural crops",
+    "commonDiseases": [],
+    "commonPests": [
+      "Mexican Beetle (Zygogramma bicolorata - effective bio-control agent feeding exclusively on parthenium leaves)"
+    ],
+    "symptoms": [
+      "Severe allelopathic inhibition stunting growth of surrounding crops",
+      "Causes contact dermatitis, eczema, asthma, and bronchitis in farmers and livestock"
+    ],
+    "prevention": [
+      "Release Zygogramma bicolorata bio-control beetles @ 500-1000 per hectare at start of monsoon",
+      "Plant competitive suppressive plants like Cassia sericea or Marigold"
+    ],
+    "treatmentGuidance": [
+      "Spray Glyphosate 41% SL (10-15ml/L) in non-crop areas or 2,4-D Ethyl Ester (3-4ml/L) before flowering; hand-pull wearing rubber gloves"
+    ],
+    "uses": [
+      "Noxious invasive weed; composted parthenium biomass can be converted into rich vermicompost if harvested strictly before seed setting"
+    ],
+    "regions": [
+      "Widespread invasive weed across all Indian states from Punjab to Tamil Nadu and Gujarat to Assam"
+    ],
+    "searchKeywords": [
+      "parthenium",
+      "gajar ghas",
+      "congress grass",
+      "congress gida",
+      "vayyari bhama",
+      "parthenium hysterophorus",
+      "carrot weed",
+      "weed"
+    ],
+    "farmerTips": [
+      "Never burn dry Parthenium stands as the smoke contains airborne Parthenin toxins that trigger severe respiratory distress and eye allergies"
+    ],
+    "iconType": "leaf",
+    "subCategory": "Agricultural Weeds",
+    "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "introduced",
+    "nativeRegions": [
+      "Widespread invasive weed across all Indian states from Punjab to Tamil Nadu and Gujarat to Assam"
+    ],
+    "indianStates": [
+      "Widespread invasive weed across all Indian states from Punjab to Tamil Nadu and Gujarat to Assam"
+    ],
+    "habitat": "Wastelands, cropped field borders, bunds, and disturbed soils",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Grows aggressively in all soil types, degraded wastelands, and fertile crop fields",
+    "temperatureRange": "10°C - 45°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Invasive noxious weed; never cultivate! Disperses through wind, irrigation water, and vehicle tires",
+    "cultivationInformation": "Invasive noxious weed; never cultivate! Disperses through wind, irrigation water, and vehicle tires. Eradicate before flowering (within 30 days of germination) wearing protective gloves to prevent skin dermatitis. Growth cycle: Short lifecycle: 90 - 120 days per generation (multiple cycles per year). Fertilizer: Aggressive scavenger weed that robs soil moisture and essential NPK nutrients from agricultural crops.",
+    "diseaseSymptoms": [],
+    "treatment": [
+      "Spray Glyphosate 41% SL (10-15ml/L) in non-crop areas or 2,4-D Ethyl Ester (3-4ml/L) before flowering; hand-pull wearing rubber gloves"
+    ],
+    "toxicityWarning": "High allergenic risk: contact with trichomes causes contact dermatitis, eczema, and allergic rhinitis in humans and livestock.",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Parthenium (Congress Grass / Carrot Grass)",
+      "Parthenium hysterophorus",
+      "parthenium",
+      "gajar ghas",
+      "congress grass",
+      "congress gida",
+      "vayyari bhama",
+      "parthenium hysterophorus",
+      "carrot weed",
+      "weed"
+    ],
+    "identificationKeywords": [
+      "parthenium",
+      "gajar ghas",
+      "congress grass",
+      "congress gida",
+      "vayyari bhama",
+      "parthenium hysterophorus",
+      "carrot weed",
+      "weed"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "hi": {
+        "commonName": "गाजर घास / कांग्रेस घास (Gajar Ghas / Congress Ghas)",
+        "description": "गाजर घास / कांग्रेस घास (Gajar Ghas / Congress Ghas) - वैज्ञानिक नाम: Parthenium hysterophorus।"
+      },
+      "kn": {
+        "commonName": "ಕಾಂಗ್ರೆಸ್ ಗಿಡ (Congress Gida / Parthenium)",
+        "description": "ಕಾಂಗ್ರೆಸ್ ಗಿಡ (Congress Gida / Parthenium) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Parthenium hysterophorus।"
+      },
+      "ta": {
+        "commonName": "பார்த்தீனியம் (Parthenium / Visha Poondoo)",
+        "description": "பார்த்தீனியம் (Parthenium / Visha Poondoo) - அறிவியல் பெயர்: Parthenium hysterophorus."
+      },
+      "te": {
+        "commonName": "వయ్యారి భామ / కాంగ్రెస్ గడ్డి (Vayyari Bhama)",
+        "description": "వయ్యారి భామ / కాంగ్రెస్ గడ్డి (Vayyari Bhama) - శాస్త్రీయ నామం: Parthenium hysterophorus."
+      },
+      "ml": {
+        "commonName": "പാർത്തീനിയം (Parthenium)",
+        "description": "പാർത്തീനിയം (Parthenium) - ശാസ്ത്രീയ നാമം: Parthenium hysterophorus."
+      },
+      "mr": {
+        "commonName": "गाजर गवत (Gajar Gavat)",
+        "description": "गाजर गवत (Gajar Gavat) - शास्त्रीय नाव: Parthenium hysterophorus।"
+      },
+      "gu": {
+        "commonName": "ગાજર ઘાસ (Gajar Ghas)",
+        "description": "ગાજર ઘાસ (Gajar Ghas) - વૈજ્ઞાનિક નામ: Parthenium hysterophorus।"
+      },
+      "bn": {
+        "commonName": "পার্থেনিয়াম (Parthenium)",
+        "description": "পার্থেনিয়াম (Parthenium) - বৈজ্ঞানিক নাম: Parthenium hysterophorus।"
+      },
+      "pa": {
+        "commonName": "ਗਾਜਰ ਬੂਟੀ (Gajar Booti)",
+        "description": "ਗਾਜਰ ਬੂਟੀ (Gajar Booti) - ਵਿਗਿਆਨਕ ਨਾਮ: Parthenium hysterophorus।"
+      },
+      "as": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) - বৈজ্ঞানিক নাম: Parthenium hysterophorus।"
+      },
+      "or": {
+        "commonName": "ଗାଜର ଘାସ (Gajara Ghasa)",
+        "description": "ଗାଜର ଘାସ (Gajara Ghasa) - ବୈଜ୍ଞାନିକ ନାମ: Parthenium hysterophorus।"
+      },
+      "ur": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) - سائنسی نام: Parthenium hysterophorus۔"
+      },
+      "ks": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "kok": {
+        "commonName": "गाजर गवत (Gajar Gavat)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "ne": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "sa": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "mai": {
+        "commonName": "गाजर घास / कांग्रेस घास (Gajar Ghas / Congress Ghas)",
+        "description": "गाजर घास / कांग्रेस घास (Gajar Ghas / Congress Ghas) (Parthenium hysterophorus)"
+      },
+      "mni": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "brx": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "doi": {
+        "commonName": "ਗਾਜਰ ਬੂਟੀ (Gajar Booti)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      },
+      "sat": {
+        "commonName": "Parthenium (Congress Grass / Carrot Grass)",
+        "description": "Parthenium (Congress Grass / Carrot Grass) (Parthenium hysterophorus)"
+      }
+    }
+  },
+  {
+    "id": "barnyardgrass",
+    "commonName": "Barnyard Grass / Sanwa Weed",
+    "scientificName": "Echinochloa crus-galli / Echinochloa colona",
+    "family": "Poaceae",
+    "genus": "Echinochloa",
+    "species": "crus-galli",
+    "category": "Agricultural Weed",
+    "cropType": "Kharif",
+    "localNames": {
+      "hindi": "सांवा / झंझरी (Sanwa / Jhanjhari)",
+      "kannada": "ಕಾಡು ಹುಲ್ಲು (Kaadu Hullu)",
+      "tamil": "குதிரைவாலி புல் (Kuthiraivali Pul)",
+      "telugu": "ఒంటి గడ్డి (Onti Gaddi)",
+      "marathi": "सांवा तण (Sanwa Tan)",
+      "bengali": "শ্যামা ঘাস (Shyama Ghas)",
+      "gujarati": "સાંમો ઘાસ (Samo Ghas)",
+      "punjabi": "ਸਵਾਂਕ (Swank)",
+      "malayalam": "കവടപ്പുല്ല് (Kavadappullu)",
+      "odia": "ସୁଆଁ (Sua)"
+    },
+    "leafCharacteristics": "Linear, flat, smooth or scabrid leaves (10-30 cm long) with a light green color, prominent white midrib; CRITICAL IDENTIFICATION FEATURE: Completely lacks both a ligule and auricles (one of the only grasses with NO ligule at all).",
+    "stemCharacteristics": "Tufted, erect or decumbent, ascending, hollow, smooth green stem branching from base; 50 - 120 cm tall; often with purplish-red tint at base.",
+    "flowerCharacteristics": "Dense, erect or nodding panicle (10-20 cm) with several alternate ascending branches bearing crowded spikelets; spikelets often have long stiff awns (awned E. crus-galli) or are awnless (E. colona); green or purplish.",
+    "fruitSeedCharacteristics": "Small, oval, plano-convex, shiny yellowish-white caryopsis seed (2-3 mm); prolific seed producer (up to 40,000 seeds per single plant).",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Completely absent ligule and auricles at leaf-blade junction, purplish stem base, dense one-sided green/purple panicle branches, mimics rice seedlings.",
+    "confusablePlants": [
+      {
+        "name": "Rice / Paddy (Oryza sativa - Crop)",
+        "distinction": "Rice has a prominent papery ligule (white membranous collar) and fringed auricles at the junction of leaf sheath and blade; Barnyard Grass has ABSOLUTELY NO ligule or auricles."
+      }
+    ],
+    "season": "Kharif (rainy season weed in lowland and direct-seeded rice)",
+    "climate": "Warm, humid tropical and subtropical; thrives in saturated muddy soils and standing water",
+    "soil": "Wet, waterlogged, clayey alluvial paddy soils; thrives in flooded conditions",
+    "preferredPh": "5.0 - 7.5",
+    "temperature": "20°C - 38°C",
+    "waterRequirements": "High; tolerates submergence and waterlogged conditions",
+    "rainfall": "700 - 1500 mm",
+    "sowingInformation": "Noxious agricultural weed; reproduces by prolific seed shattering; seed remains viable in wet mud for over 5 years",
+    "harvestingInformation": "Not cultivated; must be identified and weeded out before tillering and panicle emergence to avoid 40-70% rice yield loss",
+    "growthDuration": "60 - 80 days (rapid lifecycle)",
+    "nutrientRequirements": "Aggressive feeder: extracts huge quantities of nitrogen, phosphorus, and potassium from crop root zone",
+    "commonDiseases": [],
+    "commonPests": [],
+    "symptoms": [
+      "Direct competition with rice causing severe yellowing, stunting, and tillering reduction of paddy hills; mimics rice during nursery and tillering stages"
+    ],
+    "prevention": [
+      "Use certified weed-free rice seeds; adopt puddle transplanting with 3-5 cm standing water layer to suppress weed germination",
+      "Crop rotation with leguminous crops or stale seedbed technique"
+    ],
+    "treatmentGuidance": [
+      "Apply Pre-emergence Pretilachlor 50% EC @ 1000 ml/ha at 0-3 DAT or Post-emergence Bispyribac-sodium 10% SC @ 200 ml/ha at 15-20 DAT (2-3 weed leaf stage)"
+    ],
+    "uses": [
+      "Major aggressive agricultural weed; severe crop competitor in rice fields; seeds occasionally consumed as fasting grain (Vrat ka chawal / Sama chawal in wild collection)"
+    ],
+    "regions": [
+      "All rice-growing states: West Bengal, Uttar Pradesh, Punjab, Haryana, Bihar, Andhra Pradesh, Tamil Nadu, Kerala, Odisha"
+    ],
+    "searchKeywords": [
+      "barnyardgrass",
+      "sanwa",
+      "swank",
+      "shyama ghas",
+      "echinochloa crus galli",
+      "weed"
+    ],
+    "farmerTips": [
+      "To tell barnyard grass apart from young rice seedlings before flowering: pull back the leaf blade where it joins the stem—rice has a white papery collar (ligule), but barnyard grass has absolutely no ligule."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Agricultural Weeds",
+    "description": "Completely absent ligule and auricles at leaf-blade junction, purplish stem base, dense one-sided green/purple panicle branches, mimics rice seedlings.",
+    "identificationFeatures": [
+      "Foliage: Linear, flat, smooth or scabrid leaves (10-30 cm long) with a light green color, prominent white midrib; CRITICAL IDENTIFICATION FEATURE: Completely lacks both a ligule and auricles (one of the only grasses with NO ligule at all).",
+      "Stem/Shoot: Tufted, erect or decumbent, ascending, hollow, smooth green stem branching from base; 50 - 120 cm tall; often with purplish-red tint at base.",
+      "Floral: Dense, erect or nodding panicle (10-20 cm) with several alternate ascending branches bearing crowded spikelets; spikelets often have long stiff awns (awned E. crus-galli) or are awnless (E. colona); green or purplish.",
+      "Fruit/Seed: Small, oval, plano-convex, shiny yellowish-white caryopsis seed (2-3 mm); prolific seed producer (up to 40,000 seeds per single plant).",
+      "Diagnostic: Completely absent ligule and auricles at leaf-blade junction, purplish stem base, dense one-sided green/purple panicle branches, mimics rice seedlings."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "All rice-growing states: West Bengal, Uttar Pradesh, Punjab, Haryana, Bihar, Andhra Pradesh, Tamil Nadu, Kerala, Odisha"
+    ],
+    "indianStates": [
+      "All rice-growing states: West Bengal, Uttar Pradesh, Punjab, Haryana, Bihar, Andhra Pradesh, Tamil Nadu, Kerala, Odisha"
+    ],
+    "habitat": "Wastelands, cropped field borders, bunds, and disturbed soils",
+    "soilRequirements": "Wet, waterlogged, clayey alluvial paddy soils; thrives in flooded conditions",
+    "temperatureRange": "20°C - 38°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Noxious agricultural weed; reproduces by prolific seed shattering; seed remains viable in wet mud for over 5 years",
+    "cultivationInformation": "Noxious agricultural weed; reproduces by prolific seed shattering; seed remains viable in wet mud for over 5 years. Not cultivated; must be identified and weeded out before tillering and panicle emergence to avoid 40-70% rice yield loss. Growth cycle: 60 - 80 days (rapid lifecycle). Fertilizer: Aggressive feeder: extracts huge quantities of nitrogen, phosphorus, and potassium from crop root zone.",
+    "diseaseSymptoms": [],
+    "treatment": [
+      "Apply Pre-emergence Pretilachlor 50% EC @ 1000 ml/ha at 0-3 DAT or Post-emergence Bispyribac-sodium 10% SC @ 200 ml/ha at 15-20 DAT (2-3 weed leaf stage)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Barnyard Grass / Sanwa Weed",
+      "Echinochloa crus-galli / Echinochloa colona",
+      "barnyardgrass",
+      "sanwa",
+      "swank",
+      "shyama ghas",
+      "echinochloa crus galli",
+      "weed"
+    ],
+    "identificationKeywords": [
+      "barnyardgrass",
+      "sanwa",
+      "swank",
+      "shyama ghas",
+      "echinochloa crus galli",
+      "weed"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Linear, flat, smooth or scabrid leaves (10-30 cm long) with a light green color, prominent white midrib; CRITICAL IDENTIFICATION FEATURE: Completely lacks both a ligule and auricles (one of the only grasses with NO ligule at all)."
+      },
+      "hi": {
+        "commonName": "सांवा / झंझरी (Sanwa / Jhanjhari)",
+        "description": "सांवा / झंझरी (Sanwa / Jhanjhari) - वैज्ञानिक नाम: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "kn": {
+        "commonName": "ಕಾಡು ಹುಲ್ಲು (Kaadu Hullu)",
+        "description": "ಕಾಡು ಹುಲ್ಲು (Kaadu Hullu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "ta": {
+        "commonName": "குதிரைவாலி புல் (Kuthiraivali Pul)",
+        "description": "குதிரைவாலி புல் (Kuthiraivali Pul) - அறிவியல் பெயர்: Echinochloa crus-galli / Echinochloa colona."
+      },
+      "te": {
+        "commonName": "ఒంటి గడ్డి (Onti Gaddi)",
+        "description": "ఒంటి గడ్డి (Onti Gaddi) - శాస్త్రీయ నామం: Echinochloa crus-galli / Echinochloa colona."
+      },
+      "ml": {
+        "commonName": "കവടപ്പുല്ല് (Kavadappullu)",
+        "description": "കവടപ്പുല്ല് (Kavadappullu) - ശാസ്ത്രീയ നാമം: Echinochloa crus-galli / Echinochloa colona."
+      },
+      "mr": {
+        "commonName": "सांवा तण (Sanwa Tan)",
+        "description": "सांवा तण (Sanwa Tan) - शास्त्रीय नाव: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "gu": {
+        "commonName": "સાંમો ઘાસ (Samo Ghas)",
+        "description": "સાંમો ઘાસ (Samo Ghas) - વૈજ્ઞાનિક નામ: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "bn": {
+        "commonName": "শ্যামা ঘাস (Shyama Ghas)",
+        "description": "শ্যামা ঘাস (Shyama Ghas) - বৈজ্ঞানিক নাম: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "pa": {
+        "commonName": "ਸਵਾਂਕ (Swank)",
+        "description": "ਸਵਾਂਕ (Swank) - ਵਿਗਿਆਨਕ ਨਾਮ: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "as": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed - বৈজ্ঞানিক নাম: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "or": {
+        "commonName": "ସୁଆଁ (Sua)",
+        "description": "ସୁଆଁ (Sua) - ବୈଜ୍ଞାନିକ ନାମ: Echinochloa crus-galli / Echinochloa colona।"
+      },
+      "ur": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed - سائنسی نام: Echinochloa crus-galli / Echinochloa colona۔"
+      },
+      "ks": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "kok": {
+        "commonName": "सांवा तण (Sanwa Tan)",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "ne": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "sa": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "mai": {
+        "commonName": "सांवा / झंझरी (Sanwa / Jhanjhari)",
+        "description": "सांवा / झंझरी (Sanwa / Jhanjhari) (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "mni": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "brx": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "doi": {
+        "commonName": "ਸਵਾਂਕ (Swank)",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      },
+      "sat": {
+        "commonName": "Barnyard Grass / Sanwa Weed",
+        "description": "Barnyard Grass / Sanwa Weed (Echinochloa crus-galli / Echinochloa colona)"
+      }
+    }
+  },
+  {
+    "id": "phalarisminor",
+    "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+    "scientificName": "Phalaris minor",
+    "family": "Poaceae",
+    "genus": "Phalaris",
+    "species": "minor",
+    "category": "Agricultural Weed",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "गुल्ली डंडा / मंडूसी / गेहूँ का मामा (Gulli Danda / Mandusi / Gehun Ka Mama)",
+      "kannada": "ಗೋಧಿ ಕಳೆ ಹುಲ್ಲು (Godhi Kale Hullu)",
+      "tamil": "கனரி புல் (Canary Pul)",
+      "telugu": "గోధుమ కలుపు గడ్డి (Godhuma Kalupu Gaddi)",
+      "marathi": "गुल्ली दांडा तण (Gulli Danda Tan)",
+      "bengali": "গুল্লি ডান্ডা (Gulli Danda)",
+      "gujarati": "ગુલ્લી ડંડા (Gulli Danda)",
+      "punjabi": "ਗੁੱਲੀ ਡੰਡਾ / ਸਿੱਟੀ (Gulli Danda / Sitti)",
+      "malayalam": "കാനറി പുല്ല് (Canary Pullu)",
+      "odia": "ଗହମ ଘାସ (Gahama Ghasa)"
+    },
+    "leafCharacteristics": "Linear, flat, smooth, bright green leaves (15-30 cm long) with a distinct long, white, membranous ligule; CRITICAL IDENTIFICATION FEATURE: When the young shoot or root base is snapped, it exudes a pinkish or purplish-red fluid from the crown (unlike clear sap in wheat).",
+    "stemCharacteristics": "Erect, slender, cylindrical, hollow, glaucous green stem branching from base; 60 - 100 cm tall; mimics wheat plant morphology perfectly.",
+    "flowerCharacteristics": "Dense, compact, cylindrical to ovate-oblong spike-like panicle (4-10 cm long, resembling a small bottle-brush or cylinder); spikelets crowded, laterally compressed, with green and white striped winged glumes.",
+    "fruitSeedCharacteristics": "Small, shiny, oval, laterally compressed grey-brown caryopsis seed (1.5-2 mm); single weed plant produces 3,000 - 5,000 seeds that shatter easily.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Pinkish-red juice when stem collar is broken, cylindrical bottle-brush spike head (unlike 2-sided flat ear of wheat), smooth leaves with long membranous ligule, aggressive mimic of wheat.",
+    "confusablePlants": [
+      {
+        "name": "Wheat (Triticum aestivum - Crop)",
+        "distinction": "Wheat has prominent hairy auricles (clasping claws) at the leaf sheath junction and exudes clear watery sap; Phalaris minor has no auricles, has a long membranous ligule, and exudes pink/red pigmentation when the seedling base is severed."
+      }
+    ],
+    "season": "Rabi (winter season weed coinciding with wheat crop: Nov-April)",
+    "climate": "Cool, moist winter climate of Indo-Gangetic plains",
+    "soil": "Heavy loam and clay loam alluvial soils with high moisture retention in rice-wheat cropping system",
+    "preferredPh": "6.5 - 8.0",
+    "temperature": "10°C - 22°C",
+    "waterRequirements": "Moderate to High; proliferates in irrigated wheat fields",
+    "rainfall": "300 - 500 mm",
+    "sowingInformation": "Not cultivated; noxious invasive grassy weed; germinates simultaneously with wheat following first irrigation (CRI stage)",
+    "harvestingInformation": "Noxious agricultural weed; must be eradicated early (30-35 DAS) to prevent 30-80% wheat crop yield loss",
+    "growthDuration": "100 - 120 days",
+    "nutrientRequirements": "Extreme nutrient stealer; robs nitrogen and water from wheat crop",
+    "commonDiseases": [],
+    "commonPests": [],
+    "symptoms": [
+      "Severe choking of wheat rows, reduction in productive wheat tillers by 50-80%, lodging of mature crop"
+    ],
+    "prevention": [
+      "Adopt zero-tillage with Happy Seeder or Super Seeder into standing rice stubble to dramatically reduce Phalaris seed emergence",
+      "Crop rotation with berseem, mustard, or potato to break wheat-phalaris seed cycle"
+    ],
+    "treatmentGuidance": [
+      "Apply post-emergence Clodinafop-propargyl 15% WP @ 400 g/ha or Sulfosulfuron 75% WG @ 33 g/ha or Pinoxaden 5.1% EC @ 1000 ml/ha at 30-35 DAS using flat fan nozzle"
+    ],
+    "uses": [
+      "Noxious agricultural weed in wheat; no economic uses; develops high herbicide resistance (Isoproturon, Clodinafop)"
+    ],
+    "regions": [
+      "Punjab",
+      "Haryana",
+      "Western Uttar Pradesh",
+      "Uttarakhand (Tarai)",
+      "Rajasthan",
+      "Bihar",
+      "Madhya Pradesh"
+    ],
+    "searchKeywords": [
+      "phalarisminor",
+      "gullidanda",
+      "mandusi",
+      "gehun ka mama",
+      "canary grass",
+      "sitti",
+      "weed"
+    ],
+    "farmerTips": [
+      "To confirm whether a seedling is wheat or Mandusi (Gulli Danda) before flowering: snap the seedling right at the soil line with your fingernail; Mandusi exudes an unmistakable pink-red juice, whereas wheat produces clear transparent sap."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Agricultural Weeds",
+    "description": "Pinkish-red juice when stem collar is broken, cylindrical bottle-brush spike head (unlike 2-sided flat ear of wheat), smooth leaves with long membranous ligule, aggressive mimic of wheat.",
+    "identificationFeatures": [
+      "Foliage: Linear, flat, smooth, bright green leaves (15-30 cm long) with a distinct long, white, membranous ligule; CRITICAL IDENTIFICATION FEATURE: When the young shoot or root base is snapped, it exudes a pinkish or purplish-red fluid from the crown (unlike clear sap in wheat).",
+      "Stem/Shoot: Erect, slender, cylindrical, hollow, glaucous green stem branching from base; 60 - 100 cm tall; mimics wheat plant morphology perfectly.",
+      "Floral: Dense, compact, cylindrical to ovate-oblong spike-like panicle (4-10 cm long, resembling a small bottle-brush or cylinder); spikelets crowded, laterally compressed, with green and white striped winged glumes.",
+      "Fruit/Seed: Small, shiny, oval, laterally compressed grey-brown caryopsis seed (1.5-2 mm); single weed plant produces 3,000 - 5,000 seeds that shatter easily.",
+      "Diagnostic: Pinkish-red juice when stem collar is broken, cylindrical bottle-brush spike head (unlike 2-sided flat ear of wheat), smooth leaves with long membranous ligule, aggressive mimic of wheat."
+    ],
+    "nativeOrIntroduced": "introduced",
+    "nativeRegions": [
+      "Punjab",
+      "Haryana",
+      "Western Uttar Pradesh",
+      "Uttarakhand (Tarai)",
+      "Rajasthan",
+      "Bihar",
+      "Madhya Pradesh"
+    ],
+    "indianStates": [
+      "Punjab",
+      "Haryana",
+      "Western Uttar Pradesh",
+      "Uttarakhand (Tarai)",
+      "Rajasthan",
+      "Bihar",
+      "Madhya Pradesh"
+    ],
+    "habitat": "Wastelands, cropped field borders, bunds, and disturbed soils",
+    "soilRequirements": "Heavy loam and clay loam alluvial soils with high moisture retention in rice-wheat cropping system",
+    "temperatureRange": "10°C - 22°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Not cultivated; noxious invasive grassy weed; germinates simultaneously with wheat following first irrigation (CRI stage)",
+    "cultivationInformation": "Not cultivated; noxious invasive grassy weed; germinates simultaneously with wheat following first irrigation (CRI stage). Noxious agricultural weed; must be eradicated early (30-35 DAS) to prevent 30-80% wheat crop yield loss. Growth cycle: 100 - 120 days. Fertilizer: Extreme nutrient stealer; robs nitrogen and water from wheat crop.",
+    "diseaseSymptoms": [],
+    "treatment": [
+      "Apply post-emergence Clodinafop-propargyl 15% WP @ 400 g/ha or Sulfosulfuron 75% WG @ 33 g/ha or Pinoxaden 5.1% EC @ 1000 ml/ha at 30-35 DAS using flat fan nozzle"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Canary Grass / Little Seed Canary Grass / Gullidanda",
+      "Phalaris minor",
+      "phalarisminor",
+      "gullidanda",
+      "mandusi",
+      "gehun ka mama",
+      "canary grass",
+      "sitti",
+      "weed"
+    ],
+    "identificationKeywords": [
+      "phalarisminor",
+      "gullidanda",
+      "mandusi",
+      "gehun ka mama",
+      "canary grass",
+      "sitti",
+      "weed"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Linear, flat, smooth, bright green leaves (15-30 cm long) with a distinct long, white, membranous ligule; CRITICAL IDENTIFICATION FEATURE: When the young shoot or root base is snapped, it exudes a pinkish or purplish-red fluid from the crown (unlike clear sap in wheat)."
+      },
+      "hi": {
+        "commonName": "गुल्ली डंडा / मंडूसी / गेहूँ का मामा (Gulli Danda / Mandusi / Gehun Ka Mama)",
+        "description": "गुल्ली डंडा / मंडूसी / गेहूँ का मामा (Gulli Danda / Mandusi / Gehun Ka Mama) - वैज्ञानिक नाम: Phalaris minor।"
+      },
+      "kn": {
+        "commonName": "ಗೋಧಿ ಕಳೆ ಹುಲ್ಲು (Godhi Kale Hullu)",
+        "description": "ಗೋಧಿ ಕಳೆ ಹುಲ್ಲು (Godhi Kale Hullu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Phalaris minor।"
+      },
+      "ta": {
+        "commonName": "கனரி புல் (Canary Pul)",
+        "description": "கனரி புல் (Canary Pul) - அறிவியல் பெயர்: Phalaris minor."
+      },
+      "te": {
+        "commonName": "గోధుమ కలుపు గడ్డి (Godhuma Kalupu Gaddi)",
+        "description": "గోధుమ కలుపు గడ్డి (Godhuma Kalupu Gaddi) - శాస్త్రీయ నామం: Phalaris minor."
+      },
+      "ml": {
+        "commonName": "കാനറി പുല്ല് (Canary Pullu)",
+        "description": "കാനറി പുല്ല് (Canary Pullu) - ശാസ്ത്രീയ നാമം: Phalaris minor."
+      },
+      "mr": {
+        "commonName": "गुल्ली दांडा तण (Gulli Danda Tan)",
+        "description": "गुल्ली दांडा तण (Gulli Danda Tan) - शास्त्रीय नाव: Phalaris minor।"
+      },
+      "gu": {
+        "commonName": "ગુલ્લી ડંડા (Gulli Danda)",
+        "description": "ગુલ્લી ડંડા (Gulli Danda) - વૈજ્ઞાનિક નામ: Phalaris minor।"
+      },
+      "bn": {
+        "commonName": "গুল্লি ডান্ডা (Gulli Danda)",
+        "description": "গুল্লি ডান্ডা (Gulli Danda) - বৈজ্ঞানিক নাম: Phalaris minor।"
+      },
+      "pa": {
+        "commonName": "ਗੁੱਲੀ ਡੰਡਾ / ਸਿੱਟੀ (Gulli Danda / Sitti)",
+        "description": "ਗੁੱਲੀ ਡੰਡਾ / ਸਿੱਟੀ (Gulli Danda / Sitti) - ਵਿਗਿਆਨਕ ਨਾਮ: Phalaris minor।"
+      },
+      "as": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda - বৈজ্ঞানিক নাম: Phalaris minor।"
+      },
+      "or": {
+        "commonName": "ଗହମ ଘାସ (Gahama Ghasa)",
+        "description": "ଗହମ ଘାସ (Gahama Ghasa) - ବୈଜ୍ଞାନିକ ନାମ: Phalaris minor।"
+      },
+      "ur": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda - سائنسی نام: Phalaris minor۔"
+      },
+      "ks": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "kok": {
+        "commonName": "गुल्ली दांडा तण (Gulli Danda Tan)",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "ne": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "sa": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "mai": {
+        "commonName": "गुल्ली डंडा / मंडूसी / गेहूँ का मामा (Gulli Danda / Mandusi / Gehun Ka Mama)",
+        "description": "गुल्ली डंडा / मंडूसी / गेहूँ का मामा (Gulli Danda / Mandusi / Gehun Ka Mama) (Phalaris minor)"
+      },
+      "mni": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "brx": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "doi": {
+        "commonName": "ਗੁੱਲੀ ਡੰਡਾ / ਸਿੱਟੀ (Gulli Danda / Sitti)",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      },
+      "sat": {
+        "commonName": "Canary Grass / Little Seed Canary Grass / Gullidanda",
+        "description": "Canary Grass / Little Seed Canary Grass / Gullidanda (Phalaris minor)"
+      }
+    }
+  },
+  {
+    "id": "motha",
+    "commonName": "Motha (Purple Nutsedge)",
+    "scientificName": "Cyperus rotundus",
+    "family": "Cyperaceae",
+    "genus": "Cyperus",
+    "species": "rotundus",
+    "category": "Weed",
+    "subCategory": "Agricultural Weeds",
+    "description": "Notorious perennial sedge ranked among the world worst agricultural weeds, infesting crop fields across India with subterranean chains of tubers.",
+    "identificationFeatures": [
+      "Stem: Distinctly triangular solid green stem without nodes",
+      "Foliage: Narrow, glossy, linear grass-like leaves with grooved midrib emerging in 3 ranks",
+      "Inflorescence: Terminal umbel of reddish-purple to dark brown spikelets",
+      "Roots: Underground network of dark, fragrant, aromatic tubers and basal bulbs"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Tropical and Subtropical Asia, Indian Subcontinent"
+    ],
+    "indianStates": [
+      "Pan-India",
+      "Punjab",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "habitat": "Arable crop fields, orchards, irrigated lands, lawns, and gardens",
+    "season": "Perennial (active year-round in irrigated fields)",
+    "growthHabit": "Perennial rhizomatous erect sedge (15-60 cm tall)",
+    "soilRequirements": "Thrives in all soil types, particularly moist fertile loams, alluvial and clay soils",
+    "waterRequirements": "Low to high; survives desiccation through dormant tubers",
+    "temperatureRange": "10°C - 45°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Prolific underground tubers connected by slender rhizomes (seeds have low viability)",
+    "uses": [
+      "Ayurvedic Nagarmotha",
+      "Attar perfumery",
+      "Major agricultural weed"
+    ],
+    "cultivationInformation": "Major weed competitor in rice, sugarcane, cotton, and vegetables. Managed via integrated weed management (IWM).",
+    "commonPests": [
+      "Bactra verutana stem boring larvae"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Sedge Rust",
+        "scientificPathogen": "Puccinia canaliculate",
+        "category": "fungal",
+        "symptoms": [
+          "Brown elongated pustules on sedge leaves (acts as potential biological suppressive agent)"
+        ],
+        "prevention": [
+          "Not applicable as it is a weed"
+        ],
+        "treatmentGuidance": [
+          "Encourage natural biological rust fungi to suppress motha weed vigor"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Brown rust pustules on leaf blades"
+    ],
+    "prevention": [
+      "Deep summer tillage (May-June) exposing tubers to direct sun heat kills up to 90% tubers"
+    ],
+    "treatment": [
+      "Halosulfuron-methyl 75% WG @ 36g a.i./ha in maize and sugarcane fields at 3-4 leaf stage"
+    ],
+    "toxicityWarning": "Non-toxic; tubers used therapeutically in Ayurveda (Nagarmotha).",
+    "edibleParts": [
+      "Tubers (medicinal Nagarmotha)"
+    ],
+    "economicImportance": "Severe agricultural pest reducing crop yields; tubers commercially collected for herbal perfume and Ayurvedic medicine.",
+    "synonyms": [
+      "Purple Nutsedge",
+      "Nagarmotha",
+      "Tunga Musta",
+      "Korai Kizhangu",
+      "Lavala"
+    ],
+    "identificationKeywords": [
+      "motha",
+      "cyperus rotundus",
+      "purple nutsedge",
+      "nagarmotha",
+      "tunga",
+      "korai",
+      "weed"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Motha (Purple Nutsedge)",
+        "description": "Persistent perennial weed with triangular stems and tubers; also used as Ayurvedic Nagarmotha."
+      },
+      "hi": {
+        "commonName": "मोथा (Motha / Nagarmotha)",
+        "description": "खेतों का सबसे जिद्दी खरपतवार, जिसकी त्रिकोणीय डंडी और भूमिगत सुगंधित गांठें (नागरमोथा) होती हैं।"
+      },
+      "kn": {
+        "commonName": "ತಂಗೆ ಕಳೆ / ತುಂಗಾ (Thunge / Nagarmusthe)",
+        "description": "ತ್ರಿಕೋನಾಕಾರದ ಕಾಂಡವುಳ್ಳ ಅತ್ಯಂತ ಹಠಮಾರಿ ಕಳೆ; ಬೇರುಗಳನ್ನು ಆಯುರ್ವೇದದಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      },
+      "ta": {
+        "commonName": "கோரைப்புல் (Korai Pul)",
+        "description": "முக்கோண வடிவிலான தண்டுடைய பிடிவாதமான களை; இதன் கிழங்கு நறுமணமிக்கது."
+      },
+      "te": {
+        "commonName": "తుంగ / తుంగగడ్డ (Tunga / Tunga Gadda)",
+        "description": "పంట పొలాల్లో తీవ్ర నష్టం కలిగించే మొండి కలుపు మొక్క; దీని గడ్డలు ఔషధ గుణాలు కలవి."
+      },
+      "ml": {
+        "commonName": "മുത്തങ്ങ (Muthanga)",
+        "description": "കൃഷിയിടങ്ങളിലെ പ്രധാന കള; ഇതിന്റെ കിഴങ്ങ് ആയുർവേദ ഔഷധങ്ങളിൽ ഉപയോഗിക്കുന്നു."
+      },
+      "mr": {
+        "commonName": "लव्हाळा (Lavhala / Nagarmotha)",
+        "description": "शेतातील अत्यंत चिवट तण, ज्याचे त्रिकोणी खोड व औषधी नागरमोथा कंद असतात."
+      },
+      "gu": {
+        "commonName": "મોથ / નાગરમોથ (Moth / Nagarmoth)",
+        "description": "ખેતરોમાં પાકને નુકસાન કરતું જીદ્દી નીંદણ; જેના કંદનો આયુર્વેદમાં ઉપયોગ થાય છે."
+      },
+      "bn": {
+        "commonName": "মুথা ঘাস / নাগরমুথা (Mutha Ghas)",
+        "description": "জমির অত্যন্ত ক্ষতিকর আগাছা যার ভূগর্ভস্থ শিকড়ে সুগন্ধি ঔষধি নাগরমুথা তৈরি হয়।"
+      },
+      "pa": {
+        "commonName": "ਡੀਲਾ / ਮੋਥਾ (Deela / Motha)",
+        "description": "ਫਸਲਾਂ ਦਾ ਸਭ ਤੋਂ ਢੀਠ ਨਦੀਨ ਜਿਸਦੀਆਂ ਗੰਢਾਂ ਜ਼ਮੀਨ ਵਿੱਚ ਡੂੰਘੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+      },
+      "as": {
+        "commonName": "মুথা বন (Mutha Bon)",
+        "description": "খেতি পথাৰৰ অত্যন্ত ক্ষতিকাৰক অপতৃণ যাৰ শিপাত ঔষধি গুণ আছে।"
+      },
+      "or": {
+        "commonName": "ମୁଥା ଘାସ (Mutha Ghasa)",
+        "description": "ଫସଲ ପାଇଁ କ୍ଷତିକାରକ ମାତ୍ର ଆୟୁର୍ବେଦରେ ବ୍ୟବହୃତ ତ୍ରିକୋଣୀୟ ଘାସ।"
+      },
+      "ur": {
+        "commonName": "دھیلا / موتھا (Deela / Motha)",
+        "description": "تکونے تنے والا بدترین خود رو گھاس جو فصلوں کو شدید نقصان پہنچاتا ہے۔"
+      }
+    },
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "मोथा (Motha)",
+      "kannada": "ತುಂಗೆ (Thunge)",
+      "tamil": "கோரை (Korai)",
+      "telugu": "తుంగ (Tunga)",
+      "marathi": "लव्हाळा (Lavhala)",
+      "bengali": "মুথা (Mutha)",
+      "gujarati": "મોથ (Moth)",
+      "punjabi": "ਡੀਲਾ (Deela)",
+      "malayalam": "മുത്തങ്ങ (Muthanga)",
+      "odia": "ମୁଥା (Mutha)",
+      "assamese": "মুথা (Mutha)",
+      "urdu": "موتھا (Motha)"
+    },
+    "climate": "Tropical, subtropical, and warm temperate zones",
+    "soil": "Adaptable to all soils from heavy clays to loose sandy loams",
+    "preferredPh": "5.0 - 8.5",
+    "temperature": "10°C - 45°C",
+    "rainfall": "400 - 3000 mm",
+    "sowingInformation": "Spreads aggressively via underground tubers; do not sow intentionally except for herbal cultivation",
+    "harvestingInformation": "When grown for Ayurvedic Nagarmotha, dig tubers in dry winter months and sun-dry",
+    "growthDuration": "Continuous perennial propagation cycle",
+    "nutrientRequirements": "Competes vigorously with crops for available NPK and moisture",
+    "symptoms": [
+      "Vigorous purple spikelet clusters crowding out young crop seedlings"
+    ],
+    "treatmentGuidance": [
+      "In non-crop areas, directed spray of Glyphosate 41% SL @ 10-15 ml/L on active foliage; in maize/sugarcane use Halosulfuron @ 36g/acre"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Summer ploughing during peak May heat is the most economical natural way to bake and destroy underground motha tubers."
+    ],
+    "iconType": "leaf"
+  },
+  {
+    "id": "doob",
+    "commonName": "Doob Grass (Bermuda Grass / Cynodon)",
+    "scientificName": "Cynodon dactylon",
+    "family": "Poaceae",
+    "genus": "Cynodon",
+    "species": "dactylon",
+    "category": "Weed",
+    "subCategory": "Agricultural Weeds & Sacred Grasses",
+    "description": "Prostrate, mat-forming perennial grass revered in Hindu worship (Durva) and valued for medicinal properties, while also behaving as an aggressive weed on arable farm boundaries.",
+    "identificationFeatures": [
+      "Inflorescence: 3-7 finger-like radiating terminal spikes (digitate) clustered at tip of flowering stem",
+      "Habit: Extensive network of surface stolons (runners) and hard underground scaly rhizomes rooting at every node",
+      "Foliage: Short, flat, linear grey-green leaves with ligule of white hairs"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Old World Tropics"
+    ],
+    "indianStates": [
+      "Pan-India (all states)"
+    ],
+    "habitat": "Pastures, agricultural bunds, lawns, roadsides, and disturbed soils",
+    "season": "Perennial / All-season",
+    "growthHabit": "Creeping perennial stoloniferous and rhizomatous grass forming dense turf (10-30 cm)",
+    "soilRequirements": "Thrives in virtually all soil types; exceptional tolerance to salinity, drought, and trampling",
+    "waterRequirements": "Low; high drought resilience",
+    "temperatureRange": "5°C - 45°C",
+    "sunlightRequirements": "Full sunlight (intolerant of dense shade)",
+    "propagation": "Stolons, rhizome fragments, and seeds",
+    "uses": [
+      "Ganesha ritual worship",
+      "Ayurvedic cooling juice",
+      "Bund soil binder",
+      "Pasture turf"
+    ],
+    "cultivationInformation": "Commonly managed as a bund stabilizer or pasture grass; in crop rows, managed by inter-row tillage.",
+    "commonPests": [
+      "Armyworm in rainy season"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Bermuda Grass Smut",
+        "scientificPathogen": "Ustilago cynodontis",
+        "category": "fungal",
+        "symptoms": [
+          "Black powdery sooty masses replacing the spikelets of the flower head"
+        ],
+        "prevention": [
+          "Not typically needed due to high resilience of the turf"
+        ],
+        "treatmentGuidance": [
+          "Mowing and removing infected seed heads"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Black sooty fungal spores in flower spikes"
+    ],
+    "prevention": [
+      "Sunlight and occasional mowing"
+    ],
+    "treatment": [
+      "Natural biological balance"
+    ],
+    "toxicityWarning": "Completely safe; sacred and medicinal.",
+    "edibleParts": [
+      "Fresh grass juice (Ayurvedic therapeutic use)"
+    ],
+    "economicImportance": "Used for lawn turf, pasture grazing, soil erosion control, and religious rituals across India.",
+    "synonyms": [
+      "Durva",
+      "Garika",
+      "Arugampul",
+      "Karuka",
+      "Bermuda Grass"
+    ],
+    "identificationKeywords": [
+      "doob grass",
+      "cynodon dactylon",
+      "durva",
+      "arugampul",
+      "garika",
+      "bermuda grass",
+      "ganesha"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Doob Grass (Durva / Bermuda Grass)",
+        "description": "Hardy creeping grass sacred to Lord Ganesha, used in Ayurveda and as tough pasture turf."
+      },
+      "hi": {
+        "commonName": "दूब घास (Doob / Durva)",
+        "description": "भगवान गणेश को प्रिय पवित्र घास, जो अत्यंत कठिन परिस्थितियों में भी हरी रहती है और रक्तपित्त नाशक है।"
+      },
+      "kn": {
+        "commonName": "ಗರಿಕೆ ಹುಲ್ಲು (Garike Hullu)",
+        "description": "ಗಣೇಶನ ಪೂಜೆಗೆ ಪ್ರಿಯವಾದ ಪವಿತ್ರ ಹುಲ್ಲು; ಆಯುರ್ವೇದದಲ್ಲಿ ದೇಹಕ್ಕೆ ತಂಪು ನೀಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      },
+      "ta": {
+        "commonName": "அருகம்புல் (Arugampul)",
+        "description": "விநாயகர் வழிபாட்டிற்குரிய புனித மூலிகை புல்; உடலின் நச்சுக்களை நீக்கும் அருமருந்து."
+      },
+      "te": {
+        "commonName": "గరిక (Garika / Durva)",
+        "description": "వినాయక పూజలో విశేషమైన పవిత్ర గడ్డి; శరీర వేడిని తగ్గించే అద్భుత ఔషధం."
+      },
+      "ml": {
+        "commonName": "കറുകപ്പുല്ല് (Karukappullu)",
+        "description": "ഗണപതിപൂജയ്ക്ക് അത്യന്താപേക്ഷിതമായ പവിത്രവും ഔഷധഗുണവുമുള്ള പുല്ല്."
+      },
+      "mr": {
+        "commonName": "दुर्वा (Durva)",
+        "description": "श्री गणेशाला अत्यंत प्रिय असलेली पवित्र वनस्पती व शरीरातील उष्णता कमी करणारी औषधी."
+      },
+      "gu": {
+        "commonName": "ધરો / દૂર્વા (Dharo / Durva)",
+        "description": "ગણેશજીને પ્રિય પવિત્ર ઘાસ, જે ઔષધિ તરીકે પણ અત્યંત ગુણકારી છે."
+      },
+      "bn": {
+        "commonName": "দুর্বা ঘাস (Durba Ghas)",
+        "description": "পূজায় ব্যবহৃত পরম পবিত্র ঘাস যা শরীর ঠান্ডা রাখতে ও রক্তক্ষরণ বন্ধে উপকারী।"
+      },
+      "pa": {
+        "commonName": "ਦੁੱਬ ਘਾਹ (Dubb Gha)",
+        "description": "ਹਰ ਹਾਲਤ ਵਿੱਚ ਹਰਾ ਰਹਿਣ ਵਾਲਾ ਪਵਿੱਤਰ ਅਤੇ ਔਸ਼ਧੀ ਗੁਣਾਂ ਵਾਲਾ ਘਾਹ।"
+      },
+      "as": {
+        "commonName": "দূবৰি বন (Dubori Bon)",
+        "description": "পূজা-পাৰ্বণত অপৰিহাৰ্য পৱিত্ৰ আৰু ঔষধি গুণযুক্ত বন।"
+      },
+      "or": {
+        "commonName": "ଦୁବ ଘାସ (Duba Ghasa)",
+        "description": "ପୂଜାରେ ବ୍ୟବହୃତ ପବିତ୍ର ଘାସ ଏବଂ ରକ୍ତପିତ୍ତ ନିବାରଣ ପାଇଁ ଉତ୍ତମ ଔଷଧ।"
+      },
+      "ur": {
+        "commonName": "دوب گھاس (Doob Ghas)",
+        "description": "سخت جان اور ہر موسم میں سرسبز رہنے والی جڑی بوٹی اور چراگاہی گھاس۔"
+      }
+    },
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "दूब घास (Doob)",
+      "kannada": "ಗರಿಕೆ (Garike)",
+      "tamil": "அருகம்புல் (Arugampul)",
+      "telugu": "గరిక (Garika)",
+      "marathi": "दुर्वा (Durva)",
+      "bengali": "দুর্বা (Durba)",
+      "gujarati": "ધરો (Dharo)",
+      "punjabi": "ਦੁੱਬ (Dubb)",
+      "malayalam": "കറുക (Karuka)",
+      "odia": "ଦୁବ (Duba)",
+      "assamese": "দূবৰি (Dubori)",
+      "urdu": "دوب گھاس (Doob)"
+    },
+    "climate": "Adaptable to tropical, subtropical, and warm temperate zones",
+    "soil": "All soils including sandy, alkaline, saline, and gravelly bund soils",
+    "preferredPh": "5.5 - 8.5",
+    "temperature": "5°C - 45°C",
+    "rainfall": "400 - 2500 mm",
+    "sowingInformation": "Vegetative sprigging or stolon planting on bunds and lawns",
+    "harvestingInformation": "Cut upper green shoots for ritual and juice extraction throughout the year",
+    "growthDuration": "Permanent perennial ground cover",
+    "nutrientRequirements": "Minimal; thrives on poor soils",
+    "symptoms": [
+      "Chewed grass leaf tips"
+    ],
+    "treatmentGuidance": [
+      "Bio-control using neem spray if lawn turf attacked"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Plant on field bunds and ditch slopes; its dense fibrous root net prevents soil erosion during heavy monsoon rains."
+    ],
+    "iconType": "leaf"
+  }
+]

@@ -1,0 +1,1924 @@
+[
+  {
+    "id": "neem",
+    "commonName": "Neem",
+    "scientificName": "Azadirachta indica",
+    "family": "Meliaceae",
+    "genus": "Azadirachta",
+    "species": "indica",
+    "category": "Medicinal / Tree",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "नीम (Neem)",
+      "kannada": "ಬೇವು (Bevu / Olle Bevu)",
+      "tamil": "வேப்பமரம் (Veppamaram / Veppai)",
+      "telugu": "వేప చెట్టు (Vepa Chettu)",
+      "marathi": "कडुनिंब (Kadunimb)",
+      "bengali": "নিম গাছ (Nim)",
+      "gujarati": "લીમડો (Limdo)",
+      "punjabi": "ਨਿੰਮ (Nimm)",
+      "malayalam": "വേപ്പ് (Veppu)",
+      "odia": "ନିମ (Nima)"
+    },
+    "season": "Perennial evergreen tree; flowering March - May, yellow fruit harvest June - August",
+    "climate": "Sub-tropical to tropical; extraordinarily drought-tolerant and heat-resistant",
+    "soil": "Thrives on almost all soils including stony, shallow, sandy, acidic, and alkaline soils; avoids only waterlogged soils",
+    "preferredPh": "5.0 - 8.5",
+    "temperature": "12°C - 48°C (withstands extreme desert heat)",
+    "waterRequirements": "Very low; once established after 2 years, requires no artificial irrigation",
+    "rainfall": "400 - 1200 mm",
+    "sowingInformation": "Fresh seeds sown in polythene nursery bags; plant 6-month-old saplings in 60x60x60cm pits at 5x5m (agro-forestry) or 8x8m (orchard)",
+    "harvestingInformation": "Harvest ripe yellow berries from ground or gentle shaking of branches; depulp and sun-dry seeds in shade",
+    "growthDuration": "Perennial tree living 150-200 years; begins fruiting at year 4-5",
+    "nutrientRequirements": "Hardy tree; application of 10kg FYM per year in initial 3 years enriches growth; adult trees self-fertilize through heavy leaf fall",
+    "commonDiseases": [
+      {
+        "name": "Twig Blight & Leaf Spot",
+        "scientificPathogen": "Colletotrichum gloeosporioides / Pseudocercospora",
+        "category": "fungal",
+        "symptoms": [
+          "Small circular brown necrotic spots on leaves with premature yellowing and leaf shedding in high humidity"
+        ],
+        "prevention": [
+          "Generally disease-free due to natural antifungal bio-compounds (Azadirachtin, Nimbin, Salannin)"
+        ],
+        "treatmentGuidance": [
+          "Copper Oxychloride (0.25%) spray if severe nursery infection occurs"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "commonPests": [
+      "Tea Mosquito Bug (Helopeltis antonii)",
+      "Scale Insects",
+      "Neem Leaf Webber"
+    ],
+    "symptoms": [
+      "Brown necrotic patches on tender flush and shoot tip withering"
+    ],
+    "prevention": [
+      "Natural resistance against >95% of insects due to anti-feedant and repellent terpenes",
+      "Generally disease-free due to natural antifungal bio-compounds (Azadirachtin, Nimbin, Salannin)"
+    ],
+    "treatmentGuidance": [
+      "Prune webbed branches; spray systemic insecticide in rare heavy infestations in nursery"
+    ],
+    "uses": [
+      "Bio-pesticide production: Neem Seed Kernel Extract (NSKE 5%) & Azadirachtin",
+      "Neem cake organic soil conditioner and nematode repellent",
+      "Ayurvedic herbal medicines, dental datun twigs, soaps, and veterinary health",
+      "Neem-coated urea manufacturing by Government of India to prevent fertilizer diversion"
+    ],
+    "regions": [
+      "Ubiquitous throughout India: Uttar Pradesh, Rajasthan, Gujarat, Karnataka, Maharashtra, Tamil Nadu, Andhra Pradesh, Madhya Pradesh"
+    ],
+    "searchKeywords": [
+      "neem",
+      "azadirachta indica",
+      "bevu",
+      "veppamaram",
+      "vepa",
+      "kadunimb",
+      "limdo",
+      "nimm",
+      "tree",
+      "medicinal",
+      "biopesticide"
+    ],
+    "farmerTips": [
+      "Applying 250 kg/acre Neem Cake in the root zone before transplanting vegetables completely halts root-knot nematodes and protects crops from soil-borne fungal pathogens"
+    ],
+    "iconType": "tree",
+    "subCategory": "Agricultural & Native Trees",
+    "description": "Neem (Azadirachta indica) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Ubiquitous throughout India: Uttar Pradesh, Rajasthan, Gujarat, Karnataka, Maharashtra, Tamil Nadu, Andhra Pradesh, Madhya Pradesh"
+    ],
+    "indianStates": [
+      "Ubiquitous throughout India: Uttar Pradesh, Rajasthan, Gujarat, Karnataka, Maharashtra, Tamil Nadu, Andhra Pradesh, Madhya Pradesh"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Perennial Tree / Shrub",
+    "soilRequirements": "Thrives on almost all soils including stony, shallow, sandy, acidic, and alkaline soils; avoids only waterlogged soils",
+    "temperatureRange": "12°C - 48°C (withstands extreme desert heat)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Fresh seeds sown in polythene nursery bags; plant 6-month-old saplings in 60x60x60cm pits at 5x5m (agro-forestry) or 8x8m (orchard)",
+    "cultivationInformation": "Fresh seeds sown in polythene nursery bags; plant 6-month-old saplings in 60x60x60cm pits at 5x5m (agro-forestry) or 8x8m (orchard). Harvest ripe yellow berries from ground or gentle shaking of branches; depulp and sun-dry seeds in shade. Growth cycle: Perennial tree living 150-200 years; begins fruiting at year 4-5. Fertilizer: Hardy tree; application of 10kg FYM per year in initial 3 years enriches growth; adult trees self-fertilize through heavy leaf fall.",
+    "diseaseSymptoms": [
+      "Small circular brown necrotic spots on leaves with premature yellowing and leaf shedding in high humidity"
+    ],
+    "treatment": [
+      "Prune webbed branches; spray systemic insecticide in rare heavy infestations in nursery",
+      "Copper Oxychloride (0.25%) spray if severe nursery infection occurs"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Neem",
+      "Azadirachta indica",
+      "neem",
+      "azadirachta indica",
+      "bevu",
+      "veppamaram",
+      "vepa",
+      "kadunimb",
+      "limdo",
+      "nimm",
+      "tree",
+      "medicinal",
+      "biopesticide"
+    ],
+    "identificationKeywords": [
+      "neem",
+      "azadirachta indica",
+      "bevu",
+      "veppamaram",
+      "vepa",
+      "kadunimb",
+      "limdo",
+      "nimm",
+      "tree",
+      "medicinal",
+      "biopesticide"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "hi": {
+        "commonName": "नीम (Neem)",
+        "description": "नीम (Neem) - वैज्ञानिक नाम: Azadirachta indica।"
+      },
+      "kn": {
+        "commonName": "ಬೇವು (Bevu / Olle Bevu)",
+        "description": "ಬೇವು (Bevu / Olle Bevu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Azadirachta indica।"
+      },
+      "ta": {
+        "commonName": "வேப்பமரம் (Veppamaram / Veppai)",
+        "description": "வேப்பமரம் (Veppamaram / Veppai) - அறிவியல் பெயர்: Azadirachta indica."
+      },
+      "te": {
+        "commonName": "వేప చెట్టు (Vepa Chettu)",
+        "description": "వేప చెట్టు (Vepa Chettu) - శాస్త్రీయ నామం: Azadirachta indica."
+      },
+      "ml": {
+        "commonName": "വേപ്പ് (Veppu)",
+        "description": "വേപ്പ് (Veppu) - ശാസ്ത്രീയ നാമം: Azadirachta indica."
+      },
+      "mr": {
+        "commonName": "कडुनिंब (Kadunimb)",
+        "description": "कडुनिंब (Kadunimb) - शास्त्रीय नाव: Azadirachta indica।"
+      },
+      "gu": {
+        "commonName": "લીમડો (Limdo)",
+        "description": "લીમડો (Limdo) - વૈજ્ઞાનિક નામ: Azadirachta indica।"
+      },
+      "bn": {
+        "commonName": "নিম গাছ (Nim)",
+        "description": "নিম গাছ (Nim) - বৈজ্ঞানিক নাম: Azadirachta indica।"
+      },
+      "pa": {
+        "commonName": "ਨਿੰਮ (Nimm)",
+        "description": "ਨਿੰਮ (Nimm) - ਵਿਗਿਆਨਕ ਨਾਮ: Azadirachta indica।"
+      },
+      "as": {
+        "commonName": "Neem",
+        "description": "Neem - বৈজ্ঞানিক নাম: Azadirachta indica।"
+      },
+      "or": {
+        "commonName": "ନିମ (Nima)",
+        "description": "ନିମ (Nima) - ବୈଜ୍ଞାନିକ ନାମ: Azadirachta indica।"
+      },
+      "ur": {
+        "commonName": "Neem",
+        "description": "Neem - سائنسی نام: Azadirachta indica۔"
+      },
+      "ks": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "kok": {
+        "commonName": "कडुनिंब (Kadunimb)",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "ne": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "sa": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "mai": {
+        "commonName": "नीम (Neem)",
+        "description": "नीम (Neem) (Azadirachta indica)"
+      },
+      "mni": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "brx": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "doi": {
+        "commonName": "ਨਿੰਮ (Nimm)",
+        "description": "Neem (Azadirachta indica)"
+      },
+      "sat": {
+        "commonName": "Neem",
+        "description": "Neem (Azadirachta indica)"
+      }
+    }
+  },
+  {
+    "id": "peepal",
+    "commonName": "Peepal (Sacred Fig)",
+    "scientificName": "Ficus religiosa",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "religiosa",
+    "category": "Tree",
+    "subCategory": "Native Indian Trees",
+    "description": "Large deciduous sacred tree with characteristic heart-shaped leaves ending in a distinct slender drip-tip tail. Bark is smooth and light grey.",
+    "identificationFeatures": [
+      "Foliage: Cordate, leathery leaves with prolonged caudate tip (2-6 cm tail)",
+      "Bark: Smooth, grey with shallow vertical fissures",
+      "Fruit: Paired sessile figs turning dark purple to black when ripe"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Indo-Gangetic Plain",
+      "Western & Eastern Ghats"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "West Bengal",
+      "Rajasthan"
+    ],
+    "habitat": "Roadsides, temple groves, riverbanks, village commons, and dry mixed deciduous forests",
+    "season": "Perennial",
+    "growthHabit": "Large broad-crowned spreading tree (up to 30 m tall)",
+    "soilRequirements": "Tolerates wide soil types including alluvial, rocky, calcareous, and degraded soils",
+    "waterRequirements": "Low water requirement; drought resistant",
+    "temperatureRange": "5°C - 45°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Seeds, stem cuttings, or air-layering",
+    "uses": [
+      "Ayurvedic pharmacopeia",
+      "Shade & ecology",
+      "Air purification"
+    ],
+    "cultivationInformation": "Plant saplings at 10-12 m spacing during monsoon. Minimal irrigation required after 2 years.",
+    "commonPests": [
+      "Mealybugs",
+      "Scale insects"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Fig Leaf Spot & Rust",
+        "scientificPathogen": "Cerotelium fici",
+        "category": "fungal",
+        "symptoms": [
+          "Small yellowish-brown spots on leaf undersides with angular margins"
+        ],
+        "prevention": [
+          "Prune overcrowding branches for sunlight penetration",
+          "Collect and compost fallen diseased leaves"
+        ],
+        "treatmentGuidance": [
+          "Foliar application of Copper Oxychloride 0.25% if severe defoliation threatens sapling health"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Brown angular foliar spots",
+      "Premature seasonal leaf fall"
+    ],
+    "prevention": [
+      "Avoid stagnant root waterlogging in nursery stage"
+    ],
+    "treatment": [
+      "Standard copper-based protective sprays if saplings infected"
+    ],
+    "toxicityWarning": "Non-toxic; latex may cause mild skin irritation in sensitive individuals.",
+    "edibleParts": [
+      "Ripe figs (wild food / emergency edible)"
+    ],
+    "economicImportance": "High ecological, religious, and agroforestry value; timber used for packing cases and charcoal.",
+    "synonyms": [
+      "Ashvattha",
+      "Bodhi Tree",
+      "Sacred Ficus"
+    ],
+    "identificationKeywords": [
+      "peepal",
+      "pipal",
+      "sacred fig",
+      "ficus religiosa",
+      "ashvattha",
+      "bodhi tree"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Peepal (Sacred Fig)",
+        "description": "Sacred Fig with heart-shaped leaves with distinct slender tips."
+      },
+      "hi": {
+        "commonName": "पीपल (Peepal)",
+        "description": "पीपल एक विशाल पवित्र वृक्ष है जिसके पत्तों पर लंबी पूंछ जैसी नोक होती है।"
+      },
+      "kn": {
+        "commonName": "ಅರಳಿ ಮರ (Arali Mara)",
+        "description": "ಅರಳಿ ಮರವು ಪವಿತ್ರ ಹಾಗೂ ಆಯುರ್ವೇದಿಕ ಪ್ರಾಮುಖ್ಯತೆಯುಳ್ಳ ದೊಡ್ಡ ಮರವಾಗಿದೆ."
+      },
+      "ta": {
+        "commonName": "அரச மரம் (Arasa Maram)",
+        "description": "நீண்ட கூர்மையான நுனியுடன் கூடிய இதய வடிவ இலைகளைக் கொண்ட புனித மரம்."
+      },
+      "te": {
+        "commonName": "రావి చెట్టు (Ravi Chettu)",
+        "description": "ఆధ్యాత్మిక మరియు ఔషధ విలువలు కలిగిన ప్రసిద్ధ చెట్టు."
+      },
+      "ml": {
+        "commonName": "അരയാൽ (Arayal)",
+        "description": "ഹൃദയാകാരത്തിലുള്ള ഇലകളുള്ള പവിത്ര വൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "पिंपळ (Pimpal)",
+        "description": "लांब टोक असलेली हृदयाच्या आकाराची पाने असणारे मोठे पवित्र झाड."
+      },
+      "gu": {
+        "commonName": "પીપળો (Piplo)",
+        "description": "પાનના છેડે લાંબી અણી ધરાવતું જાણીતું પવિત્ર વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "অশ্বত্থ (Ashwattha / Pipal)",
+        "description": "লম্বা লেজযুক্ত ডগা বিশিষ্ট পানপাতার মতো পাতার বিশাল পবিত্র বৃক্ষ।"
+      },
+      "pa": {
+        "commonName": "ਪਿੱਪਲ (Pippal)",
+        "description": "ਲੰਬੀ ਨੋਕ ਵਾਲੇ ਪੱਤਿਆਂ ਵਾਲਾ ਵੱਡਾ ਪਵਿੱਤਰ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "আঁহত (Ahat)",
+        "description": "দীঘলীয়া আগযুক্ত পাতেৰে গঠিত ডাঙৰ পৱিত্ৰ গছ।"
+      },
+      "or": {
+        "commonName": "ଅଶ୍ୱତ୍ଥ / ଓସ୍ତ (Aswattha / Osta)",
+        "description": "ଲମ୍ବା ଅଗ ଥିବା ହୃଦୟାକାର ପତ୍ର ବିଶିଷ୍ଟ ପବିତ୍ର ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "پیپل (Peepal)",
+        "description": "دل کی شکل کے پتوں والا مشہور اور تناور مقدس درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "पीपल (Peepal)",
+      "kannada": "ಅರಳಿ ಮರ (Arali Mara)",
+      "tamil": "அரச மரம் (Arasa Maram)",
+      "telugu": "రావి చెట్టు (Ravi Chettu)",
+      "marathi": "पिंपळ (Pimpal)",
+      "bengali": "অশ্বত্থ (Ashwattha)",
+      "gujarati": "પીપળો (Piplo)",
+      "punjabi": "ਪਿੱਪਲ (Pippal)",
+      "malayalam": "അരയാൽ (Arayal)",
+      "odia": "ଓସ୍ତ (Osta)",
+      "assamese": "আঁহত (Ahat)",
+      "urdu": "پیپل (Peepal)"
+    },
+    "climate": "Tropical & Subtropical across plains and foothills",
+    "soil": "Tolerant of all well-drained soils, alluvial loams to rocky banks",
+    "preferredPh": "6.5 - 8.2",
+    "temperature": "5°C - 45°C",
+    "rainfall": "500 - 3000 mm",
+    "sowingInformation": "Nursery seedling preparation in monsoon, transplanting at 10 m spacing",
+    "harvestingInformation": "Bark collected sustainably in small strips without ring-barking; leaves collected year-round",
+    "growthDuration": "Long-lived perennial (100+ years)",
+    "nutrientRequirements": "Organic compost around sapling root zone during early years",
+    "symptoms": [
+      "Angular rust spots on foliage"
+    ],
+    "treatmentGuidance": [
+      "Apply neem seed kernel extract (NSKE 5%) on young saplings if attacked by chewing caterpillars"
+    ],
+    "regions": [
+      "Pan-India (all states)"
+    ],
+    "farmerTips": [
+      "Plant away from farm buildings as penetrating deep roots can crack concrete structures."
+    ],
+    "iconType": "tree"
+  },
+  {
+    "id": "banyan",
+    "commonName": "Banyan (Bargad / National Tree of India)",
+    "scientificName": "Ficus benghalensis",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "benghalensis",
+    "category": "Tree",
+    "subCategory": "Native Indian Trees",
+    "description": "The National Tree of India. Massive spreading canopy supported by aerial prop roots that anchor into the soil and form secondary trunks.",
+    "identificationFeatures": [
+      "Foliage: Thick, coriaceous, ovate leaves (10-20 cm) with prominent pale veins",
+      "Prop Roots: Aerial pillar-like hanging roots that enter soil",
+      "Bark: Smooth greyish-white bark producing milky latex"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent"
+    ],
+    "indianStates": [
+      "Pan-India",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Uttar Pradesh",
+      "West Bengal"
+    ],
+    "habitat": "Deciduous and semi-evergreen forests, village commons, roadsides, and agro-pastoral landscapes",
+    "season": "Perennial",
+    "growthHabit": "Massive spreading evergreen or semi-deciduous tree",
+    "soilRequirements": "Adaptable to alluvial, sandy, and red clay soils",
+    "waterRequirements": "Low to moderate once established",
+    "temperatureRange": "10°C - 46°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Stem cuttings and seeds dispersed by frugivorous birds",
+    "uses": [
+      "Ayurvedic astringents",
+      "Agro-forestry windbreak",
+      "Soil binder"
+    ],
+    "cultivationInformation": "Planted on farm boundaries and pasture peripheries with 20 m clearance.",
+    "commonPests": [
+      "Scale insects",
+      "Thrips"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Sooty Mold",
+        "scientificPathogen": "Capnodium sp.",
+        "category": "fungal",
+        "symptoms": [
+          "Black powdery film on leaf upper surfaces following insect honeydew"
+        ],
+        "prevention": [
+          "Control sucking insects like mealybugs and aphids"
+        ],
+        "treatmentGuidance": [
+          "Spray starch solution 2% or neem oil spray to flake off sooty mold film"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Black coating over leaf blade",
+      "Leaf shedding in heavy infestation"
+    ],
+    "prevention": [
+      "Adequate crown spacing"
+    ],
+    "treatment": [
+      "Neem oil 3% spray on saplings"
+    ],
+    "toxicityWarning": "Milky latex is mildly irritating to sensitive eyes.",
+    "edibleParts": [
+      "Figs consumed by wildlife; aerial root tips historically used as emergency toothbrushes"
+    ],
+    "economicImportance": "Cultural symbol, windbreak, soil conservation, and Ayurvedic raw material.",
+    "synonyms": [
+      "Vata",
+      "Bargad",
+      "Indian Banyan",
+      "Barh"
+    ],
+    "identificationKeywords": [
+      "banyan",
+      "bargad",
+      "ficus benghalensis",
+      "vata",
+      "national tree",
+      "prop roots"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Banyan (National Tree of India)",
+        "description": "Massive spreading tree with aerial pillar prop roots; India national tree."
+      },
+      "hi": {
+        "commonName": "बरगद (Bargad / Vata)",
+        "description": "भारत का राष्ट्रीय वृक्ष, जिसकी जटाएं (वायवीय जड़ें) जमीन में जाकर नए तने बनाती हैं।"
+      },
+      "kn": {
+        "commonName": "ಆಲದ ಮರ (Aalada Mara)",
+        "description": "ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ವೃಕ್ಷ; ಬೃಹತ್ ಕೊಂಬೆಗಳು ಮತ್ತು ಬಿಳಲುಗಳನ್ನೊಳಗೊಂಡ ಪವಿತ್ರ ಮರ."
+      },
+      "ta": {
+        "commonName": "ஆல மரம் (Aala Maram)",
+        "description": "விழுதுகளைக் கொண்டு பரந்து விரிந்து வளரும் இந்தியாவின் தேசிய மரம்."
+      },
+      "te": {
+        "commonName": "మర్రి చెట్టు (Marri Chettu)",
+        "description": "ఊడలతో విస్తారంగా పెరిగే భారతదేశ జాతీయ వృక్షం."
+      },
+      "ml": {
+        "commonName": "പേരാൽ (Peral)",
+        "description": "വിഴുതുകളോടുകൂടിയ വലിയ പടർന്നുപന്തലിക്കുന്ന മരം."
+      },
+      "mr": {
+        "commonName": "वड (Vad)",
+        "description": "पारंब्या असणारे विशाल व पवित्र झाड; भारताचा राष्ट्रीय वृक्ष."
+      },
+      "gu": {
+        "commonName": "વડ (Vad)",
+        "description": "વિશાળ વડવાઈઓ ધરાવતું ભારતનું રાષ્ટ્રીય વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "বটগাছ (Bot Gach)",
+        "description": "ঝুরি নামানো বিশাল ছাতার মতো বিস্তৃত ছায়াদায়ী জাতীয় বৃক্ষ।"
+      },
+      "pa": {
+        "commonName": "ਬੋਹੜ (Bohad)",
+        "description": "ਲੰਬੀਆਂ ਜੜ੍ਹਾਂ (ਦਾੜ੍ਹੀਆਂ) ਵਾਲਾ ਵਿਸ਼ਾਲ ਅਤੇ ਛਾਂਦਾਰ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "বট গছ (Bot Gos)",
+        "description": "শিপা ওলমি থকা বিশাল ছাঁয়াযুক্ত পৱিত্ৰ গছ।"
+      },
+      "or": {
+        "commonName": "ବର ଗଛ (Bara Gachha)",
+        "description": "ଓହଳ ଥିବା ବିଶାଳକାୟ ଛାୟାପ୍ରଦ ଜାତୀୟ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "برگد (Bargad)",
+        "description": "گھنے سایہ اور لٹکتی ہوئی داڑھیوں (جڑوں) والا بھارت کا قومی درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "बरगद (Bargad)",
+      "kannada": "ಆಲದ ಮರ (Aalada Mara)",
+      "tamil": "ஆல மரம் (Aala Maram)",
+      "telugu": "మర్రి చెట్టు (Marri Chettu)",
+      "marathi": "वड (Vad)",
+      "bengali": "বটগাছ (Bot Gach)",
+      "gujarati": "વડ (Vad)",
+      "punjabi": "ਬੋਹੜ (Bohad)",
+      "malayalam": "പേരാൽ (Peral)",
+      "odia": "ବର ଗଛ (Bara Gachha)",
+      "assamese": "বট গছ (Bot Gos)",
+      "urdu": "برگد (Bargad)"
+    },
+    "climate": "Tropical & Subtropical across Indian plains",
+    "soil": "Coarse gravelly soils to fertile river alluvium",
+    "preferredPh": "6.0 - 8.0",
+    "temperature": "10°C - 46°C",
+    "rainfall": "500 - 4000 mm",
+    "sowingInformation": "Branch truncheons (cuttings) or sapling planting during July-August",
+    "harvestingInformation": "Prop root fibres and bark harvested non-destructively for Ayurvedic preparations",
+    "growthDuration": "Centuries-long life cycle",
+    "nutrientRequirements": "No supplemental fertilizer needed in farm settings",
+    "symptoms": [
+      "Sooty honeydew on foliage"
+    ],
+    "treatmentGuidance": [
+      "Natural predatory ladybird beetles naturally manage scale colonies"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Excellent windbreak and livestock shade along outer perimeter of large agro-farms."
+    ],
+    "iconType": "tree"
+  },
+  {
+    "id": "teak",
+    "commonName": "Teak (Saagwan)",
+    "scientificName": "Tectona grandis",
+    "family": "Lamiaceae",
+    "genus": "Tectona",
+    "species": "grandis",
+    "category": "Tree",
+    "subCategory": "Timber & Agroforestry Trees",
+    "description": "Premier tropical hardwood timber tree of India. Known for dimensional stability, high natural oil content, and resistance to termites and rot.",
+    "identificationFeatures": [
+      "Foliage: Very large, ovate-elliptic leaves (30-60 cm) with rough sandpapery upper surface and tomentose underside",
+      "Bark: Fibrous grey-brown bark peeling in thin strips",
+      "Flowers: Large erect terminal panicles of small white fragrant flowers"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Central & Southern India",
+      "Western Ghats",
+      "Deccan Plateau"
+    ],
+    "indianStates": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "Odisha",
+      "Andhra Pradesh",
+      "Gujarat"
+    ],
+    "habitat": "Tropical moist and dry deciduous forests on well-drained slopes",
+    "season": "Perennial",
+    "growthHabit": "Tall deciduous timber tree reaching 30-40 m with straight cylindrical bole",
+    "soilRequirements": "Deep, fertile, well-drained alluvial or loam soils rich in calcium and magnesium",
+    "waterRequirements": "Moderate; sensitive to stagnant moisture and frost",
+    "temperatureRange": "12°C - 42°C",
+    "sunlightRequirements": "Strictly light-demanding (intolerant of overhead shade)",
+    "propagation": "Stump planting (prepared from 1-year-old nursery seedlings) or tissue-cultured plantlets",
+    "uses": [
+      "High grade timber",
+      "Agroforestry boundary asset"
+    ],
+    "cultivationInformation": "Plant stumps at 2m x 2m or 3m x 3m during early monsoon. Thinning performed at year 5, 10, and 15.",
+    "commonPests": [
+      "Teak defoliator caterpillar",
+      "Skeletonizer"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Teak Leaf Rust",
+        "scientificPathogen": "Olivea tectonae",
+        "category": "fungal",
+        "symptoms": [
+          "Yellowish-orange pustules on lower leaf surface leading to premature leaf shedding"
+        ],
+        "prevention": [
+          "Maintain proper plantation spacing and weed eradication"
+        ],
+        "treatmentGuidance": [
+          "Spray Mancozeb 0.2% or copper oxychloride in young nursery beds if defoliation is severe"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Premature leaf browning and defoliation during post-monsoon"
+    ],
+    "prevention": [
+      "Preserve natural wasp and bird predators",
+      "Silvicultural weed clearing"
+    ],
+    "treatment": [
+      "Biological control using Bacillus thuringiensis (Bt) for defoliator caterpillar outbreaks"
+    ],
+    "toxicityWarning": "Non-toxic; sawdust may irritate respiratory tract during machining.",
+    "edibleParts": [
+      "None"
+    ],
+    "economicImportance": "Top commercial hardwood in India; fetches premium prices in timber mandis.",
+    "synonyms": [
+      "Sagwan",
+      "Saagon",
+      "Thekku",
+      "Sagani"
+    ],
+    "identificationKeywords": [
+      "teak",
+      "saagwan",
+      "tectona grandis",
+      "thekku",
+      "timber",
+      "sagwan"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Teak (Saagwan)",
+        "description": "Premier Indian timber tree with rough giant leaves and termite-resistant heartwood."
+      },
+      "hi": {
+        "commonName": "सागवान (Saagwan / Teak)",
+        "description": "भारत की सबसे मूल्यवान इमारती लकड़ी देने वाला पेड़, जिसकी लकड़ी में दीमक नहीं लगती।"
+      },
+      "kn": {
+        "commonName": "ತೇಗದ ಮರ (Thega / Sagwani)",
+        "description": "ಭಾರತದ ಅತ್ಯಂತ ಬೆಲೆಬಾಳುವ ಗಟ್ಟಿಮುಟ್ಟಾದ ಮರದ ಕಟ್ಟಿಗೆ ನೀಡುವ ವೃಕ್ಷ."
+      },
+      "ta": {
+        "commonName": "தேக்கு மரம் (Thekku)",
+        "description": "உயர் மதிப்புமிக்க மரச்சாமான்கள் செய்ய பயன்படும் உறுதியான மரம்."
+      },
+      "te": {
+        "commonName": "టేకు చెట్టు (Teku Chettu)",
+        "description": "అత్యంత విలువైన గృహోపకరణ కలపను అందించే ముఖ్యమైన చెట్టు."
+      },
+      "ml": {
+        "commonName": "തേക്ക് (Thekku)",
+        "description": "ഉയർന്ന നിലവാരമുള്ള തടി നൽകുന്ന വിഖ്യാതമായ വനവൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "सागवान (Sagwan)",
+        "description": "उत्कृष्ट दर्जाचे लाकूड देणारे मौल्यवान व मजबूत झाड."
+      },
+      "gu": {
+        "commonName": "સાગ (Saag / Sagwan)",
+        "description": "ઉત્તમ ગુણવત્તાવાળું ઈમારતી લાકડું આપતું કિંમતી વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "সেগুন (Segun)",
+        "description": "উচ্চমানের দীর্ঘস্থায়ী আসবাবপত্রের কাঠের জন্য বিখ্যাত মূল্যবান গাছ।"
+      },
+      "pa": {
+        "commonName": "ਸਾਗਵਾਨ (Sagwan)",
+        "description": "ਮਹਿੰਗੀ ਅਤੇ ਮਜ਼ਬੂਤ ਲੱਕੜ ਦੇਣ ਵਾਲਾ ਵਪਾਰਕ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "চেগুন (Segun)",
+        "description": "মূল্যবান কাঠ উৎপাদনকাৰী অসম আৰু ভাৰতৰ প্ৰধান গছ।"
+      },
+      "or": {
+        "commonName": "ଶାଗୁଆନ (Saguan)",
+        "description": "ଘରକରଣା କାଠ ପାଇଁ ସର୍ବୋତ୍ତମ ମୂଲ୍ୟବାନ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "ساگوان (Sagwan)",
+        "description": "دیمک سے محفوظ اور انتہائی قیمتی عمارتی لکڑی کا درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "सागवान (Saagwan)",
+      "kannada": "ತೇಗ (Thega)",
+      "tamil": "தேக்கு (Thekku)",
+      "telugu": "టేకు (Teku)",
+      "marathi": "सागवान (Sagwan)",
+      "bengali": "সেগুন (Segun)",
+      "gujarati": "સાગ (Saag)",
+      "punjabi": "ਸਾਗਵਾਨ (Sagwan)",
+      "malayalam": "തേക്ക് (Thekku)",
+      "odia": "ଶାଗୁଆନ (Saguan)",
+      "assamese": "চেগুন (Segun)",
+      "urdu": "ساگوان (Sagwan)"
+    },
+    "climate": "Warm humid to sub-humid tropical climate",
+    "soil": "Deep, rich, well-drained alluvial or basaltic loam; requires calcium",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "15°C - 40°C",
+    "rainfall": "1200 - 2500 mm",
+    "sowingInformation": "Stump planting with monsoon onset in 30x30x30 cm pits with organic manure",
+    "harvestingInformation": "Commercial timber rotation at 20-30 years; periodic thinning at 5, 10, 15 years yields pole timber",
+    "growthDuration": "20 to 30 years for mature timber",
+    "nutrientRequirements": "NPK 50:25:25 g per plant during 1st year, increasing with age",
+    "symptoms": [
+      "Complete leaf skeletonization leaving only net of veins"
+    ],
+    "treatmentGuidance": [
+      "Spray neem oil 3% or NSKE 5% on young trees if defoliators strike before monsoon ends"
+    ],
+    "regions": [
+      "Central India",
+      "Western Ghats",
+      "Deccan"
+    ],
+    "farmerTips": [
+      "Plant along farm borders at 3-meter intervals as a long-term economic pension plan."
+    ],
+    "iconType": "tree"
+  },
+  {
+    "id": "shisham",
+    "commonName": "Shisham (Indian Rosewood)",
+    "scientificName": "Dalbergia sissoo",
+    "family": "Fabaceae",
+    "genus": "Dalbergia",
+    "species": "sissoo",
+    "category": "Tree",
+    "subCategory": "Timber & Agroforestry Trees",
+    "description": "Hardy native nitrogen-fixing timber tree of northern and central India with light green pinnate compound leaves and golden-brown heartwood.",
+    "identificationFeatures": [
+      "Foliage: Alternate odd-pinnate leaves with 3-5 alternate roundish leaflets",
+      "Flowers: Small, pale yellowish-white, fragrant in axillary panicles",
+      "Pods: Flat, linear-lanceolate dry pods containing 1-4 seeds"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indo-Gangetic Plain",
+      "Himalayan Foothills",
+      "Punjab Plains"
+    ],
+    "indianStates": [
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Bihar",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "West Bengal"
+    ],
+    "habitat": "Alluvial riverbanks, canal banks, agricultural field bunds, and roadside avenues",
+    "season": "Perennial",
+    "growthHabit": "Medium to large deciduous tree (15-25 m) with light spreading crown",
+    "soilRequirements": "Prefers porous alluvial sandy loams; fixes atmospheric nitrogen to improve soil fertility",
+    "waterRequirements": "Moderate; drought-resistant due to deep taproot",
+    "temperatureRange": "4°C - 48°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Root suckers, stem cuttings, or direct seed pod sowing",
+    "uses": [
+      "Cabinet timber",
+      "Livestock forage",
+      "Soil nitrogen fixing"
+    ],
+    "cultivationInformation": "Plant on field borders at 4-5 m spacing. Protect from early winter water stagnation.",
+    "commonPests": [
+      "Plecoptera reflexa (defoliator)"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Shisham Dieback & Wilt",
+        "scientificPathogen": "Fusarium solani / Ganoderma lucidum",
+        "category": "fungal",
+        "symptoms": [
+          "Yellowing and sudden wilting of leaves from top branches downward, followed by branch drying"
+        ],
+        "prevention": [
+          "Avoid deep waterlogging in clayey soils; plant on raised bunds with good drainage"
+        ],
+        "treatmentGuidance": [
+          "Drench root zone of affected young trees with Trichoderma viride bio-fungicide (50g/tree)"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Top-down canopy drying and branch dieback"
+    ],
+    "prevention": [
+      "Avoid ill-drained heavy clay pockets"
+    ],
+    "treatment": [
+      "Trichoderma bio-fungicide root collar drenching"
+    ],
+    "toxicityWarning": "Non-toxic; safe for cattle forage.",
+    "edibleParts": [
+      "None for humans; leaves are nutritious livestock fodder"
+    ],
+    "economicImportance": "Renowned furniture timber traded widely in North Indian mandis.",
+    "synonyms": [
+      "Sissoo",
+      "Tali",
+      "Sheesham",
+      "Indian Rosewood"
+    ],
+    "identificationKeywords": [
+      "shisham",
+      "sheesham",
+      "dalbergia sissoo",
+      "tali",
+      "rosewood",
+      "timber"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Shisham (Indian Rosewood)",
+        "description": "Hardy Indian timber and nitrogen-fixing tree with rich brown furniture wood."
+      },
+      "hi": {
+        "commonName": "शीशम (Shisham / Sissoo)",
+        "description": "उत्तर भारत का प्रमुख इमारती पेड़, जिसकी मजबूत लकड़ी से टिकाऊ फर्नीचर बनता है।"
+      },
+      "kn": {
+        "commonName": "ಬೀಟೆ / ಶಿಶಮ್ (Beete / Shisham)",
+        "description": "ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಪೀಠೋಪಕರಣ ತಯಾರಿಕೆಗೆ ಬಳಸುವ ಗಟ್ಟಿಯಾದ ಮರ."
+      },
+      "ta": {
+        "commonName": "சிசு மரம் (Sissoo)",
+        "description": "வலிமையான தளபாடங்கள் செய்ய பயன்படும் பாரம்பரிய மர வகை."
+      },
+      "te": {
+        "commonName": "ఇరుగుడు చెట్టు / శిశం (Irugudu / Shisham)",
+        "description": "మేలైన ఫర్నిచర్ తయారీకి పేరొందిన నైట్రోజన్ స్థిరీకరణ చెట్టు."
+      },
+      "ml": {
+        "commonName": "ഈട്ടി / ശിശാം (Veeti / Shisham)",
+        "description": "ഉറപ്പുള്ള ഫർണിച്ചർ തടി നൽകുന്ന ഔഷധമൂല്യമുള്ള വൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "शिसव (Shisav)",
+        "description": "मजबूत फर्निचरसाठी प्रसिद्ध असलेले टिकाऊ लाकडाचे झाड."
+      },
+      "gu": {
+        "commonName": "સીસમ (Sisam)",
+        "description": "મજબૂત અને ટકાઉ ફર્નિચર બનાવવા માટે વપરાતું જાણીતું વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "শিশু গাছ (Shishu Gach)",
+        "description": "উৎকৃষ্ট মানের আসবাবপত্র তৈরিতে ব্যবহৃত শক্ত কাঠের গাছ।"
+      },
+      "pa": {
+        "commonName": "ਟਾਹਲੀ / ਸ਼ੀਸ਼ਮ (Tahli / Shisham)",
+        "description": "ਪੰਜਾਬ ਦਾ ਮਸ਼ਹੂਰ ਰੁੱਖ ਜਿਸਦੀ ਲੱਕੜ ਤੋਂ ਮਜ਼ਬੂਤ ਫਰਨੀਚਰ ਬਣਦਾ ਹੈ।"
+      },
+      "as": {
+        "commonName": "শিশু গছ (Sissoo Gos)",
+        "description": "মূল্যবান কাঠ আৰু পশুখাদ্য যোগান ধৰা পৰম্পৰাগত গছ।"
+      },
+      "or": {
+        "commonName": "ଶିଶୁ ଗଛ (Sisu Gachha)",
+        "description": "ଓଡ଼ିଶାରେ ଘରୋଇ ଆସବାବପତ୍ର ପାଇଁ ବ୍ୟବହୃତ ଦୃଢ଼ କାଠର ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "شیشم / ٹاہلی (Shisham / Tahli)",
+        "description": "پنجاب اور شمالی ہند کا مشہور و مقبول عمارتی درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "शीशम (Shisham)",
+      "kannada": "ಶಿಶಮ್ (Shisham)",
+      "tamil": "சிசு (Sissoo)",
+      "telugu": "శిశం (Shisham)",
+      "marathi": "शिसव (Shisav)",
+      "bengali": "শিশু গাছ (Shishu)",
+      "gujarati": "સીસમ (Sisam)",
+      "punjabi": "ਟਾਹਲੀ (Tahli)",
+      "malayalam": "ശിശാം (Shisham)",
+      "odia": "ଶିଶୁ (Sisu)",
+      "assamese": "শিশু (Sissoo)",
+      "urdu": "شیشم (Shisham)"
+    },
+    "climate": "Subtropical to tropical plains with distinct hot summers and mild winters",
+    "soil": "Porous river alluvium, sandy loam, and gravelly well-drained soils",
+    "preferredPh": "6.0 - 8.0",
+    "temperature": "5°C - 48°C",
+    "rainfall": "750 - 2000 mm",
+    "sowingInformation": "Stump planting or polypot seedlings during July-August",
+    "harvestingInformation": "Selective harvesting at 25-30 years for prime heartwood furniture timber",
+    "growthDuration": "20 to 30 years",
+    "nutrientRequirements": "Fixes atmospheric nitrogen through symbiotic Rhizobium root nodules",
+    "symptoms": [
+      "Leaf feeding during spring flush"
+    ],
+    "treatmentGuidance": [
+      "Foliar neem spray on nursery stock during initial spring flush"
+    ],
+    "regions": [
+      "North India",
+      "Indo-Gangetic Plain"
+    ],
+    "farmerTips": [
+      "Plant along irrigation canal banks or field pathways; foliage makes protein-rich goat and dairy fodder."
+    ],
+    "iconType": "tree"
+  },
+  {
+    "id": "sandalwood",
+    "commonName": "Indian Sandalwood (Chandan)",
+    "scientificName": "Santalum album",
+    "family": "Santalaceae",
+    "genus": "Santalum",
+    "species": "album",
+    "category": "Tree",
+    "subCategory": "Medicinal & Aromatic Trees",
+    "description": "Renowned fragrant hemi-parasitic tree native to Peninsular India. Produces prized aromatic heartwood and essential oil used in perfumery and Ayurveda.",
+    "identificationFeatures": [
+      "Foliage: Opposite, thin, ovate-lanceolate glossy green leaves with glaucous undersides",
+      "Bark: Dark brown to blackish, rough with deep vertical fissures",
+      "Habit: Semi-parasitic roots forming haustorial connections with host plants"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Kerala",
+      "Andhra Pradesh"
+    ],
+    "indianStates": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Kerala",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Telangana"
+    ],
+    "habitat": "Dry deciduous scrub forests, undulating plateau edges, and agroforestry systems with primary host plants",
+    "season": "Perennial",
+    "growthHabit": "Small to medium evergreen tree (8-15 m tall)",
+    "soilRequirements": "Well-drained red loamy or sandy loam soils; strictly avoids clayey waterlogging",
+    "waterRequirements": "Low; highly sensitive to stagnant moisture and root rot",
+    "temperatureRange": "10°C - 42°C",
+    "sunlightRequirements": "Full sunlight to partial shade",
+    "propagation": "Seeds (scarified or treated with gibberellic acid) planted with secondary host plant",
+    "uses": [
+      "Perfumery",
+      "Ayurvedic therapeutics",
+      "Carving"
+    ],
+    "cultivationInformation": "Must be planted alongside a host plant (such as Casuarina, Sesbania grandiflora, or Cajanus cajan) for nutrient uptake via root haustoria.",
+    "commonPests": [
+      "Coccids and leafhoppers"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Sandal Spike Disease",
+        "scientificPathogen": "Phytoplasma (transmitted by leafhoppers)",
+        "category": "bacterial",
+        "symptoms": [
+          "Severe reduction in leaf size, standing erect like spikes, rosette appearance, failure to form flowers"
+        ],
+        "prevention": [
+          "Plant certified disease-free seedlings; control vector leafhoppers with systemic botanical sprays"
+        ],
+        "treatmentGuidance": [
+          "Immediately rogue and destroy infected spiked trees to prevent spread to healthy plantation blocks"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Erect stiffened dwarfed leaves",
+      "Internode shortening"
+    ],
+    "prevention": [
+      "Insect vector management using bio-pesticides"
+    ],
+    "treatmentGuidance": [
+      "Strictly destroy diseased spiked plants to safeguard block"
+    ],
+    "toxicityWarning": "Non-toxic; medicinal aromatic use.",
+    "edibleParts": [
+      "None"
+    ],
+    "economicImportance": "One of the most valuable aromatic wood species in global commerce; legally cultivated by Indian farmers.",
+    "synonyms": [
+      "Chandan",
+      "Chandana",
+      "Shrikhanda",
+      "White Sandalwood"
+    ],
+    "identificationKeywords": [
+      "sandalwood",
+      "chandan",
+      "santalum album",
+      "shrikhanda",
+      "aromatic",
+      "perfumery"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Indian Sandalwood (Chandan)",
+        "description": "Prized fragrant tree of Karnataka & Tamil Nadu producing aromatic heartwood."
+      },
+      "hi": {
+        "commonName": "चंदन (Chandan / Sandalwood)",
+        "description": "सुगंधित और अत्यंत मूल्यवान पेड़, जिसकी लकड़ी और तेल का उपयोग पूजा व आयुर्वेद में होता है।"
+      },
+      "kn": {
+        "commonName": "ಶ್ರೀಗಂಧದ ಮರ (Srigandha / Chandana)",
+        "description": "ಕರ್ನಾಟಕದ ಹೆಮ್ಮೆಯ ಸುಗಂಧಿತ ಮತ್ತು ಅತ್ಯಂತ ಬೆಲೆಬಾಳುವ ಮರ."
+      },
+      "ta": {
+        "commonName": "சந்தன மரம் (Chandana Maram)",
+        "description": "நறுமணமிக்க மற்றும் மருத்துவ குணம் கொண்ட விலைமதிப்பற்ற பாரம்பரிய மரம்."
+      },
+      "te": {
+        "commonName": "చందనం / శ్రీగంధం (Chandanam / Srigandham)",
+        "description": "సువాసనగల నూనె మరియు కలపను ఇచ్చే అమూల్యమైన వృక్షం."
+      },
+      "ml": {
+        "commonName": "ചന്ദനമരം (Chandana Maram)",
+        "description": "സുഗന്ധവും ഔഷധഗുണവുമുള്ള വിലയേറിയ തടി നൽകുന്ന വൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "चंदन (Chandan)",
+        "description": "अतिशय सुवासिक व औषधी लाकूड असणारे बहुमूल्य झाड."
+      },
+      "gu": {
+        "commonName": "ચંદન (Chandan)",
+        "description": "સુગંધિત અને પવિત્ર લાકડું આપતું અત્યંત કિંમતી વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "চন্দন গাছ (Chandan Gach)",
+        "description": "সুগন্ধি কাঠ ও তেলের জন্য খ্যাত বিশ্ববিখ্যাত ভারতীয় মূল্যবান গাছ।"
+      },
+      "pa": {
+        "commonName": "ਚੰਦਨ (Chandan)",
+        "description": "ਸੁਗੰਧਿਤ ਲੱਕੜ ਵਾਲਾ ਬਹੁਮੁੱਲਾ ਅਤੇ ਪਵਿੱਤਰ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "চন্দন গছ (Sandalwood Gos)",
+        "description": "সুগন্ধি আৰু বহুমূলীয়া কাঠৰ বাবে বিখ্যাত ঐতিহাসিক গছ।"
+      },
+      "or": {
+        "commonName": "ଚନ୍ଦନ ଗଛ (Chandana Gachha)",
+        "description": "ପୂଜା ଓ ଔଷଧ ପାଇଁ ପ୍ରସିଦ୍ଧ ସୁଗନ୍ଧିତ କାଠର ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "صندل (Sandal / Chandan)",
+        "description": "خوشبودار اور بیش قیمت عمارتی و ادویاتی درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "चंदन (Chandan)",
+      "kannada": "ಶ್ರೀಗಂಧ (Srigandha)",
+      "tamil": "சந்தனம் (Chandanam)",
+      "telugu": "శ్రీగంధం (Srigandham)",
+      "marathi": "चंदन (Chandan)",
+      "bengali": "চন্দন (Chandan)",
+      "gujarati": "ચંદન (Chandan)",
+      "punjabi": "ਚੰਦਨ (Chandan)",
+      "malayalam": "ചന്ദനം (Chandanam)",
+      "odia": "ଚନ୍ଦନ (Chandana)",
+      "assamese": "চন্দন (Chandan)",
+      "urdu": "صندل (Sandal)"
+    },
+    "climate": "Dry tropical to subtropical climates with abundant sunshine",
+    "soil": "Well-drained red or gravelly loam soils with moderate organic matter",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "12°C - 38°C",
+    "rainfall": "600 - 1600 mm",
+    "sowingInformation": "Planted with primary host (Tur / Cajanus cajan) in pits at 3m x 3m spacing",
+    "harvestingInformation": "Heartwood formation begins around 10 years; commercial uprooting harvesting at 15-20 years",
+    "growthDuration": "15 to 20 years for marketable heartwood",
+    "nutrientRequirements": "Organic compost and bio-fertilizers; heavily dependent on host plant root connections",
+    "symptoms": [
+      "Leaf stunting and spike formation"
+    ],
+    "regions": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Maharashtra"
+    ],
+    "farmerTips": [
+      "Always co-plant with permanent host trees like Casuarina or Subabul so the root haustoria feed the sandalwood."
+    ],
+    "iconType": "tree"
+  },
+  {
+    "id": "tamarind",
+    "commonName": "Tamarind (Imli / Hunase)",
+    "scientificName": "Tamarindus indica",
+    "family": "Fabaceae",
+    "genus": "Tamarindus",
+    "species": "indica",
+    "category": "Tree",
+    "subCategory": "Fruit & Agroforestry Trees",
+    "description": "Long-lived, wind-resistant evergreen tree with feathery pinnate foliage and pod-like fruits containing sour-sweet pulp rich in tartaric acid.",
+    "identificationFeatures": [
+      "Foliage: Evenly pinnate compound leaves with 10-18 pairs of small oblong leaflets that fold at night",
+      "Flowers: Pale yellow flowers with red or orange veins",
+      "Fruit: Curved brown indehiscent pods containing sticky edible acidic pulp and shiny brown seeds"
+    ],
+    "nativeOrIntroduced": "naturalized",
+    "nativeRegions": [
+      "Naturalized across Indian Subcontinent for millennia"
+    ],
+    "indianStates": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Telangana",
+      "Madhya Pradesh",
+      "Odisha"
+    ],
+    "habitat": "Dry tropical plains, semi-arid farm boundaries, village roadsides, and wasteland borders",
+    "season": "Perennial",
+    "growthHabit": "Large spreading evergreen tree reaching 20-30 m with dense rounded canopy",
+    "soilRequirements": "Highly adaptable to poor, rocky, calcareous, gravelly, and saline soils",
+    "waterRequirements": "Very low once established",
+    "temperatureRange": "10°C - 48°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Grafting (softwood grafting of elite sweet/sour varieties like PKM-1, Urigam) or seeds",
+    "uses": [
+      "Culinary fruit",
+      "Tartaric acid",
+      "Agro-forestry border"
+    ],
+    "cultivationInformation": "Plant grafted saplings at 8m x 8m or 10m x 10m spacing. Grafted trees start bearing fruit from year 4-5.",
+    "commonPests": [
+      "Fruit borer",
+      "Scales"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Powdery Mildew",
+        "scientificPathogen": "Oidium tamarindi",
+        "category": "fungal",
+        "symptoms": [
+          "White powdery growth on young leaves, flowers, and developing fruit pods"
+        ],
+        "prevention": [
+          "Proper crown pruning to allow sunlight into the interior canopy"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray of wettable sulfur 0.2% or neem formulation during flower emergence"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "White fungal film on tender pods",
+      "Premature pod drop"
+    ],
+    "prevention": [
+      "Pick and destroy fallen premature pods"
+    ],
+    "treatment": [
+      "Neem oil 3% during flowering stage"
+    ],
+    "toxicityWarning": "Non-toxic; safe and nourishing.",
+    "edibleParts": [
+      "Pod pulp",
+      "Tender leaves (chiguru - used in Andhra dal)",
+      "Roasted seeds"
+    ],
+    "economicImportance": "Major cash crop for dryland farmers; stored pulp sold throughout the year in grocery markets.",
+    "synonyms": [
+      "Imli",
+      "Hunase",
+      "Puli",
+      "Chinta Chettu"
+    ],
+    "identificationKeywords": [
+      "tamarind",
+      "imli",
+      "tamarindus indica",
+      "hunase",
+      "puli",
+      "chinta",
+      "sour"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Tamarind (Imli / Hunase)",
+        "description": "Hardy drought-tolerant tree producing pods with tart, tangy edible pulp."
+      },
+      "hi": {
+        "commonName": "इमली (Imli / Tamarind)",
+        "description": "सूखे क्षेत्रों में आसानी से उगने वाला बड़ा पेड़, जिसकी खट्टी फलियां भोजन का स्वाद बढ़ाती हैं।"
+      },
+      "kn": {
+        "commonName": "ಹುಣಸೆ ಮರ (Hunase Mara)",
+        "description": "ಖಾದ್ಯಗಳಿಗೆ ಹುಳಿ ರುಚಿ ನೀಡುವ ಹಣ್ಣಿನ ಕಾಯಿಗಳನ್ನು ನೀಡುವ ಪ್ರಮುಖ ವೃಕ್ಷ."
+      },
+      "ta": {
+        "commonName": "புளிய மரம் (Puliya Maram)",
+        "description": "தென்னிந்திய உணவுகளில் தவிர்க்க முடியாத புளிப்பை தரும் பாரம்பரிய மரம்."
+      },
+      "te": {
+        "commonName": "చింత చెట్టు (Chinta Chettu)",
+        "description": "రుచికరమైన చింతపండును అందించే దృఢమైన కరువు తట్టుకునే చెట్టు."
+      },
+      "ml": {
+        "commonName": "വാളൻപുളി (Valanpuli)",
+        "description": "കേരളത്തിലെ കറികളിൽ ഉപയോഗിക്കുന്ന പുളി തരുന്ന പ്രമുഖ വൃಕ್ಷം."
+      },
+      "mr": {
+        "commonName": "चिंच (Chinch)",
+        "description": "आंबट-गोड चिंचा देणारे दुष्काळातही टिकून राहणारे मजबूत झाड."
+      },
+      "gu": {
+        "commonName": "આંબલી (Aambli)",
+        "description": "ખાટી-મીઠી આંબલી આપતું કોઈપણ જમીનમાં થતું ઉપયોગી વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "তেঁতুল গাছ (Tetul Gach)",
+        "description": "টক স্বাদের ফলের জন্য সমাদৃত দীর্ঘজীবী ফলদ বৃক্ষ।"
+      },
+      "pa": {
+        "commonName": "ਇਮਲੀ (Imli)",
+        "description": "ਖੱਟੀਆਂ ਫਲੀਆਂ ਦੇਣ ਵਾਲਾ ਵੱਡਾ ਅਤੇ ਲੰਮੀ ਉਮਰ ਦਾ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "তেঁতেলী (Teteli)",
+        "description": "আমোদজনক টেঙা সোৱাদৰ ফল উৎপন্ন কৰা দীৰ্ঘজীৱী গছ।"
+      },
+      "or": {
+        "commonName": "ତେନ୍ତୁଳି ଗଛ (Tentuli Gachha)",
+        "description": "ଖଟା ସ୍ୱାଦଯୁକ୍ତ ତେନ୍ତୁଳି ପ୍ରଦାନ କରୁଥିବା ବହୁବାର୍ଷିକ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "املی (Imli)",
+        "description": "کھٹی پھلیوں والا تناور اور طویل العمر سایہ دار درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "इमली (Imli)",
+      "kannada": "ಹುಣಸೆ (Hunase)",
+      "tamil": "புளி (Puli)",
+      "telugu": "చింతపండు (Chinta)",
+      "marathi": "चिंच (Chinch)",
+      "bengali": "তেঁতুল (Tetul)",
+      "gujarati": "આંબલી (Aambli)",
+      "punjabi": "ਇਮਲੀ (Imli)",
+      "malayalam": "വാളൻപുളി (Valanpuli)",
+      "odia": "ତେନ୍ତୁଳି (Tentuli)",
+      "assamese": "তেঁতেলী (Teteli)",
+      "urdu": "املی (Imli)"
+    },
+    "climate": "Dry tropical and sub-tropical conditions; thrives in heat",
+    "soil": "Deep alluvium, black cotton, gravelly, and calcareous wastelands",
+    "preferredPh": "5.5 - 8.5",
+    "temperature": "10°C - 48°C",
+    "rainfall": "400 - 1500 mm",
+    "sowingInformation": "Grafted plants planted in monsoon at 9m x 9m spacing",
+    "harvestingInformation": "Harvest pods during January to April when pods sound hollow when tapped",
+    "growthDuration": "50 to 100+ years",
+    "nutrientRequirements": "Farmyard manure (FYM) 25 kg per tree annually before monsoon",
+    "symptoms": [
+      "Bored holes and frass in ripening pods"
+    ],
+    "treatmentGuidance": [
+      "Spray neem oil 3% during pod formation stage"
+    ],
+    "regions": [
+      "South India",
+      "Deccan",
+      "Central India"
+    ],
+    "farmerTips": [
+      "Plant grafted varieties like PKM-1 or Urigam for fruit harvest within 4 years instead of 10 years from seed."
+    ],
+    "iconType": "fruit"
+  },
+  {
+    "id": "amla",
+    "commonName": "Amla (Indian Gooseberry)",
+    "scientificName": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "genus": "Phyllanthus",
+    "species": "emblica",
+    "category": "Tree",
+    "subCategory": "Medicinal & Fruit Trees",
+    "description": "Medium-sized deciduous tree celebrated in Ayurveda for its translucent greenish-yellow fruits exceptionally rich in vitamin C and polyphenols.",
+    "identificationFeatures": [
+      "Foliage: Feathery light-green branchlets resembling pinnate leaves with tiny closely set oblong leaflets",
+      "Bark: Smooth greenish-grey bark peeling in irregular flakes",
+      "Fruit: Globose, 6-striated greenish-yellow fleshy berries with hard 6-seeded stone"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Tropical Deciduous Forests of India"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "habitat": "Tropical dry deciduous forests, ravine lands, alkaline wastelands, and commercial orchards",
+    "season": "Perennial",
+    "growthHabit": "Small to medium deciduous tree (8-15 m tall)",
+    "soilRequirements": "Extremely hardy; thrives in sodic, saline, rocky, and light gravelly soils up to pH 9.0",
+    "waterRequirements": "Low; drip irrigation recommended during fruit development",
+    "temperatureRange": "2°C - 46°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Patch or shield budding of improved varieties (NA-7, Chakaiya, Kanchan) onto seedling rootstocks",
+    "uses": [
+      "Ayurvedic pharmacy",
+      "Pickles and murabba",
+      "Alkaline land reclamation"
+    ],
+    "cultivationInformation": "Plant budded saplings at 8m x 8m spacing. Prune to maintain 4-5 well-spaced scaffold branches.",
+    "commonPests": [
+      "Bark eating caterpillar",
+      "Shoot gall maker"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Amla Rust",
+        "scientificPathogen": "Ravenelia emblicae",
+        "category": "fungal",
+        "symptoms": [
+          "Purplish-brown circular pustules on fruits and leaves turning blackish in advanced stages"
+        ],
+        "prevention": [
+          "Collect and destroy infected mummified fruits and debris under canopy"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with wettable sulfur 0.2% or Mancozeb 0.2% during fruit set (July-August)"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Rust rings on maturing green fruits",
+      " premature fruit drop"
+    ],
+    "prevention": [
+      "Clean tree trunk bases; apply Bordeaux paste to lower bole"
+    ],
+    "treatment": [
+      "Sulfur-based sprays at fruit set"
+    ],
+    "toxicityWarning": "Completely safe; highly nutritious.",
+    "edibleParts": [
+      "Fruit"
+    ],
+    "economicImportance": "Major commercial fruit crop of Pratapgarh (UP) and dry zones; high industrial processing demand.",
+    "synonyms": [
+      "Amalaki",
+      "Nellikai",
+      "Usirikaya",
+      "Indian Gooseberry"
+    ],
+    "identificationKeywords": [
+      "amla",
+      "phyllanthus emblica",
+      "amalaki",
+      "nellikai",
+      "usiri",
+      "gooseberry",
+      "vitamin c"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Amla (Indian Gooseberry)",
+        "description": "Hardy tree with sour vitamin C-rich fruits used in Chyawanprash & pickles."
+      },
+      "hi": {
+        "commonName": "आंवला (Amla / Amalaki)",
+        "description": "विटामिन सी से भरपूर गुणकारी फल देने वाला पेड़, जिसका उपयोग च्यवनप्राश व मुरब्बे में होता है।"
+      },
+      "kn": {
+        "commonName": "ಬೆಟ್ಟದ ನೆಲ್ಲಿಕಾಯಿ (Bettada Nellikayi)",
+        "description": "ವಿಟಮಿನ್ ಸಿ ಯಿಂದ ಸಮೃದ್ಧವಾದ ಆಯುರ್ವೇದಿಕ ಔಷಧೀಯ ಹಣ್ಣುಗಳನ್ನು ನೀಡುವ ಮರ."
+      },
+      "ta": {
+        "commonName": "நெல்லிக்காய் மரம் (Nelli)",
+        "description": "வைட்டமின் சி சத்து நிறைந்த மருத்துவ குணம் கொண்ட நெல்லிக்கனி தரும் மரம்."
+      },
+      "te": {
+        "commonName": "ఉసిరి చెట్టు (Usiri Chettu)",
+        "description": "విటమిన్ సి పుష్కలంగా ఉండే ఆయుర్వేద ఔషధ గుణాలున్న కాయలను ఇచ్చే చెట్టు."
+      },
+      "ml": {
+        "commonName": "നെല്ലി (Nelli)",
+        "description": "ഔഷധഗുണമുള്ള പ്രശസ്തമായ നെല്ലിക്ക തരുന്ന ഫലവൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "आवळा (Amla)",
+        "description": "जीवनसत्त्व ‘क’ ने समृद्ध असणारे व रोगप्रतिकारक शक्ती वाढवणारे फळझाड."
+      },
+      "gu": {
+        "commonName": "આમળાં (Amla)",
+        "description": "વિટામિન સીથી ભરપૂર ઔષધીય ફળ આપતું કિંમતી વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "আমলকী (Amloki)",
+        "description": "প্রচুর ভিটামিন সি সমৃদ্ধ ভেষজ ও পুষ্টিকর ফলের ঔষধি গাছ।"
+      },
+      "pa": {
+        "commonName": "ਔਂਵਲਾ (Amla)",
+        "description": "ਵਿਟਾਮਿਨ ਸੀ ਨਾਲ ਭਰਪੂਰ ਸਿਹਤਮੰਦ ਫਲ ਦੇਣ ਵਾਲਾ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "আমলখি (Amlakhi)",
+        "description": "ঔষধীয় আৰু পুষ্টিকৰ গুণেৰে ভৰপূৰ ফল উৎপাদনকাৰী গছ।"
+      },
+      "or": {
+        "commonName": "ଅଁଳା ଗଛ (Aonla Gachha)",
+        "description": "ଭିଟାମିନ ସି ଏବଂ ଆୟୁର୍ବେଦିକ ଔଷଧରେ ବ୍ୟବହୃତ ଅମୃତତୁଲ୍ୟ ଫଳର ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "آنولہ (Amla)",
+        "description": "وٹامن سی سے لبریز طبی و غذائی خصوصیات کا حامل مشہور درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "आंवला (Amla)",
+      "kannada": "ನೆಲ್ಲಿಕಾಯಿ (Nelli)",
+      "tamil": "நெல்லி (Nelli)",
+      "telugu": "ఉసిరి (Usiri)",
+      "marathi": "आवळा (Amla)",
+      "bengali": "আমলকী (Amloki)",
+      "gujarati": "આમળાં (Amla)",
+      "punjabi": "ਔਂਵਲਾ (Amla)",
+      "malayalam": "നെല്ലി (Nelli)",
+      "odia": "ଅଁଳା (Aonla)",
+      "assamese": "আমলখি (Amlakhi)",
+      "urdu": "آنولہ (Amla)"
+    },
+    "climate": "Dry sub-tropical and tropical climates; highly frost and drought tolerant",
+    "soil": "Light alluvial, gravelly, ravine, calcareous, or sodic soils with high pH tolerance",
+    "preferredPh": "6.5 - 9.0",
+    "temperature": "2°C - 46°C",
+    "rainfall": "600 - 1500 mm",
+    "sowingInformation": "Budded plants planted in July-August at 8m x 8m spacing in 1m³ pits with FYM and gypsum if alkaline",
+    "harvestingInformation": "Harvest mature fruits from November to February when skin turns light yellowish-green",
+    "growthDuration": "Perennial orchard crop (produces for 40-50 years)",
+    "nutrientRequirements": "FYM 30-40 kg, NPK 500:250:500 g per tree for mature bearing trees",
+    "symptoms": [
+      "Webbed frass tunnels on trunk bark",
+      "Purplish fruit spots"
+    ],
+    "treatmentGuidance": [
+      "Inject neem oil formulation or light mineral oil into caterpillar bores and plug with clay"
+    ],
+    "regions": [
+      "North India",
+      "Central India",
+      "Deccan"
+    ],
+    "farmerTips": [
+      "Cultivate certified varieties NA-7 or Chakaiya for large fiberless fruits and bumper yields."
+    ],
+    "iconType": "fruit"
+  },
+  {
+    "id": "jamun",
+    "commonName": "Jamun (Black Plum / Java Plum)",
+    "scientificName": "Syzygium cumini",
+    "family": "Myrtaceae",
+    "genus": "Syzygium",
+    "species": "cumini",
+    "category": "Tree",
+    "subCategory": "Fruit & Native Trees",
+    "description": "Large, handsome evergreen tree native to the Indian Subcontinent. Produces oblong dark purple to black astringent-sweet berries famous in diabetes management.",
+    "identificationFeatures": [
+      "Foliage: Opposite, smooth, leathery, elliptic-oblong dark green leaves with turpentine aroma when crushed",
+      "Bark: Pale grey-brown, fairly smooth with shallow fissures",
+      "Fruit: Oblong berries turning from green to magenta and finally shiny purplish-black when ripe"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Western Ghats",
+      "Indo-Gangetic Plain"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat",
+      "Punjab",
+      "Haryana",
+      "Bihar",
+      "Tamil Nadu"
+    ],
+    "habitat": "Riverine alluvium, moist stream valleys, avenue borders, and agroforestry orchards",
+    "season": "Perennial",
+    "growthHabit": "Large evergreen tree with dense leafy crown, reaching 20-30 m",
+    "soilRequirements": "Deep, moist, fertile alluvial loams; tolerates waterlogged soil and seasonal flooding",
+    "waterRequirements": "Moderate to high; loves moist root zone",
+    "temperatureRange": "8°C - 45°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Softwood grafting of commercial types (such as Goma Priyanka, CISH J-37) or seed sowing",
+    "uses": [
+      "Fresh fruit",
+      "Anti-diabetic seed formulations",
+      "Avenue tree"
+    ],
+    "cultivationInformation": "Plant grafted trees at 8m x 8m or 10m x 10m. Prune central leader to manage picking height.",
+    "commonPests": [
+      "Fruit fly",
+      "Leaf miner"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Anthracnose Fruit Rot",
+        "scientificPathogen": "Colletotrichum gloeosporioides",
+        "category": "fungal",
+        "symptoms": [
+          "Sunken dark spots on ripening berries and leaf blade blight during humid monsoon weather"
+        ],
+        "prevention": [
+          "Orchard sanitation and timely removal of mummified fruits"
+        ],
+        "treatmentGuidance": [
+          "Foliar application of Copper Oxychloride 0.25% prior to fruit veraison"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Soft rotting of fruit clusters",
+      "Premature berry drop"
+    ],
+    "prevention": [
+      "Install methyl eugenol pheromone traps (10 traps/hectare)"
+    ],
+    "treatment": [
+      "Neem formulation 3% spray on fruit clusters"
+    ],
+    "toxicityWarning": "Non-toxic; astringent fruit stains tongue purple temporarily.",
+    "edibleParts": [
+      "Berry pulp"
+    ],
+    "economicImportance": "High seasonal market price in Indian cities during June-July; prized medicinal seed trade.",
+    "synonyms": [
+      "Java Plum",
+      "Black Plum",
+      "Nerale Mara",
+      "Naval"
+    ],
+    "identificationKeywords": [
+      "jamun",
+      "syzygium cumini",
+      "black plum",
+      "nerale",
+      "naval",
+      "jambu",
+      "diabetes"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Jamun (Black Plum)",
+        "description": "Evergreen tree with purplish-black berries valued for sweet-tart taste and blood-sugar control."
+      },
+      "hi": {
+        "commonName": "जामुन (Jamun / Jambu)",
+        "description": "काले-बैंगनी रसीले फलों वाला बड़ा छायादार पेड़, जिसकी गुठली मधुमेह में रामबाण मानी जाती है।"
+      },
+      "kn": {
+        "commonName": "ನೇರಳೆ ಮರ (Nerale Mara)",
+        "description": "ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ನಿಯಂತ್ರಣಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ರುಚಿಕರ ನೇರಳೆ ಹಣ್ಣುಗಳನ್ನು ಕೊಡುವ ಮರ."
+      },
+      "ta": {
+        "commonName": "நாவல் மரம் (Naval Maram)",
+        "description": "நீரிழிவு நோயைக் கட்டுப்படுத்தும் மருத்துவ குணம் கொண்ட நாவல்பழம் தரும் மரம்."
+      },
+      "te": {
+        "commonName": "నేరేడు చెట్టు (Neredu Chettu)",
+        "description": "చక్కెర వ్యాధి నియంత్రణకు తోడ్పడే నల్లటి తీపి-వగరు పండ్లను ఇచ్చే చెట్టు."
+      },
+      "ml": {
+        "commonName": "ഞാവൽ (Njaval)",
+        "description": "മധുരവും ചവർപ്പുമുള്ള കറുത്ത പഴങ്ങൾ തരുന്ന ഔഷധവൃക്ഷം."
+      },
+      "mr": {
+        "commonName": "जांभूळ (Jambhul)",
+        "description": "मधुमेहावर उपयुक्त असलेली काळी-जांभळी रसाळ फळे देणारे मोठे झाड."
+      },
+      "gu": {
+        "commonName": "જાંબુ (Jambu)",
+        "description": "ડાયાબિટીસ માટે ગુણકારી જાંબુડી રંગનાં ફળ આપતું ઉપયોગી વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "জাম গাছ (Jaam Gach)",
+        "description": "রক্তে শর্করা নিয়ন্ত্রণে কার্যকরী সুস্বাদু কালো জামের ছায়াঘেরা গাছ।"
+      },
+      "pa": {
+        "commonName": "ਜਾਮਣ (Jaman)",
+        "description": "ਸ਼ੂਗਰ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਲਾਹੇਵੰਦ ਕਾਲੇ ਜਾਮਣ ਦੇਣ ਵਾਲਾ ਛਾਂਦਾਰ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "জামুক (Jamuk)",
+        "description": "মধুমেহ ৰোগত উপকাৰী ক’লা জামু ফল উৎপাদনকাৰী ডাঙৰ গছ।"
+      },
+      "or": {
+        "commonName": "ଜାମୁକୋଳି ଗଛ (Jamu Koli Gachha)",
+        "description": "ମଧୁମେହ ନିୟନ୍ତ୍ରଣକାରୀ ଔଷଧୀୟ କଳା ରଙ୍ଗର ଜାମୁକୋଳି ପ୍ରଦାନକାରୀ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "جامن (Jamun)",
+        "description": "ذیابیطس کے کنٹرول میں مفید خوش ذائقہ سیاہی مائل جامنی پھل کا درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "जामुन (Jamun)",
+      "kannada": "ನೇರಳೆ (Nerale)",
+      "tamil": "நாவல் (Naval)",
+      "telugu": "నేరేడు (Neredu)",
+      "marathi": "जांभूळ (Jambhul)",
+      "bengali": "জাম (Jaam)",
+      "gujarati": "જાંબુ (Jambu)",
+      "punjabi": "ਜਾਮਣ (Jaman)",
+      "malayalam": "ഞാവൽ (Njaval)",
+      "odia": "ଜାମୁ (Jamu)",
+      "assamese": "জামুক (Jamuk)",
+      "urdu": "جامن (Jamun)"
+    },
+    "climate": "Tropical to warm subtropical with distinct wet and dry seasons",
+    "soil": "Deep loamy river alluvium, clay loams, and canal bank soils",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "10°C - 45°C",
+    "rainfall": "900 - 3500 mm",
+    "sowingInformation": "Softwood grafted saplings planted during early monsoon at 8m x 8m spacing",
+    "harvestingInformation": "Hand pick ripe dark fruits with stems intact during early morning in June-July",
+    "growthDuration": "Lifespan 50-80 years",
+    "nutrientRequirements": "FYM 25 kg, NPK 400:200:400 g per mature tree annually",
+    "symptoms": [
+      "Maggot infestation inside ripe fruit"
+    ],
+    "treatmentGuidance": [
+      "Collect and deeply bury all fallen infected fruit to break fly reproduction cycle"
+    ],
+    "regions": [
+      "North India",
+      "Western Ghats",
+      "Deccan"
+    ],
+    "farmerTips": [
+      "Do not allow fruits to drop to the ground; harvest with cloth net catchers to maintain market grade."
+    ],
+    "iconType": "fruit"
+  },
+  {
+    "id": "karanja",
+    "commonName": "Karanja (Pongamia / Indian Beech)",
+    "scientificName": "Pongamia pinnata",
+    "family": "Fabaceae",
+    "genus": "Pongamia",
+    "species": "pinnata",
+    "category": "Tree",
+    "subCategory": "Agroforestry & Biofuel Trees",
+    "description": "Fast-growing, nitrogen-fixing hardy tree native to India. Renowned for non-edible oilseeds used in biodiesel, bio-pesticides, and organic soil amendment.",
+    "identificationFeatures": [
+      "Foliage: Alternate odd-pinnate leaves with 5-7 shiny glossy green ovate leaflets",
+      "Flowers: Fragrant lilac, pale pink, or white pea-like flowers in axillary racemes",
+      "Pods: Thick, woody, flat, oval-oblong unopening pods (4-7 cm) with 1-2 seeds"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Coastal and riverine regions of Indian Subcontinent"
+    ],
+    "indianStates": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Odisha",
+      "West Bengal",
+      "Rajasthan"
+    ],
+    "habitat": "Stream banks, tidal river edges, agricultural field boundaries, and degraded drylands",
+    "season": "Perennial",
+    "growthHabit": "Medium-sized glabrous tree (12-18 m) with wide spreading shady crown",
+    "soilRequirements": "Extremely tolerant of saline, alkaline, waterlogged, and stony waste soils",
+    "waterRequirements": "Low; highly drought-tolerant",
+    "temperatureRange": "5°C - 48°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Seeds or branch truncheons (stem cuttings)",
+    "uses": [
+      "Bio-diesel feedstock",
+      "Bio-pesticide",
+      "Green manure"
+    ],
+    "cultivationInformation": "Plant on farm boundaries at 4-5 m spacing. Protect saplings from browsing cattle during year 1.",
+    "commonPests": [
+      "Leaf miner",
+      "Gall midge"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Tar Spot",
+        "scientificPathogen": "Phyllachora pongamiae",
+        "category": "fungal",
+        "symptoms": [
+          "Raised black tar-like shiny crusts on both surfaces of leaflets"
+        ],
+        "prevention": [
+          "Natural biocontrol; does not typically require chemical intervention on mature trees"
+        ],
+        "treatmentGuidance": [
+          "In nursery beds, apply copper oxychloride 0.25% if saplings defoliate"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Black crusty leaf spots",
+      "Premature leaf drop"
+    ],
+    "prevention": [
+      "Tolerant natural canopy"
+    ],
+    "treatment": [
+      "Biological management"
+    ],
+    "toxicityWarning": "Seeds and oil are toxic if ingested; strictly for non-edible external/industrial use.",
+    "edibleParts": [
+      "None; seeds contain toxic pongamol and karanjin"
+    ],
+    "economicImportance": "High commercial value in biodiesel industry, biopesticide formulation, and bio-fertilizer trade.",
+    "synonyms": [
+      "Honge",
+      "Pungai",
+      "Kanuga",
+      "Indian Beech"
+    ],
+    "identificationKeywords": [
+      "karanja",
+      "pongamia pinnata",
+      "honge",
+      "pungai",
+      "kanuga",
+      "biofuel",
+      "biopesticide"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Karanja (Indian Beech)",
+        "description": "Hardy nitrogen-fixing tree producing oilseeds used for biodiesel and organic pesticide."
+      },
+      "hi": {
+        "commonName": "करंज (Karanja / Pongamia)",
+        "description": "कठिन परिस्थितियों में पनपने वाला पेड़ जिसके बीजों से बायोडीजल और कीटनाशक तेल निकलता है।"
+      },
+      "kn": {
+        "commonName": "ಹೊಂಗೆ ಮರ (Honge Mara)",
+        "description": "ಕರ್ನಾಟಕದ ರೈತರ ಜೈವಿಕ ಇಂಧನ ಮತ್ತು ನೈಸರ್ಗಿಕ ಕೀಟನಾಶಕ ಎಣ್ಣೆ ಕೊಡುವ ನೆಚ್ಚಿನ ಮರ."
+      },
+      "ta": {
+        "commonName": "புங்க மரம் (Punga Maram)",
+        "description": "இயற்கை பூச்சிக்கொல்லி மற்றும் பயோடീசல் எண்ணெய் தரும் பயனுள்ள பாரம்பரிய மரம்."
+      },
+      "te": {
+        "commonName": "కానుగ చెట్టు (Kanuga Chettu)",
+        "description": "బయోడీజిల్, సేంద్రీయ పురుగుమందు తయారీకి ఉపయోగపడే గింజలను ఇచ్చే చెట్టు."
+      },
+      "ml": {
+        "commonName": "ഉങ്ങ് (Ungu)",
+        "description": "ജൈവ കീടനാശിനിക്കും എണ്ണയ്ക്കും ഉപയോഗിക്കുന്ന വിത്തുകൾ നൽകുന്ന മരം."
+      },
+      "mr": {
+        "commonName": "करंज (Karanj)",
+        "description": "जमीन सुपीक करणारे व कीटकनाशक तेल देणारे टिकाऊ झाड."
+      },
+      "gu": {
+        "commonName": "કરંજ (Karanj)",
+        "description": "તેલ અને કુદરતી જંતુનાશક ગુણ ધરાવતું કઠણ જમીનમાં થતું વૃક્ષ."
+      },
+      "bn": {
+        "commonName": "করঞ্জা (Karanja Gach)",
+        "description": "বায়োডিজেল এবং ভেষজ কীটনাশক তেল উৎপাদনকারী পরিবেশবান্ধব গাছ।"
+      },
+      "pa": {
+        "commonName": "ਕਰੰਜ (Karanj)",
+        "description": "ਬਾਇਓਡੀਜ਼ਲ ਅਤੇ ਖੇਤੀ ਕੀਟਨਾਸ਼ਕ ਲਈ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਬੀਜਾਂ ਦਾ ਰੁੱਖ।"
+      },
+      "as": {
+        "commonName": "কৰচ গছ (Koroch Gos)",
+        "description": "জৈৱিক কীটনাশক আৰু তেলৰ বাবে উপযোগী টান গছ।"
+      },
+      "or": {
+        "commonName": "କରଞ୍ଜ ଗଛ (Karanja Gachha)",
+        "description": "ବାୟୋଡିଜେଲ ଏବଂ ପ୍ରାକୃତିକ କୀଟନାଶକ ତେଲ ଦେଉଥିବା ବହୁମୁଖୀ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "کرنج (Karanj)",
+        "description": "تیل اور قدرتی کیڑے مار ادویات میں مستعمل بیجوں والا درخت۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "करंज (Karanja)",
+      "kannada": "ಹೊಂಗೆ (Honge)",
+      "tamil": "புங்கம் (Pungam)",
+      "telugu": "కానుగ (Kanuga)",
+      "marathi": "करंज (Karanj)",
+      "bengali": "করঞ্জা (Karanja)",
+      "gujarati": "કરંજ (Karanj)",
+      "punjabi": "ਕਰੰਜ (Karanj)",
+      "malayalam": "ഉങ്ങ് (Ungu)",
+      "odia": "କରଞ୍ଜ (Karanja)",
+      "assamese": "কৰচ (Koroch)",
+      "urdu": "کرنج (Karanj)"
+    },
+    "climate": "Humid to sub-humid tropical climate, coastal to arid interiors",
+    "soil": "Alluvial, sandy, saline, sodic, and waterlogged soils",
+    "preferredPh": "5.5 - 9.0",
+    "temperature": "5°C - 48°C",
+    "rainfall": "500 - 2500 mm",
+    "sowingInformation": "Direct pod seeding or nursery polybag seedlings in July at 5m spacing",
+    "harvestingInformation": "Shake pods from tree from December to April; decorticate to extract oilseeds",
+    "growthDuration": "50+ years",
+    "nutrientRequirements": "Fixes atmospheric nitrogen symbiotically; minimal inputs required",
+    "symptoms": [
+      "Silver serpentine mines in foliage"
+    ],
+    "treatmentGuidance": [
+      "Spraying neem kernel extract 5% manages nursery caterpillars"
+    ],
+    "regions": [
+      "Peninsular India",
+      "Coastal India",
+      "Deccan"
+    ],
+    "farmerTips": [
+      "Incorporate Karanja oilcake into your vegetable beds to eliminate root-knot nematodes naturally."
+    ],
+    "iconType": "tree"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "updatedAt": "2026-09-23T14:23:36.473Z",
+  "experts": [
+    {
+      "id": "exp-1790173142594",
+      "name": "Dr. Ramesh Patil",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80",
+      "affiliationType": "independent",
+      "organizationName": "Independent Agricultural Practice",
+      "designation": "Agricultural Specialist",
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "specialization": "Plant Pathologist",
+      "specializationCategoryId": "agronomist",
+      "cropsCovered": [
+        "Paddy",
+        "Chilli",
+        "Cotton",
+        "Groundnut"
+      ],
+      "experienceYears": 14,
+      "education": "Ph.D. Plant Pathology, UAS Dharwad",
+      "qualifications": [
+        "Ph.D. Plant Pathology, UAS Dharwad"
+      ],
+      "certifications": [],
+      "registrationNumber": "KA-AGRI-PATH-8891",
+      "rating": 5,
+      "reviewsCount": 1,
+      "responseTimeHours": 4,
+      "availabilityStatus": "available_now",
+      "consultationModes": [
+        "text",
+        "voice"
+      ],
+      "pricing": {
+        "isFree": true,
+        "textFee": 0,
+        "voiceFee": 0,
+        "scheduledFee": 0
+      },
+      "bio": "Senior Researcher specializing in fungal blast and bacterial blight management.",
+      "verificationStatus": "verified",
+      "verificationNotes": "Verified against Karnataka State Agricultural Board registrar",
+      "availableSlots": [
+        "Tomorrow 03:00 PM - 03:30 PM"
+      ],
+      "isDemoProfile": false,
+      "verifiedAt": "2026-09-23"
+    }
+  ],
+  "consultations": [
+    {
+      "id": "cons-1790173224389",
+      "farmerId": "farmer-alice",
+      "farmerName": "Alice Patel",
+      "farmerLocation": {
+        "state": "Karnataka",
+        "district": "Mandya"
+      },
+      "language": "en",
+      "cropName": "Paddy",
+      "problemCategory": "plant-pathologist",
+      "questionText": "Spindle-shaped spots appearing on upper leaves of paddy in Mandya.",
+      "originalQuestionText": "Spindle-shaped spots appearing on upper leaves of paddy in Mandya.",
+      "stagedImages": [],
+      "aiPreAnalysis": {
+        "isAgricultural": true,
+        "cropIdentified": "Paddy",
+        "possibleIssue": "Field Stress & Crop Health Observation",
+        "issueType": "disease",
+        "severity": "moderate",
+        "confidenceLevel": "LOW",
+        "confidenceScore": 35,
+        "diseasePossibility": "Suspected foliar or vascular pathogen",
+        "pestPossibility": "Inspect leaf undersides for sucking pests",
+        "nutrientDeficiencyPossibility": "Check for chlorosis or trace mineral deficiency",
+        "missingInformationRequests": [
+          "Please upload a clear, focused photo of the affected leaf in natural daylight.",
+          "What crop is this, and how many days ago was it sown or transplanted?",
+          "Which district or agro-climatic area is your farm located in?"
+        ],
+        "recommendedCategories": [
+          "Plant Pathologist (Crop Doctor)",
+          "Agronomist (Field & Crop Management)"
+        ],
+        "extractedSymptoms": [
+          "Spindle-shaped spots appearing on upper leaves of paddy in Mandya."
+        ],
+        "assistanceSummary": "Preliminary screening has captured your crop query. Because diagnostic confidence is low from text alone, an appropriate verified specialist is recommended for confirmation.",
+        "immediateSafetyNote": "Do not apply unverified chemical mixtures. Strictly follow physical package label guidelines and CIBRC safety protocols. Wear protective mask and gloves.",
+        "disclaimer": "AI visual and text triage is an assistance tool. A certified agricultural expert provides physical diagnostic confirmation."
+      },
+      "assignedExpertId": "exp-1790173142594",
+      "assignedExpertName": "Dr. Ramesh Patil",
+      "status": "COMPLETED",
+      "messages": [
+        {
+          "id": "msg-1790173224389-1",
+          "sender": "farmer",
+          "senderName": "Alice Patel",
+          "text": "Spindle-shaped spots appearing on upper leaves of paddy in Mandya.",
+          "media": [],
+          "timestamp": "2026-09-23T14:20:24.389Z"
+        },
+        {
+          "id": "msg-1790173255963",
+          "sender": "expert",
+          "senderName": "Dr. Ramesh Patil",
+          "text": "These are classic symptoms of Paddy Blast (Pyricularia oryzae). Immediate action: Spray Tricyclazole 75% WP @ 0.6 g/L or Isoprothiolane 40% EC @ 1.5 ml/L. Avoid excess urea application during this phase.",
+          "originalText": "These are classic symptoms of Paddy Blast (Pyricularia oryzae). Immediate action: Spray Tricyclazole 75% WP @ 0.6 g/L or Isoprothiolane 40% EC @ 1.5 ml/L. Avoid excess urea application during this phase.",
+          "isHumanOverride": true,
+          "humanOverrideAction": "confirmed",
+          "timestamp": "2026-09-23T14:20:55.963Z"
+        },
+        {
+          "id": "msg-1790173416473-appt",
+          "sender": "system",
+          "senderName": "Appointment Scheduled",
+          "text": "📅 Appointment booked with Dr. Ramesh Patil for 2026-09-25 at Tomorrow 10:00 AM - 10:30 AM.",
+          "timestamp": "2026-09-23T14:23:36.473Z"
+        }
+      ],
+      "createdAt": "2026-09-23T14:20:24.390Z",
+      "updatedAt": "2026-09-23T14:23:27.992Z",
+      "feedback": {
+        "helpfulness": 5,
+        "communication": 5,
+        "relevance": 5,
+        "comment": "Excellent advisory on paddy blast, saved my crop.",
+        "farmerName": "Alice Patel",
+        "createdAt": "2026-09-23T14:23:27.992Z"
+      },
+      "appointment": {
+        "id": "appt-1790173416473",
+        "date": "2026-09-25",
+        "timeSlot": "Tomorrow 10:00 AM - 10:30 AM",
+        "status": "confirmed",
+        "consultationType": "voice",
+        "meetingNotes": "Scheduled session with Dr. Ramesh Patil (Agricultural Specialist) for Paddy."
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appt-1790173416473",
+      "date": "2026-09-25",
+      "timeSlot": "Tomorrow 10:00 AM - 10:30 AM",
+      "status": "confirmed",
+      "consultationType": "voice",
+      "meetingNotes": "Scheduled session with Dr. Ramesh Patil (Agricultural Specialist) for Paddy."
+    }
+  ]
+}

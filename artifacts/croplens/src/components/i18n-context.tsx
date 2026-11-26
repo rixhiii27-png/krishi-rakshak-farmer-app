@@ -10,7 +10,9 @@ import {
   interpolate,
   languageOptions,
   translations,
+  isRtlLanguage,
   type AppLanguage,
+  type LanguageOption,
   type TranslationKey,
 } from '@/lib/i18n';
 
@@ -19,6 +21,8 @@ type I18nContextValue = {
   setLanguage: (language: AppLanguage) => void;
   t: (key: TranslationKey, variables?: Record<string, string | number>) => string;
   languages: typeof languageOptions;
+  isRtl: boolean;
+  currentLanguageOption: LanguageOption;
 };
 
 const I18nContext = createContext<I18nContextValue | null>(null);
@@ -32,18 +36,44 @@ export function I18nProvider({
   setLanguage: (language: AppLanguage) => void;
   children: ReactNode;
 }) {
-  const t = useCallback(
-    (key: TranslationKey, variables?: Record<string, string | number>) =>
-      interpolate(translations[language][key] ?? translations.en[key], variables),
+  const isRtl = useMemo(() => isRtlLanguage(language), [language]);
+
+  const currentLanguageOption = useMemo(
+    () => languageOptions.find((l) => l.code === language) || languageOptions[0],
     [language],
   );
+
+  const t = useCallback(
+    (key: TranslationKey, variables?: Record<string, string | number>) => {
+      const activeTranslations = translations[language] ?? translations.en;
+      const raw = activeTranslations?.[key] ?? translations.en?.[key] ?? String(key);
+      return interpolate(raw, variables);
+    },
+    [language],
+  );
+
   useEffect(() => {
     document.documentElement.lang = language;
-  }, [language]);
+    document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+    if (isRtl) {
+      document.documentElement.classList.add('rtl-mode');
+    } else {
+      document.documentElement.classList.remove('rtl-mode');
+    }
+  }, [language, isRtl]);
+
   const value = useMemo(
-    () => ({ language, setLanguage, t, languages: languageOptions }),
-    [language, setLanguage, t],
+    () => ({
+      language,
+      setLanguage,
+      t,
+      languages: languageOptions,
+      isRtl,
+      currentLanguageOption,
+    }),
+    [language, setLanguage, t, isRtl, currentLanguageOption],
   );
+
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }
 

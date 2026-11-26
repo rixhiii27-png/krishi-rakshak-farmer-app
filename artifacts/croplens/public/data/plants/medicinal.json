@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "tulsi",
+    "commonName": "Holy Basil / Tulsi",
+    "scientificName": "Ocimum sanctum (Ocimum tenuiflorum)",
+    "family": "Lamiaceae",
+    "genus": "Ocimum",
+    "species": "sanctum",
+    "category": "Agro-forestry / Medicinal",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "तुलसी (Tulsi)",
+      "kannada": "ತುಳಸಿ (Tulasi)",
+      "tamil": "துளசி (Thulasi)",
+      "telugu": "తులసి (Tulasi)",
+      "marathi": "तुळस (Tulas)",
+      "bengali": "তুলসী (Tulsi)",
+      "gujarati": "તુલસી (Tulsi)",
+      "punjabi": "ਤੁਲਸੀ (Tulsi)",
+      "malayalam": "തുളസി (Thulasi)",
+      "odia": "ତୁଳସୀ (Tulasi)"
+    },
+    "leafCharacteristics": "Opposite, decussate, simple, elliptic-oblong to ovate leaves (2-5 cm) with serrated margins, acute tip, and covered in glandular hairs; green (Rama Tulsi) or dark purple/blackish (Krishna Tulsi); strong clove-like eugenol aroma.",
+    "stemCharacteristics": "Erect, much-branched, quadrangular (4-sided), hairy semi-woody aromatic perennial sub-shrub, 30 - 75 cm tall; purplish or green stem.",
+    "flowerCharacteristics": "Small, purplish to pale violet bilabiate (2-lipped) flowers arranged in close whorls of 6 on slender terminal racemes (manjaris); fragrant.",
+    "fruitSeedCharacteristics": "Small, smooth, globose, reddish-brown to black nutlet seeds that produce a gelatinous mucilage when soaked in water.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Quadrangular hairy stems, opposite serrated aromatic leaves with strong clove-eugenol scent, erect terminal manjaris with tiny purple flowers.",
+    "confusablePlants": [
+      {
+        "name": "Sweet Basil (Ocimum basilicum)",
+        "distinction": "Sweet basil has larger, smoother, bright green succulent cup-shaped leaves with an anise/licorice-sweet aroma, grown for Italian pesto, unlike pungent clove-scented medicinal Tulsi."
+      }
+    ],
+    "season": "Year-round; sow in May-June, transplant in July; yields multiple leaf harvests for 2-3 years",
+    "climate": "Warm, sunny tropical and subtropical climate; thrives in full sun",
+    "soil": "Fertile, loose, well-drained loamy to sandy loam soils rich in organic matter",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "20°C - 35°C",
+    "waterRequirements": "Moderate (400 - 500 mm); avoid water stagnation",
+    "rainfall": "600 - 1000 mm",
+    "sowingInformation": "Nursery bed sowing; transplant 30-day seedlings at 40cm x 40cm spacing; seed rate 1 kg/ha",
+    "harvestingInformation": "First harvesting of leaves and tops at 75-80 days; subsequent harvests every 60-75 days; cut 15 cm above ground to promote dense bushy regrowth",
+    "growthDuration": "Perennial (productive life 3 years; 3-4 harvests per year)",
+    "nutrientRequirements": "N: 60-80 kg, P2O5: 40 kg, K2O: 40 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Leaf Blight",
+        "scientificPathogen": "Alternaria alternata",
+        "category": "fungal",
+        "symptoms": [
+          "Brownish-black necrotic spots with concentric rings on leaves causing premature leaf shed"
+        ],
+        "prevention": [
+          "Avoid overhead sprinkler irrigation"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 50% WP @ 2g/L or Mancozeb @ 2g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Aphids",
+      "Lace Bug (Cochlochila bullita)",
+      "Leaf Roller"
+    ],
+    "symptoms": [
+      "Lace bugs causing bleaching, yellow spots, and black fecal speckles on leaf underside"
+    ],
+    "prevention": [
+      "Regular harvesting of tops",
+      "Avoid overhead sprinkler irrigation"
+    ],
+    "treatmentGuidance": [
+      "Spray neem seed kernel extract (NSKE) 5% or Azadirachtin 1% @ 2ml/L"
+    ],
+    "uses": [
+      "Most revered sacred plant in India; Ayurvedic adaptogen, immunity booster, herbal tea (kadha), cough syrups",
+      "Essential oil rich in eugenol, methyl eugenol, and caryophyllene"
+    ],
+    "regions": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Bihar"
+    ],
+    "searchKeywords": [
+      "tulsi",
+      "holy basil",
+      "rama tulsi",
+      "krishna tulsi",
+      "thulasi",
+      "ocimum sanctum",
+      "medicinal"
+    ],
+    "farmerTips": [
+      "Regularly prune or clip off the terminal flowering spikes (manjaris) during vegetative growth; this prevents premature seed exhaustion and keeps the bush producing dense, high-essential-oil leaves for years."
+    ],
+    "iconType": "leaf",
+    "subCategory": "Medicinal & Aromatic Plants",
+    "description": "Quadrangular hairy stems, opposite serrated aromatic leaves with strong clove-eugenol scent, erect terminal manjaris with tiny purple flowers.",
+    "identificationFeatures": [
+      "Foliage: Opposite, decussate, simple, elliptic-oblong to ovate leaves (2-5 cm) with serrated margins, acute tip, and covered in glandular hairs; green (Rama Tulsi) or dark purple/blackish (Krishna Tulsi); strong clove-like eugenol aroma.",
+      "Stem/Shoot: Erect, much-branched, quadrangular (4-sided), hairy semi-woody aromatic perennial sub-shrub, 30 - 75 cm tall; purplish or green stem.",
+      "Floral: Small, purplish to pale violet bilabiate (2-lipped) flowers arranged in close whorls of 6 on slender terminal racemes (manjaris); fragrant.",
+      "Fruit/Seed: Small, smooth, globose, reddish-brown to black nutlet seeds that produce a gelatinous mucilage when soaked in water.",
+      "Diagnostic: Quadrangular hairy stems, opposite serrated aromatic leaves with strong clove-eugenol scent, erect terminal manjaris with tiny purple flowers."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Bihar"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Bihar"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, loose, well-drained loamy to sandy loam soils rich in organic matter",
+    "temperatureRange": "20°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Nursery bed sowing; transplant 30-day seedlings at 40cm x 40cm spacing; seed rate 1 kg/ha",
+    "cultivationInformation": "Nursery bed sowing; transplant 30-day seedlings at 40cm x 40cm spacing; seed rate 1 kg/ha. First harvesting of leaves and tops at 75-80 days; subsequent harvests every 60-75 days; cut 15 cm above ground to promote dense bushy regrowth. Growth cycle: Perennial (productive life 3 years; 3-4 harvests per year). Fertilizer: N: 60-80 kg, P2O5: 40 kg, K2O: 40 kg/ha.",
+    "diseaseSymptoms": [
+      "Brownish-black necrotic spots with concentric rings on leaves causing premature leaf shed"
+    ],
+    "treatment": [
+      "Spray neem seed kernel extract (NSKE) 5% or Azadirachtin 1% @ 2ml/L",
+      "Foliar spray with Copper Oxychloride 50% WP @ 2g/L or Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Holy Basil / Tulsi",
+      "Ocimum sanctum (Ocimum tenuiflorum)",
+      "tulsi",
+      "holy basil",
+      "rama tulsi",
+      "krishna tulsi",
+      "thulasi",
+      "ocimum sanctum",
+      "medicinal"
+    ],
+    "identificationKeywords": [
+      "tulsi",
+      "holy basil",
+      "rama tulsi",
+      "krishna tulsi",
+      "thulasi",
+      "ocimum sanctum",
+      "medicinal"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Opposite, decussate, simple, elliptic-oblong to ovate leaves (2-5 cm) with serrated margins, acute tip, and covered in glandular hairs; green (Rama Tulsi) or dark purple/blackish (Krishna Tulsi); strong clove-like eugenol aroma."
+      },
+      "hi": {
+        "commonName": "तुलसी (Tulsi)",
+        "description": "तुलसी (Tulsi) - वैज्ञानिक नाम: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "kn": {
+        "commonName": "ತುಳಸಿ (Tulasi)",
+        "description": "ತುಳಸಿ (Tulasi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "ta": {
+        "commonName": "துளசி (Thulasi)",
+        "description": "துளசி (Thulasi) - அறிவியல் பெயர்: Ocimum sanctum (Ocimum tenuiflorum)."
+      },
+      "te": {
+        "commonName": "తులసి (Tulasi)",
+        "description": "తులసి (Tulasi) - శాస్త్రీయ నామం: Ocimum sanctum (Ocimum tenuiflorum)."
+      },
+      "ml": {
+        "commonName": "തുളസി (Thulasi)",
+        "description": "തുളസി (Thulasi) - ശാസ്ത്രീയ നാമം: Ocimum sanctum (Ocimum tenuiflorum)."
+      },
+      "mr": {
+        "commonName": "तुळस (Tulas)",
+        "description": "तुळस (Tulas) - शास्त्रीय नाव: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "gu": {
+        "commonName": "તુલસી (Tulsi)",
+        "description": "તુલસી (Tulsi) - વૈજ્ઞાનિક નામ: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "bn": {
+        "commonName": "তুলসী (Tulsi)",
+        "description": "তুলসী (Tulsi) - বৈজ্ঞানিক নাম: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "pa": {
+        "commonName": "ਤੁਲਸੀ (Tulsi)",
+        "description": "ਤੁਲਸੀ (Tulsi) - ਵਿਗਿਆਨਕ ਨਾਮ: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "as": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi - বৈজ্ঞানিক নাম: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "or": {
+        "commonName": "ତୁଳସୀ (Tulasi)",
+        "description": "ତୁଳସୀ (Tulasi) - ବୈଜ୍ଞାନିକ ନାମ: Ocimum sanctum (Ocimum tenuiflorum)।"
+      },
+      "ur": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi - سائنسی نام: Ocimum sanctum (Ocimum tenuiflorum)۔"
+      },
+      "ks": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "kok": {
+        "commonName": "तुळस (Tulas)",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "ne": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "sa": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "mai": {
+        "commonName": "तुलसी (Tulsi)",
+        "description": "तुलसी (Tulsi) (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "mni": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "brx": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "doi": {
+        "commonName": "ਤੁਲਸੀ (Tulsi)",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      },
+      "sat": {
+        "commonName": "Holy Basil / Tulsi",
+        "description": "Holy Basil / Tulsi (Ocimum sanctum (Ocimum tenuiflorum))"
+      }
+    }
+  },
+  {
+    "id": "ashwagandha",
+    "commonName": "Ashwagandha / Indian Ginseng",
+    "scientificName": "Withania somnifera",
+    "family": "Solanaceae",
+    "genus": "Withania",
+    "species": "somnifera",
+    "category": "Agro-forestry / Medicinal",
+    "cropType": "Late Kharif",
+    "localNames": {
+      "hindi": "अश्वगंधा / असगंध (Ashwagandha / Asgandh)",
+      "kannada": "ಅಶ್ವಗಂಧ (Ashwagandha)",
+      "tamil": "அமுக்கிராங்கிழங்கு (Amukirakilangu)",
+      "telugu": "అశ్వగంధ / పెన్నేరు (Ashwagandha / Penneru)",
+      "marathi": "अश्वगंधा (Ashwagandha)",
+      "bengali": "অশ্বগন্ধা (Ashwagandha)",
+      "gujarati": "આસોપાલવ / અશ્વગંધા (Ashwagandha)",
+      "punjabi": "ਅਸਗੰਧ (Asgandh)",
+      "malayalam": "അമുക്കുരം (Amukkuram)",
+      "odia": "ଅଶ୍ୱଗନ୍ଧା (Aswagandha)"
+    },
+    "leafCharacteristics": "Alternate or sub-opposite, simple, ovate to elliptic leaves (5-10 cm) with entire or slightly wavy margins, dull green, covered in dense soft stellate tomentum hairs; horse-like smell when crushed.",
+    "stemCharacteristics": "Erect, branching, herbaceous to semi-woody small shrub, 30 - 150 cm tall; stems covered in dense greyish-white star-shaped (stellate) hairs.",
+    "flowerCharacteristics": "Small, inconspicuous, bell-shaped, greenish or lurid yellow flowers (1 cm) clustered in axillary fascicles (3-6 flowers); 5-lobed corolla.",
+    "fruitSeedCharacteristics": "Small, globose, smooth, fleshy berry (6-8 mm diameter); orange-red when ripe; completely enclosed within an inflated, papery, lantern-like persistent calyx (accrescent calyx); containing numerous small flat yellow seeds; commercial root is long, cylindrical, fibrous-fleshy, cream-brown, with horse-like aroma (withanolides).",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Inflated papery lantern enclosing red berry (like groundcherry), greyish hairy stems, fleshy cylindrical taproots smelling of horse urine (ashva = horse, gandha = smell).",
+    "confusablePlants": [
+      {
+        "name": "Physalis / Ground Cherry / Rasbhari (Physalis minima)",
+        "distinction": "Physalis is a weak spreading annual with sweet edible yellow berries inside papery lanterns and thin non-tuberous roots, lacking woody medicinal taproots."
+      }
+    ],
+    "season": "Late Kharif (August sowing, January-March harvesting)",
+    "climate": "Dry, sunny, semi-arid subtropical climate; requires dry weather during root maturation and harvest",
+    "soil": "Well-drained light sandy loam, gravelly red soils, marginal drylands; cannot tolerate water stagnation",
+    "preferredPh": "7.5 - 8.5 (prefers neutral to slightly alkaline soils)",
+    "temperature": "20°C - 35°C",
+    "waterRequirements": "Very Low (250 - 350 mm); strictly rainfed dryland crop; 1-2 life-saving irrigations only",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Broadcast or line sow at 20cm x 10cm at 1 cm depth; seed rate 10-12 kg/ha (broadcast) or 5-6 kg/ha (line sowing)",
+    "harvestingInformation": "Harvest at 150-180 days when leaves start drying and calyx turns yellowish-red; uproot roots with plows, separate roots from aerial tops, wash, cut into 7-10 cm pieces, and dry in shade",
+    "growthDuration": "150 - 180 days",
+    "nutrientRequirements": "N: 20-30 kg, P2O5: 40 kg, K2O: 20 kg/ha (excess nitrogen causes excessive leafy growth and reduces root alkaloid quality)",
+    "commonDiseases": [
+      {
+        "name": "Seedling Blight and Root Rot",
+        "scientificPathogen": "Rhizoctonia solani, Fusarium solani",
+        "category": "fungal",
+        "symptoms": [
+          "Brown water-soaked lesions at collar region of seedlings and rotting of underground taproot"
+        ],
+        "prevention": [
+          "Seed treatment with Trichoderma viride @ 5g/kg or Thiram @ 3g/kg; good drainage"
+        ],
+        "treatmentGuidance": [
+          "Soil drenching with Carbendazim 0.1% in affected patches"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Shoot Borer",
+      "Mites",
+      "Aphids"
+    ],
+    "symptoms": [
+      "Drooping terminal shoots and leaf curl"
+    ],
+    "prevention": [
+      "Clean cultivation",
+      "Seed treatment with Trichoderma viride @ 5g/kg or Thiram @ 3g/kg; good drainage"
+    ],
+    "treatmentGuidance": [
+      "Spray neem oil 1500 ppm @ 3ml/L"
+    ],
+    "uses": [
+      "'Indian Ginseng': World-famous Ayurvedic adaptogen for vitality, stress reduction (reduces cortisol), deep sleep, testosterone support, memory",
+      "Key bioactives: Withanolides, withaferin A, and withanosides"
+    ],
+    "regions": [
+      "Madhya Pradesh (Neemuch and Mandsaur are global trading hubs)",
+      "Rajasthan (Kota, Baran)",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Haryana"
+    ],
+    "searchKeywords": [
+      "ashwagandha",
+      "asgandh",
+      "indian ginseng",
+      "withania somnifera",
+      "medicinal"
+    ],
+    "farmerTips": [
+      "Grade roots carefully after drying into 'A-grade' (translucent, brittle, solid white core, pencil-thick 7cm cylinders) which fetches 3 to 4 times the price of thin fibrous low-grade roots."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Medicinal & Aromatic Plants",
+    "description": "Inflated papery lantern enclosing red berry (like groundcherry), greyish hairy stems, fleshy cylindrical taproots smelling of horse urine (ashva = horse, gandha = smell).",
+    "identificationFeatures": [
+      "Foliage: Alternate or sub-opposite, simple, ovate to elliptic leaves (5-10 cm) with entire or slightly wavy margins, dull green, covered in dense soft stellate tomentum hairs; horse-like smell when crushed.",
+      "Stem/Shoot: Erect, branching, herbaceous to semi-woody small shrub, 30 - 150 cm tall; stems covered in dense greyish-white star-shaped (stellate) hairs.",
+      "Floral: Small, inconspicuous, bell-shaped, greenish or lurid yellow flowers (1 cm) clustered in axillary fascicles (3-6 flowers); 5-lobed corolla.",
+      "Fruit/Seed: Small, globose, smooth, fleshy berry (6-8 mm diameter); orange-red when ripe; completely enclosed within an inflated, papery, lantern-like persistent calyx (accrescent calyx); containing numerous small flat yellow seeds; commercial root is long, cylindrical, fibrous-fleshy, cream-brown, with horse-like aroma (withanolides).",
+      "Diagnostic: Inflated papery lantern enclosing red berry (like groundcherry), greyish hairy stems, fleshy cylindrical taproots smelling of horse urine (ashva = horse, gandha = smell)."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Madhya Pradesh (Neemuch and Mandsaur are global trading hubs)",
+      "Rajasthan (Kota, Baran)",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Haryana"
+    ],
+    "indianStates": [
+      "Madhya Pradesh (Neemuch and Mandsaur are global trading hubs)",
+      "Rajasthan (Kota, Baran)",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Haryana"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Well-drained light sandy loam, gravelly red soils, marginal drylands; cannot tolerate water stagnation",
+    "temperatureRange": "20°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Broadcast or line sow at 20cm x 10cm at 1 cm depth; seed rate 10-12 kg/ha (broadcast) or 5-6 kg/ha (line sowing)",
+    "cultivationInformation": "Broadcast or line sow at 20cm x 10cm at 1 cm depth; seed rate 10-12 kg/ha (broadcast) or 5-6 kg/ha (line sowing). Harvest at 150-180 days when leaves start drying and calyx turns yellowish-red; uproot roots with plows, separate roots from aerial tops, wash, cut into 7-10 cm pieces, and dry in shade. Growth cycle: 150 - 180 days. Fertilizer: N: 20-30 kg, P2O5: 40 kg, K2O: 20 kg/ha (excess nitrogen causes excessive leafy growth and reduces root alkaloid quality).",
+    "diseaseSymptoms": [
+      "Brown water-soaked lesions at collar region of seedlings and rotting of underground taproot"
+    ],
+    "treatment": [
+      "Spray neem oil 1500 ppm @ 3ml/L",
+      "Soil drenching with Carbendazim 0.1% in affected patches"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Ashwagandha / Indian Ginseng",
+      "Withania somnifera",
+      "ashwagandha",
+      "asgandh",
+      "indian ginseng",
+      "withania somnifera",
+      "medicinal"
+    ],
+    "identificationKeywords": [
+      "ashwagandha",
+      "asgandh",
+      "indian ginseng",
+      "withania somnifera",
+      "medicinal"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Alternate or sub-opposite, simple, ovate to elliptic leaves (5-10 cm) with entire or slightly wavy margins, dull green, covered in dense soft stellate tomentum hairs; horse-like smell when crushed."
+      },
+      "hi": {
+        "commonName": "अश्वगंधा / असगंध (Ashwagandha / Asgandh)",
+        "description": "अश्वगंधा / असगंध (Ashwagandha / Asgandh) - वैज्ञानिक नाम: Withania somnifera।"
+      },
+      "kn": {
+        "commonName": "ಅಶ್ವಗಂಧ (Ashwagandha)",
+        "description": "ಅಶ್ವಗಂಧ (Ashwagandha) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Withania somnifera।"
+      },
+      "ta": {
+        "commonName": "அமுக்கிராங்கிழங்கு (Amukirakilangu)",
+        "description": "அமுக்கிராங்கிழங்கு (Amukirakilangu) - அறிவியல் பெயர்: Withania somnifera."
+      },
+      "te": {
+        "commonName": "అశ్వగంధ / పెన్నేరు (Ashwagandha / Penneru)",
+        "description": "అశ్వగంధ / పెన్నేరు (Ashwagandha / Penneru) - శాస్త్రీయ నామం: Withania somnifera."
+      },
+      "ml": {
+        "commonName": "അമുക്കുരം (Amukkuram)",
+        "description": "അമുക്കുരം (Amukkuram) - ശാസ്ത്രീയ നാമം: Withania somnifera."
+      },
+      "mr": {
+        "commonName": "अश्वगंधा (Ashwagandha)",
+        "description": "अश्वगंधा (Ashwagandha) - शास्त्रीय नाव: Withania somnifera।"
+      },
+      "gu": {
+        "commonName": "આસોપાલવ / અશ્વગંધા (Ashwagandha)",
+        "description": "આસોપાલવ / અશ્વગંધા (Ashwagandha) - વૈજ્ઞાનિક નામ: Withania somnifera।"
+      },
+      "bn": {
+        "commonName": "অশ্বগন্ধা (Ashwagandha)",
+        "description": "অশ্বগন্ধা (Ashwagandha) - বৈজ্ঞানিক নাম: Withania somnifera।"
+      },
+      "pa": {
+        "commonName": "ਅਸਗੰਧ (Asgandh)",
+        "description": "ਅਸਗੰਧ (Asgandh) - ਵਿਗਿਆਨਕ ਨਾਮ: Withania somnifera।"
+      },
+      "as": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng - বৈজ্ঞানিক নাম: Withania somnifera।"
+      },
+      "or": {
+        "commonName": "ଅଶ୍ୱଗନ୍ଧା (Aswagandha)",
+        "description": "ଅଶ୍ୱଗନ୍ଧା (Aswagandha) - ବୈଜ୍ଞାନିକ ନାମ: Withania somnifera।"
+      },
+      "ur": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng - سائنسی نام: Withania somnifera۔"
+      },
+      "ks": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "kok": {
+        "commonName": "अश्वगंधा (Ashwagandha)",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "ne": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "sa": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "mai": {
+        "commonName": "अश्वगंधा / असगंध (Ashwagandha / Asgandh)",
+        "description": "अश्वगंधा / असगंध (Ashwagandha / Asgandh) (Withania somnifera)"
+      },
+      "mni": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "brx": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "doi": {
+        "commonName": "ਅਸਗੰਧ (Asgandh)",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      },
+      "sat": {
+        "commonName": "Ashwagandha / Indian Ginseng",
+        "description": "Ashwagandha / Indian Ginseng (Withania somnifera)"
+      }
+    }
+  },
+  {
+    "id": "aloevera",
+    "commonName": "Aloe Vera / Ghritkumari / Korphad",
+    "scientificName": "Aloe barbadensis miller",
+    "family": "Asphodelaceae",
+    "genus": "Aloe",
+    "species": "barbadensis",
+    "category": "Agro-forestry / Medicinal",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "एलोवेरा / घृतकुमारी (Aloe Vera / Ghritkumari)",
+      "kannada": "ಲೋಳೆಸರ (Lolesara)",
+      "tamil": "சோற்றுக்கற்றாழை (Sotrukatraazhai)",
+      "telugu": "కలబంద (Kalabanda)",
+      "marathi": "कोरफड (Korphad)",
+      "bengali": "ঘৃতকুমারী (Ghritokumari)",
+      "gujarati": "કુંવારપાઠું (Kunwarpathu)",
+      "punjabi": "ਕੁਆਰ ਗੰਦਲ (Kuar Gandal)",
+      "malayalam": "കറ്റാർവാഴ (Kattarvazha)",
+      "odia": "ଘିକୁଆଁରୀ (Ghikuanri)"
+    },
+    "leafCharacteristics": "Densely clustered in a rosette; thick, fleshy, succulent, lanceolate leaves (30-60 cm long, 5-8 cm wide) with pointed apex and sharp pale triangular prickles/spines along margins; grey-green with white juvenile spots; filled with clear mucilaginous gel (alemannan) and yellow bitter aloin latex under skin.",
+    "stemCharacteristics": "Acaulescent (stemless) or extremely short, stout woody stem (up to 30 cm) obscured by dense rosette of leaves; produces abundant basal suckers (pups).",
+    "flowerCharacteristics": "Borne on a tall erect flowering scape (60-90 cm) in dense terminal racemes; pendulous tubular yellow or orange-red flowers (2-3 cm long).",
+    "fruitSeedCharacteristics": "Triangular 3-valved capsule containing winged seeds; cultivated plants propagated exclusively via basal root suckers.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Thick fleshy sword-shaped leaves with spiny margins filled with clear soothing hydrogel, bitter yellow aloin latex beneath cuticle, clumping basal pups.",
+    "confusablePlants": [
+      {
+        "name": "Agave / Century Plant (Agave americana)",
+        "distinction": "Agave has massive tough fibrous leaves with lethal sharp dark terminal spines, non-gelatinous fibrous core, and blooms only once in its life with a massive 5-8m mast before dying."
+      },
+      {
+        "name": "Haworthia / Gasteria",
+        "distinction": "Miniature ornamental succulents lacking large fleshy harvestable gel leaves."
+      }
+    ],
+    "season": "Perennial; plant root suckers in July-August or February-March; harvest leaves continuously for 4-5 years",
+    "climate": "Hot, dry, arid and semi-arid sunny climate; extreme drought tolerance; sensitive to freezing frost and waterlogging",
+    "soil": "Sandy, gravely, well-drained desert soils and marginal rocky lands; strictly requires free drainage",
+    "preferredPh": "6.5 - 8.5",
+    "temperature": "22°C - 38°C",
+    "waterRequirements": "Very Low (150 - 250 mm); strictly drought resilient",
+    "rainfall": "300 - 600 mm",
+    "sowingInformation": "Plant mature basal suckers (pups) at 60cm x 60cm or 60cm x 45cm spacing on ridges; rate 25,000 suckers/ha",
+    "harvestingInformation": "First leaf harvest at 10-12 months after planting; harvest 3-4 lowest mature thick leaves per plant by cutting close to stem; harvest 3-4 times per year",
+    "growthDuration": "Perennial (productive stand lasts 4-6 years)",
+    "nutrientRequirements": "N: 30-40 kg, P2O5: 30 kg, K2O: 30 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Basal Stem Rot / Soft Rot",
+        "scientificPathogen": "Pectobacterium carotovorum, Fusarium spp.",
+        "category": "bacterial",
+        "symptoms": [
+          "Water-soaked mushy rotting of leaf base and crown with foul smell due to stagnant water"
+        ],
+        "prevention": [
+          "Plant exclusively on raised ridges; ensure free drainage"
+        ],
+        "treatmentGuidance": [
+          "Drench with Copper Oxychloride 50% WP @ 2.5g/L + Streptocycline @ 0.1g/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Mealybugs",
+      "Scale Insects"
+    ],
+    "symptoms": [
+      "White colonies hidden in leaf crevices causing black mold"
+    ],
+    "prevention": [
+      "Clean planting material",
+      "Plant exclusively on raised ridges; ensure free drainage"
+    ],
+    "treatmentGuidance": [
+      "Spray neem oil 1500 ppm @ 3ml/L targeting leaf axils"
+    ],
+    "uses": [
+      "Cosmetics (skin moisturizers, shampoos, sunburn lotions), pure aloe vera gel, health juices, laxative aloin",
+      "High in acemannan polysaccharides, vitamins, and healing glycoproteins"
+    ],
+    "regions": [
+      "Rajasthan (Barmer, Jodhpur)",
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "searchKeywords": [
+      "aloevera",
+      "ghritkumari",
+      "korphad",
+      "lolesara",
+      "kalabanda",
+      "aloe barbadensis",
+      "medicinal"
+    ],
+    "farmerTips": [
+      "Never over-water Aloe vera fields; keeping the soil slightly dry actually triggers higher concentration of medicinal acemannan polysaccharides and aloin in the gel."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Medicinal & Aromatic Plants",
+    "description": "Thick fleshy sword-shaped leaves with spiny margins filled with clear soothing hydrogel, bitter yellow aloin latex beneath cuticle, clumping basal pups.",
+    "identificationFeatures": [
+      "Foliage: Densely clustered in a rosette; thick, fleshy, succulent, lanceolate leaves (30-60 cm long, 5-8 cm wide) with pointed apex and sharp pale triangular prickles/spines along margins; grey-green with white juvenile spots; filled with clear mucilaginous gel (alemannan) and yellow bitter aloin latex under skin.",
+      "Stem/Shoot: Acaulescent (stemless) or extremely short, stout woody stem (up to 30 cm) obscured by dense rosette of leaves; produces abundant basal suckers (pups).",
+      "Floral: Borne on a tall erect flowering scape (60-90 cm) in dense terminal racemes; pendulous tubular yellow or orange-red flowers (2-3 cm long).",
+      "Fruit/Seed: Triangular 3-valved capsule containing winged seeds; cultivated plants propagated exclusively via basal root suckers.",
+      "Diagnostic: Thick fleshy sword-shaped leaves with spiny margins filled with clear soothing hydrogel, bitter yellow aloin latex beneath cuticle, clumping basal pups."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Rajasthan (Barmer, Jodhpur)",
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "indianStates": [
+      "Rajasthan (Barmer, Jodhpur)",
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Sandy, gravely, well-drained desert soils and marginal rocky lands; strictly requires free drainage",
+    "temperatureRange": "22°C - 38°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant mature basal suckers (pups) at 60cm x 60cm or 60cm x 45cm spacing on ridges; rate 25,000 suckers/ha",
+    "cultivationInformation": "Plant mature basal suckers (pups) at 60cm x 60cm or 60cm x 45cm spacing on ridges; rate 25,000 suckers/ha. First leaf harvest at 10-12 months after planting; harvest 3-4 lowest mature thick leaves per plant by cutting close to stem; harvest 3-4 times per year. Growth cycle: Perennial (productive stand lasts 4-6 years). Fertilizer: N: 30-40 kg, P2O5: 30 kg, K2O: 30 kg/ha.",
+    "diseaseSymptoms": [
+      "Water-soaked mushy rotting of leaf base and crown with foul smell due to stagnant water"
+    ],
+    "treatment": [
+      "Spray neem oil 1500 ppm @ 3ml/L targeting leaf axils",
+      "Drench with Copper Oxychloride 50% WP @ 2.5g/L + Streptocycline @ 0.1g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Aloe Vera / Ghritkumari / Korphad",
+      "Aloe barbadensis miller",
+      "aloevera",
+      "ghritkumari",
+      "korphad",
+      "lolesara",
+      "kalabanda",
+      "aloe barbadensis",
+      "medicinal"
+    ],
+    "identificationKeywords": [
+      "aloevera",
+      "ghritkumari",
+      "korphad",
+      "lolesara",
+      "kalabanda",
+      "aloe barbadensis",
+      "medicinal"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Densely clustered in a rosette; thick, fleshy, succulent, lanceolate leaves (30-60 cm long, 5-8 cm wide) with pointed apex and sharp pale triangular prickles/spines along margins; grey-green with white juvenile spots; filled with clear mucilaginous gel (alemannan) and yellow bitter aloin latex under skin."
+      },
+      "hi": {
+        "commonName": "एलोवेरा / घृतकुमारी (Aloe Vera / Ghritkumari)",
+        "description": "एलोवेरा / घृतकुमारी (Aloe Vera / Ghritkumari) - वैज्ञानिक नाम: Aloe barbadensis miller।"
+      },
+      "kn": {
+        "commonName": "ಲೋಳೆಸರ (Lolesara)",
+        "description": "ಲೋಳೆಸರ (Lolesara) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Aloe barbadensis miller।"
+      },
+      "ta": {
+        "commonName": "சோற்றுக்கற்றாழை (Sotrukatraazhai)",
+        "description": "சோற்றுக்கற்றாழை (Sotrukatraazhai) - அறிவியல் பெயர்: Aloe barbadensis miller."
+      },
+      "te": {
+        "commonName": "కలబంద (Kalabanda)",
+        "description": "కలబంద (Kalabanda) - శాస్త్రీయ నామం: Aloe barbadensis miller."
+      },
+      "ml": {
+        "commonName": "കറ്റാർവാഴ (Kattarvazha)",
+        "description": "കറ്റാർവാഴ (Kattarvazha) - ശാസ്ത്രീയ നാമം: Aloe barbadensis miller."
+      },
+      "mr": {
+        "commonName": "कोरफड (Korphad)",
+        "description": "कोरफड (Korphad) - शास्त्रीय नाव: Aloe barbadensis miller।"
+      },
+      "gu": {
+        "commonName": "કુંવારપાઠું (Kunwarpathu)",
+        "description": "કુંવારપાઠું (Kunwarpathu) - વૈજ્ઞાનિક નામ: Aloe barbadensis miller।"
+      },
+      "bn": {
+        "commonName": "ঘৃতকুমারী (Ghritokumari)",
+        "description": "ঘৃতকুমারী (Ghritokumari) - বৈজ্ঞানিক নাম: Aloe barbadensis miller।"
+      },
+      "pa": {
+        "commonName": "ਕੁਆਰ ਗੰਦਲ (Kuar Gandal)",
+        "description": "ਕੁਆਰ ਗੰਦਲ (Kuar Gandal) - ਵਿਗਿਆਨਕ ਨਾਮ: Aloe barbadensis miller।"
+      },
+      "as": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad - বৈজ্ঞানিক নাম: Aloe barbadensis miller।"
+      },
+      "or": {
+        "commonName": "ଘିକୁଆଁରୀ (Ghikuanri)",
+        "description": "ଘିକୁଆଁରୀ (Ghikuanri) - ବୈଜ୍ଞାନିକ ନାମ: Aloe barbadensis miller।"
+      },
+      "ur": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad - سائنسی نام: Aloe barbadensis miller۔"
+      },
+      "ks": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "kok": {
+        "commonName": "कोरफड (Korphad)",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "ne": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "sa": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "mai": {
+        "commonName": "एलोवेरा / घृतकुमारी (Aloe Vera / Ghritkumari)",
+        "description": "एलोवेरा / घृतकुमारी (Aloe Vera / Ghritkumari) (Aloe barbadensis miller)"
+      },
+      "mni": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "brx": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "doi": {
+        "commonName": "ਕੁਆਰ ਗੰਦਲ (Kuar Gandal)",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      },
+      "sat": {
+        "commonName": "Aloe Vera / Ghritkumari / Korphad",
+        "description": "Aloe Vera / Ghritkumari / Korphad (Aloe barbadensis miller)"
+      }
+    }
+  },
+  {
+    "id": "eucalyptus",
+    "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+    "scientificName": "Eucalyptus tereticornis / Eucalyptus globulus",
+    "family": "Myrtaceae",
+    "genus": "Eucalyptus",
+    "species": "tereticornis",
+    "category": "Agro-forestry / Medicinal",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "यूकेलिप्टस / सफेदा (Eucalyptus / Safeda)",
+      "kannada": "ನೀಲಗಿರಿ ಮರ (Neelagiri Mara)",
+      "tamil": "நீலகிரி மரம் / தைல மரம் (Thaila Maram)",
+      "telugu": "నీలగిరి చెట్టు (Neelagiri Chettu)",
+      "marathi": "निलगिरी (Nilgiri)",
+      "bengali": "ইউক্যালিপটাস (Eucalyptus)",
+      "gujarati": "નીલગીરી (Nilgiri)",
+      "punjabi": "ਸਫ਼ੈਦਾ (Safeda)",
+      "malayalam": "യൂക്കാലിപ്റ്റസ് (Eucalyptus)",
+      "odia": "ୟୁକାଲିପଟାସ (Eucalyptus)"
+    },
+    "leafCharacteristics": "Dimorphic leaves: juvenile leaves opposite, sessile, ovate-cordate, blue-green; mature adult leaves alternate, petiolate, lanceolate to sickle-shaped (falcate, 10-25 cm long), leathery, hanging vertically to minimize sun exposure; oil glands with strong cineole camphor aroma.",
+    "stemCharacteristics": "Tall, straight, columnar, fast-growing evergreen tree reaching 25 - 40 m height; smooth, peeling bark shedding in ribbons or flakes revealing mottled white, cream, and grey inner bark.",
+    "flowerCharacteristics": "Clustered axillary umbels with 3-10 flowers; flowers have no showy petals, instead covered by a conical cap (operculum) that pops off revealing numerous cream-white or yellow stamens.",
+    "fruitSeedCharacteristics": "Woody, cup-shaped or cone-shaped capsule (gum nut) opening by 3-5 valves at top; packed with hundreds of tiny chaff and fertile seeds.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Tall smooth mottled bark peeling in patches, drooping sickle-shaped leaves with intense eucalyptus aroma, woody cup-shaped capsules with popped operculum caps.",
+    "confusablePlants": [
+      {
+        "name": "Subabul (Leucaena leucocephala)",
+        "distinction": "Subabul has bipinnately compound mimosa-like leaves and flat clusters of brown seed pods, unlike sickle leaves and woody capsules of eucalyptus."
+      },
+      {
+        "name": "Casuarina / Savukku (Casuarina equisetifolia)",
+        "distinction": "Casuarina has needle-like jointed grey-green branchlets resembling pine needles, not sickle leaves."
+      }
+    ],
+    "season": "Perennial; plant clonal saplings with monsoon rains (July-August); harvested every 4-5 years for pulpwood/timber",
+    "climate": "Wide adaptation; thrives in tropical and subtropical plains up to temperate hills (E. globulus in Nilgiris)",
+    "soil": "Deep, well-drained sandy loam, red loams, alluvial soils; tolerates waterlogged marginal soils and salinity",
+    "preferredPh": "5.5 - 7.5",
+    "temperature": "15°C - 42°C",
+    "waterRequirements": "High water uptake through deep taproot, but extraordinarily high water-use efficiency (produces more biomass per liter of water than most crops)",
+    "rainfall": "600 - 1500 mm",
+    "sowingInformation": "Plant genetically superior high-yielding clonal plantlets (ITC Bhadrachalam clones) at 3m x 1.5m or 3m x 2m spacing in 45cm3 pits",
+    "harvestingInformation": "Clear-fell trees at 4-5 years for paper pulpwood or 7-8 years for poles/timber; the stump automatically regenerates vigorous coppice shoots for 2-3 subsequent harvest cycles without replanting",
+    "growthDuration": "Perennial (4-5 year rotation for pulpwood; coppices for 3 cycles = 15 years)",
+    "nutrientRequirements": "Per plant: N: 50 g, P2O5: 50 g, K2O: 50 g in first year; responsive to balanced fertilization",
+    "commonDiseases": [
+      {
+        "name": "Cylindrocladium Leaf Blight",
+        "scientificPathogen": "Cylindrocladium quinqueseptatum",
+        "category": "fungal",
+        "symptoms": [
+          "Greyish water-soaked leaf spots turning necrotic, heavy defoliation during rainy monsoon months"
+        ],
+        "prevention": [
+          "Plant resistant clonal selections"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L or Mancozeb @ 2g/L in young plantations"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Eucalyptus Gall Wasp (Leptocybe invasa)",
+      "Termites"
+    ],
+    "symptoms": [
+      "Small bump-like galls on midribs, petioles, and tender shoots causing leaf curling and shoot distortion; termite bark feeding"
+    ],
+    "prevention": [
+      "Release of biological parasitoid wasp (Quadrastichus mendeli); Chlorpyrifos soil barrier for termites",
+      "Plant resistant clonal selections"
+    ],
+    "treatmentGuidance": [
+      "Soil application of Imidacloprid 17.8% SL @ 1ml/plant for young saplings"
+    ],
+    "uses": [
+      "Premier fast-growing pulpwood for paper mills (ITC, Ballarpur, JK Paper), construction poles, wooden ply, biomass fuel",
+      "Eucalyptus essential oil (cineole) for pain balms, vapor rubs, inhalers, and mosquito repellents"
+    ],
+    "regions": [
+      "Andhra Pradesh & Telangana (Khammam, Bhadrachalam lead clonal forestry)",
+      "Punjab",
+      "Haryana",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat",
+      "Odisha"
+    ],
+    "searchKeywords": [
+      "eucalyptus",
+      "safeda",
+      "neelagiri",
+      "thaila maram",
+      "eucalyptus tereticornis",
+      "agroforestry"
+    ],
+    "farmerTips": [
+      "After felling a 4-year-old eucalyptus crop, allow the stump to sprout coppice shoots, then thin down to the 2 strongest shoots per stump; this produces a 2nd timber crop in just 3.5 years with zero replanting costs."
+    ],
+    "iconType": "tree",
+    "subCategory": "Medicinal & Aromatic Plants",
+    "description": "Tall smooth mottled bark peeling in patches, drooping sickle-shaped leaves with intense eucalyptus aroma, woody cup-shaped capsules with popped operculum caps.",
+    "identificationFeatures": [
+      "Foliage: Dimorphic leaves: juvenile leaves opposite, sessile, ovate-cordate, blue-green; mature adult leaves alternate, petiolate, lanceolate to sickle-shaped (falcate, 10-25 cm long), leathery, hanging vertically to minimize sun exposure; oil glands with strong cineole camphor aroma.",
+      "Stem/Shoot: Tall, straight, columnar, fast-growing evergreen tree reaching 25 - 40 m height; smooth, peeling bark shedding in ribbons or flakes revealing mottled white, cream, and grey inner bark.",
+      "Floral: Clustered axillary umbels with 3-10 flowers; flowers have no showy petals, instead covered by a conical cap (operculum) that pops off revealing numerous cream-white or yellow stamens.",
+      "Fruit/Seed: Woody, cup-shaped or cone-shaped capsule (gum nut) opening by 3-5 valves at top; packed with hundreds of tiny chaff and fertile seeds.",
+      "Diagnostic: Tall smooth mottled bark peeling in patches, drooping sickle-shaped leaves with intense eucalyptus aroma, woody cup-shaped capsules with popped operculum caps."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Andhra Pradesh & Telangana (Khammam, Bhadrachalam lead clonal forestry)",
+      "Punjab",
+      "Haryana",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat",
+      "Odisha"
+    ],
+    "indianStates": [
+      "Andhra Pradesh & Telangana (Khammam, Bhadrachalam lead clonal forestry)",
+      "Punjab",
+      "Haryana",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat",
+      "Odisha"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, well-drained sandy loam, red loams, alluvial soils; tolerates waterlogged marginal soils and salinity",
+    "temperatureRange": "15°C - 42°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant genetically superior high-yielding clonal plantlets (ITC Bhadrachalam clones) at 3m x 1.5m or 3m x 2m spacing in 45cm3 pits",
+    "cultivationInformation": "Plant genetically superior high-yielding clonal plantlets (ITC Bhadrachalam clones) at 3m x 1.5m or 3m x 2m spacing in 45cm3 pits. Clear-fell trees at 4-5 years for paper pulpwood or 7-8 years for poles/timber; the stump automatically regenerates vigorous coppice shoots for 2-3 subsequent harvest cycles without replanting. Growth cycle: Perennial (4-5 year rotation for pulpwood; coppices for 3 cycles = 15 years). Fertilizer: Per plant: N: 50 g, P2O5: 50 g, K2O: 50 g in first year; responsive to balanced fertilization.",
+    "diseaseSymptoms": [
+      "Greyish water-soaked leaf spots turning necrotic, heavy defoliation during rainy monsoon months"
+    ],
+    "treatment": [
+      "Soil application of Imidacloprid 17.8% SL @ 1ml/plant for young saplings",
+      "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L or Mancozeb @ 2g/L in young plantations"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Eucalyptus / Safeda / Nilgiri Tree",
+      "Eucalyptus tereticornis / Eucalyptus globulus",
+      "eucalyptus",
+      "safeda",
+      "neelagiri",
+      "thaila maram",
+      "eucalyptus tereticornis",
+      "agroforestry"
+    ],
+    "identificationKeywords": [
+      "eucalyptus",
+      "safeda",
+      "neelagiri",
+      "thaila maram",
+      "eucalyptus tereticornis",
+      "agroforestry"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Dimorphic leaves: juvenile leaves opposite, sessile, ovate-cordate, blue-green; mature adult leaves alternate, petiolate, lanceolate to sickle-shaped (falcate, 10-25 cm long), leathery, hanging vertically to minimize sun exposure; oil glands with strong cineole camphor aroma."
+      },
+      "hi": {
+        "commonName": "यूकेलिप्टस / सफेदा (Eucalyptus / Safeda)",
+        "description": "यूकेलिप्टस / सफेदा (Eucalyptus / Safeda) - वैज्ञानिक नाम: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "kn": {
+        "commonName": "ನೀಲಗಿರಿ ಮರ (Neelagiri Mara)",
+        "description": "ನೀಲಗಿರಿ ಮರ (Neelagiri Mara) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "ta": {
+        "commonName": "நீலகிரி மரம் / தைல மரம் (Thaila Maram)",
+        "description": "நீலகிரி மரம் / தைல மரம் (Thaila Maram) - அறிவியல் பெயர்: Eucalyptus tereticornis / Eucalyptus globulus."
+      },
+      "te": {
+        "commonName": "నీలగిరి చెట్టు (Neelagiri Chettu)",
+        "description": "నీలగిరి చెట్టు (Neelagiri Chettu) - శాస్త్రీయ నామం: Eucalyptus tereticornis / Eucalyptus globulus."
+      },
+      "ml": {
+        "commonName": "യൂക്കാലിപ്റ്റസ് (Eucalyptus)",
+        "description": "യൂക്കാലിപ്റ്റസ് (Eucalyptus) - ശാസ്ത്രീയ നാമം: Eucalyptus tereticornis / Eucalyptus globulus."
+      },
+      "mr": {
+        "commonName": "निलगिरी (Nilgiri)",
+        "description": "निलगिरी (Nilgiri) - शास्त्रीय नाव: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "gu": {
+        "commonName": "નીલગીરી (Nilgiri)",
+        "description": "નીલગીરી (Nilgiri) - વૈજ્ઞાનિક નામ: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "bn": {
+        "commonName": "ইউক্যালিপটাস (Eucalyptus)",
+        "description": "ইউক্যালিপটাস (Eucalyptus) - বৈজ্ঞানিক নাম: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "pa": {
+        "commonName": "ਸਫ਼ੈਦਾ (Safeda)",
+        "description": "ਸਫ਼ੈਦਾ (Safeda) - ਵਿਗਿਆਨਕ ਨਾਮ: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "as": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree - বৈজ্ঞানিক নাম: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "or": {
+        "commonName": "ୟୁକାଲିପଟାସ (Eucalyptus)",
+        "description": "ୟୁକାଲିପଟାସ (Eucalyptus) - ବୈଜ୍ଞାନିକ ନାମ: Eucalyptus tereticornis / Eucalyptus globulus।"
+      },
+      "ur": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree - سائنسی نام: Eucalyptus tereticornis / Eucalyptus globulus۔"
+      },
+      "ks": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "kok": {
+        "commonName": "निलगिरी (Nilgiri)",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "ne": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "sa": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "mai": {
+        "commonName": "यूकेलिप्टस / सफेदा (Eucalyptus / Safeda)",
+        "description": "यूकेलिप्टस / सफेदा (Eucalyptus / Safeda) (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "mni": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "brx": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "doi": {
+        "commonName": "ਸਫ਼ੈਦਾ (Safeda)",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      },
+      "sat": {
+        "commonName": "Eucalyptus / Safeda / Nilgiri Tree",
+        "description": "Eucalyptus / Safeda / Nilgiri Tree (Eucalyptus tereticornis / Eucalyptus globulus)"
+      }
+    }
+  },
+  {
+    "id": "giloy",
+    "commonName": "Giloy (Guduchi / Amrita)",
+    "scientificName": "Tinospora cordifolia",
+    "family": "Menispermaceae",
+    "genus": "Tinospora",
+    "species": "cordifolia",
+    "category": "Medicinal",
+    "subCategory": "Ayurvedic Climbers",
+    "description": "Renowned climbing herbaceous vine designated \"Amrita\" (nectar of immortality) in Ayurveda. Known for powerful immunomodulatory and antipyretic properties.",
+    "identificationFeatures": [
+      "Foliage: Simple, alternate, heart-shaped (cordate) thin membranous leaves (7-12 cm)",
+      "Stem: Succulent, grooved, greyish-white bark with prominent raised lenticels (corky warts)",
+      "Aerial Roots: Slender thread-like aerial roots descending from branches"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Tropical India",
+      "Deciduous forests across Indian Subcontinent"
+    ],
+    "indianStates": [
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "Odisha"
+    ],
+    "habitat": "Deciduous scrub forests, hedges, climbing on support trees (especially Neem and Mango)",
+    "season": "Perennial",
+    "growthHabit": "Large glabrous climbing deciduous vine with succulent stems",
+    "soilRequirements": "Adaptable to wide variety of soils; prefers sandy loam to light red soils with good drainage",
+    "waterRequirements": "Low; highly drought-resistant",
+    "temperatureRange": "10°C - 45°C",
+    "sunlightRequirements": "Partial shade to full sunlight",
+    "propagation": "Stem cuttings (pencil-thick mature stem pieces with 2-3 nodes) during monsoon",
+    "uses": [
+      "Ayurvedic immunity tonic",
+      "Antipyretic kadha",
+      "Anti-diabetic formulations"
+    ],
+    "cultivationInformation": "Plant stem cuttings near live fencing or support trees at 2m spacing. Minimal care needed once climber grabs host.",
+    "commonPests": [
+      "Caterpillars",
+      "Aphids"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Cercospora Leaf Spot",
+        "scientificPathogen": "Cercospora tinosporae",
+        "category": "fungal",
+        "symptoms": [
+          "Small circular necrotic spots with dark margins on older leaves"
+        ],
+        "prevention": [
+          "Avoid overhead sprinkling and water stagnation around vine base"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with neem oil 3% or copper oxychloride 0.2% if spots spread during monsoons"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Leaf spotting during humid monsoons"
+    ],
+    "prevention": [
+      "Preserve natural ladybird beetles"
+    ],
+    "treatment": [
+      "Neem oil spray"
+    ],
+    "toxicityWarning": "Completely safe when used in recommended traditional doses.",
+    "edibleParts": [
+      "Mature stem (fresh juice or decoction)"
+    ],
+    "economicImportance": "High commercial demand from herbal, pharmaceutical, and Ayurvedic FMCG companies across India.",
+    "synonyms": [
+      "Guduchi",
+      "Amrita",
+      "Chittamruthu",
+      "Tippa Teega",
+      "Galo",
+      "Heart-leaved Moonseed"
+    ],
+    "identificationKeywords": [
+      "giloy",
+      "guduchi",
+      "tinospora cordifolia",
+      "amrita",
+      "tippa teega",
+      "galo",
+      "immunity",
+      "kadha"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Giloy (Guduchi / Amrita)",
+        "description": "Sacred Ayurvedic climbing vine used as powerful immunity booster and fever remedy."
+      },
+      "hi": {
+        "commonName": "गिलोय (Giloy / Guduchi)",
+        "description": "आयुर्वेद में अमृता नाम से प्रसिद्ध बेल, जिसका काढ़ा रोग प्रतिरोधक क्षमता बढ़ाने में सर्वोत्तम है।"
+      },
+      "kn": {
+        "commonName": "ಅಮೃತಬಳ್ಳಿ (Amrutha Balli)",
+        "description": "ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಹೆಚ್ಚಿಸುವ ಮತ್ತು ಜ್ವರ ನಿವಾರಕ ಆಯುರ್ವೇದದ ಅಮೃತೋಪಮ ಬಳ್ಳಿ."
+      },
+      "ta": {
+        "commonName": "சீந்தில் கொடி (Seenthil Kodi)",
+        "description": "நோய் எதிர்ப்பு சக்தியை அதிகரிக்கும் மருத்துவ குணம் கொண்ட அற்புத அமிர்த கொடி."
+      },
+      "te": {
+        "commonName": "తిప్పతీగ (Tippa Teega)",
+        "description": "ఆయుర్వేదంలో వ్యాధినిరోధక శక్తిని పెంచడానికి అమృతంగా పరిగణించబడే తీగ."
+      },
+      "ml": {
+        "commonName": "ചിറ്റമൃത് (Chittamruthu)",
+        "description": "പ്രതിരോധശേഷി വർദ്ധിപ്പിക്കുന്നതിനും പനി മാറ്റുന്നതിനും പ്രസിദ്ധമായ ഔഷധവള്ളി."
+      },
+      "mr": {
+        "commonName": "गुळवेल (Gulvel)",
+        "description": "रोगप्रतिकारक शक्ती वाढवण्यासाठी व तापावर गुणकारी असणारी प्रसिद्ध औषधी वेल."
+      },
+      "gu": {
+        "commonName": "ગળો (Galo / Giloy)",
+        "description": "રોગપ્રતિકારક શક્તિ વધારવા અને તાવ મટાડવા માટે વપરાતી શ્રેષ્ઠ ઔષધીય વેલ."
+      },
+      "bn": {
+        "commonName": "গুলঞ্চ (Gulancha / Giloy)",
+        "description": "রোগ প্রতিরোধ ক্ষমতা বৃদ্ধিতে অপ্রতিদ্বন্দ্বী আয়ুর্বেদিক ঔষধি লতা গাছ।"
+      },
+      "pa": {
+        "commonName": "ਗਿਲੋਏ (Giloy)",
+        "description": "ਇਮਿਊਨਿਟੀ ਵਧਾਉਣ ਅਤੇ ਬੁਖਾਰ ਦੂਰ ਕਰਨ ਵਾਲੀ ਮਸ਼ਹੂਰ ਆਯੁਰਵੈਦਿਕ ਵੇਲ।"
+      },
+      "as": {
+        "commonName": "অমৃতলতা (Amritlata / Giloy)",
+        "description": "ৰোগ প্ৰতিৰোধক ক্ষমতা বৃদ্ধি কৰা পৰম্পৰাগত ঔষধি লতা।"
+      },
+      "or": {
+        "commonName": "ଗୁଳୁଚି ଲତା (Guluchi Lata)",
+        "description": "ରୋଗ ପ୍ରତିରୋଧକ ଶକ୍ତି ବୃଦ୍ଧିକାରୀ ଏବଂ ଜ୍ୱର ନିବାରକ ଅମୃତ ଲତା।"
+      },
+      "ur": {
+        "commonName": "گلو / گدیچی (Giloy / Guduchi)",
+        "description": "قوت مدافعت بڑھانے اور بخار کم کرنے کے لیے معروف آیورویدک بیل۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "गिलोय (Giloy)",
+      "kannada": "ಅಮೃತಬಳ್ಳಿ (Amrutha Balli)",
+      "tamil": "சீந்தில் (Seenthil)",
+      "telugu": "తిప్పతీగ (Tippa Teega)",
+      "marathi": "गुळवेल (Gulvel)",
+      "bengali": "গুলঞ্চ (Gulancha)",
+      "gujarati": "ગળો (Galo)",
+      "punjabi": "ਗਿਲੋਏ (Giloy)",
+      "malayalam": "ചിറ്റമൃത് (Chittamruthu)",
+      "odia": "ଗୁଳୁଚି (Guluchi)",
+      "assamese": "অমৃতলতা (Amritlata)",
+      "urdu": "گلو (Giloy)"
+    },
+    "climate": "Tropical to subtropical conditions; flourishes in hot climates",
+    "soil": "Well-drained light loams, red sandy soils, and hedge margins",
+    "preferredPh": "6.0 - 7.8",
+    "temperature": "10°C - 45°C",
+    "rainfall": "500 - 2000 mm",
+    "sowingInformation": "Pencil-thick stem cuttings (15-20 cm) planted in monsoon at 2m spacing near trellis or neem tree",
+    "harvestingInformation": "Cut mature stems (finger-thick, greyish with lenticels) during autumn-winter when alkaloid content peaks",
+    "growthDuration": "Perennial (continuous harvesting from 2nd year)",
+    "nutrientRequirements": "Organic compost around the root zone once a year",
+    "symptoms": [
+      "Chewed tender leaves"
+    ],
+    "treatmentGuidance": [
+      "Foliar neem spray 3% if young shoots attacked"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Grow Giloy on Neem trees (known as \"Neem Giloy\"); it absorbs neem bitter constituents and fetches double price in herbal markets."
+    ],
+    "iconType": "leaf"
+  },
+  {
+    "id": "brahmi",
+    "commonName": "Brahmi (Water Hyssop / Gotu Kola)",
+    "scientificName": "Bacopa monnieri",
+    "family": "Plantaginaceae",
+    "genus": "Bacopa",
+    "species": "monnieri",
+    "category": "Medicinal",
+    "subCategory": "Herbal Memory Enhancers",
+    "description": "Renowned creeping succulent herb celebrated in Ayurveda as the premier \"Medhya Rasayana\" (brain tonic and memory enhancer).",
+    "identificationFeatures": [
+      "Foliage: Opposite, fleshy, succulent, spatulate or obovate leaves (1-2 cm) with blunt tips",
+      "Flowers: Small, delicate, white or pale purple/blue solitary flowers with 4-5 lobes",
+      "Stem: Creeping, soft succulent stem rooting freely at the nodes in moist wet ground"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Wetlands and marshy regions of India"
+    ],
+    "indianStates": [
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu",
+      "West Bengal",
+      "Bihar",
+      "Uttar Pradesh",
+      "Punjab",
+      "Odisha"
+    ],
+    "habitat": "Marshy riverbanks, canal borders, rice paddy field bunds, and wet soils",
+    "season": "Perennial / All-season in wetland beds",
+    "growthHabit": "Prostrate creeping succulent herb forming dense green mats",
+    "soilRequirements": "Rich, wet, muddy alluvial or clay soils with high organic matter",
+    "waterRequirements": "Very high; requires saturated or flooded root conditions",
+    "temperatureRange": "15°C - 40°C",
+    "sunlightRequirements": "Full sunlight to partial shade",
+    "propagation": "Stem runners / rooted nodal cuttings planted directly in muddy beds",
+    "uses": [
+      "Cognitive supplement",
+      "Ayurvedic Medhya Rasayana",
+      "Herbal hair oil"
+    ],
+    "cultivationInformation": "Plant rooted cuttings at 10 cm x 10 cm in raised flooded beds. Weed diligently during first 4 weeks.",
+    "commonPests": [
+      "Grasshopper",
+      "Caterpillar"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Damping Off & Root Rot",
+        "scientificPathogen": "Rhizoctonia solani",
+        "category": "fungal",
+        "symptoms": [
+          "Rotting of basal stems and runner collapse in stagnant, polluted water conditions"
+        ],
+        "prevention": [
+          "Ensure fresh water flow; avoid stagnant foul water in cultivation beds"
+        ],
+        "treatmentGuidance": [
+          "Incorporate Trichoderma harzianum bio-agent into bed soil before planting"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Brown soft decay of creeping stems"
+    ],
+    "prevention": [
+      "Water management and regular cutting"
+    ],
+    "treatment": [
+      "Biological management with Trichoderma"
+    ],
+    "toxicityWarning": "Safe; safe natural neuro-protective herb.",
+    "edibleParts": [
+      "Whole aerial herb (fresh leaves or dried powder)"
+    ],
+    "economicImportance": "High commercial demand from nutraceutical, cognitive supplement, and cosmetic industries worldwide.",
+    "synonyms": [
+      "Jalbrahmi",
+      "Water Hyssop",
+      "Neerbrahmi",
+      "Bacopa",
+      "Saraswati"
+    ],
+    "identificationKeywords": [
+      "brahmi",
+      "bacopa monnieri",
+      "jalbrahmi",
+      "memory",
+      "bacosides",
+      "brain tonic",
+      "neerbrahmi"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Brahmi (Water Hyssop)",
+        "description": "Creeping marsh herb renowned in Ayurveda as a premier memory and cognitive enhancer."
+      },
+      "hi": {
+        "commonName": "ब्राह्मी (Brahmi / Jalbrahmi)",
+        "description": "आयुर्वेद का प्रसिद्ध मेध्य रसायन, जो स्मरण शक्ति और एकाग्रता बढ़ाने में अत्यंत उपयोगी है।"
+      },
+      "kn": {
+        "commonName": "ಬ್ರಾಹ್ಮೀ / ನೀರು ಬ್ರಾಹ್ಮೀ (Brahmi)",
+        "description": "ನೆನಪಿನ ಶಕ್ತಿ ಹೆಚ್ಚಿಸುವ ಮತ್ತು ಮೆದುಳಿನ ಆರೋಗ್ಯಕ್ಕೆ ಹಿತಕರವಾದ ಜಲ ಸಸ್ಯ."
+      },
+      "ta": {
+        "commonName": "பிராமி / நீர்ப்பிரமி (Brahmi)",
+        "description": "நினைவாற்றலை பெருக்கும் மருத்துவ குணம் கொண்ட பாரம்பரிய மூலிகை."
+      },
+      "te": {
+        "commonName": "బ్రహ్మి / సరస్వతి ఆకు (Brahmi)",
+        "description": "జ్ఞాపకశక్తిని మరియు మెదడు చురుకుదనాన్ని పెంచే అద్భుతమైన ఔషధ మొక్క."
+      },
+      "ml": {
+        "commonName": "ബ്രഹ്മി (Brahmi)",
+        "description": "ഓർമ്മശക്തിയും ബുദ്ധിവികാസവും വർദ്ധിപ്പിക്കുന്ന പ്രസിദ്ധമായ ഔഷധസസ്യം."
+      },
+      "mr": {
+        "commonName": "ब्राह्मी (Brahmi)",
+        "description": "स्मरणशक्ती वाढवणारी व मेंदूला शांत ठेवणारी आयुर्वेदातील दिव्य वनस्पती."
+      },
+      "gu": {
+        "commonName": "બ્રાહ્મી (Brahmi)",
+        "description": "યાદશક્તિ અને એકાગ્રતા વધારવા માટે જાણીતી સર્વોત્તમ ઔષધિ."
+      },
+      "bn": {
+        "commonName": "ব্রাহ্মী শাক (Brahmi Shak)",
+        "description": "স্মৃতিশক্তি ও বুদ্ধিমত্তা বৃদ্ধির জন্য সুপরিচিত ঐতিহ্যবাহী ভেষজ উদ্ভিদ।"
+      },
+      "pa": {
+        "commonName": "ਬ੍ਰਾਹਮੀ (Brahmi)",
+        "description": "ਯਾਦਦਾਸ਼ਤ ਤੇ ਦਿਮਾਗ ਨੂੰ ਤੇਜ਼ ਕਰਨ ਵਾਲੀ ਗੁਣਕਾਰੀ ਆਯੁਰਵੈਦਿਕ ਬੂਟੀ।"
+      },
+      "as": {
+        "commonName": "ব্ৰাহ্মী (Brahmi)",
+        "description": "স্মৃতিশক্তি বৰ্ধক আৰু মগজুৰ কাৰ্যক্ষমতা বৃদ্ধিকাৰী পৱিত্ৰ শাক।"
+      },
+      "or": {
+        "commonName": "ବ୍ରାହ୍ମୀ ଶାକ (Brahmi Shaka)",
+        "description": "ସ୍ମରଣ ଶକ୍ତି ଓ ମସ୍ତିଷ୍କ କାର୍ଯ୍ୟକାରିତା ବଢ଼ାଉଥିବା ଔଷଧୀୟ ଉଦ୍ଭିଦ।"
+      },
+      "ur": {
+        "commonName": "براہمی (Brahmi)",
+        "description": "قوت حافظہ اور دماغی صلاحیتوں کو جلا بخشنے والی ممتاز آیورویدک بوٹی۔"
+      }
+    },
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "ब्राह्मी (Brahmi)",
+      "kannada": "ಬ್ರಾಹ್ಮೀ (Brahmi)",
+      "tamil": "பிராமி (Brahmi)",
+      "telugu": "బ్రహ్మి (Brahmi)",
+      "marathi": "ब्राह्मी (Brahmi)",
+      "bengali": "ব্রাহ্মী (Brahmi)",
+      "gujarati": "બ્રાહ્મી (Brahmi)",
+      "punjabi": "ਬ੍ਰਾਹਮੀ (Brahmi)",
+      "malayalam": "ബ്രഹ്മി (Brahmi)",
+      "odia": "ବ୍ରାହ୍ମୀ (Brahmi)",
+      "assamese": "ব্ৰাহ্মী (Brahmi)",
+      "urdu": "براہمی (Brahmi)"
+    },
+    "climate": "Warm, humid tropical and sub-tropical conditions",
+    "soil": "Rich organic clay, alluvial muck, or wet sandy loam",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "15°C - 38°C",
+    "rainfall": "1200 - 3000 mm",
+    "sowingInformation": "Rooted stem runners planted at 10x10 cm spacing in flooded nursery beds",
+    "harvestingInformation": "Cut upper 5-8 cm shoots every 60-90 days, leaving base to regenerate",
+    "growthDuration": "Continuous harvesting every 2-3 months",
+    "nutrientRequirements": "Well-rotted FYM and vermicompost (10 tonnes/ha)",
+    "symptoms": [
+      "Holes in succulent leaves"
+    ],
+    "treatmentGuidance": [
+      "Spray NSKE 5% or neem oil; avoid synthetic chemical pesticides on medicinal herb"
+    ],
+    "regions": [
+      "South India",
+      "Eastern India",
+      "Indo-Gangetic Plain"
+    ],
+    "farmerTips": [
+      "Cultivate in sunken beds with gentle flowing water; yields 3-4 harvests per year yielding up to 25 tonnes/ha fresh biomass."
+    ],
+    "iconType": "leaf"
+  },
+  {
+    "id": "lemongrass",
+    "commonName": "Lemongrass (Nimbu Ghas)",
+    "scientificName": "Cymbopogon flexuosus",
+    "family": "Poaceae",
+    "genus": "Cymbopogon",
+    "species": "flexuosus",
+    "category": "Medicinal",
+    "subCategory": "Aromatic Grasses",
+    "description": "Aromatic perennial clump-forming grass yielding essential oil rich in citral (75-85%), with fresh lemon scent used in teas, soaps, and insect repellents.",
+    "identificationFeatures": [
+      "Foliage: Long, slender, linear blades (1-1.5 m) with rough edges releasing strong citrus scent when crushed",
+      "Clump: Dense tussock of aromatic tillers arising from short rhizomatous rootstock",
+      "Stem: Pale green or purplish swollen bases"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Western Ghats",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu",
+      "Assam",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "habitat": "Sunny slopes, undulating wastelands, agroforestry borders, and commercial aromatic farms",
+    "season": "Perennial",
+    "growthHabit": "Tall perennial aromatic tussock grass (1.5-2.0 m tall)",
+    "soilRequirements": "Adaptable to poor, gravelly, marginal, and eroded soils; requires good drainage",
+    "waterRequirements": "Low to moderate; highly drought-hardy",
+    "temperatureRange": "15°C - 42°C",
+    "sunlightRequirements": "Full sunlight (citral content maximizes in bright sun)",
+    "propagation": "Root slips (vegetative tillers) planted at onset of monsoon",
+    "uses": [
+      "Essential oil distillation",
+      "Herbal tea",
+      "Mosquito repellent"
+    ],
+    "cultivationInformation": "Plant slips at 60 cm x 60 cm or 45 cm x 45 cm spacing. First harvest after 90 days, followed by cuts every 50-60 days.",
+    "commonPests": [
+      "Stem borer"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Lemongrass Leaf Blight",
+        "scientificPathogen": "Curvularia andropogonis",
+        "category": "fungal",
+        "symptoms": [
+          "Long brownish lesions starting at leaf tips and progressing down the blade during rainy weather"
+        ],
+        "prevention": [
+          "Harvest mature foliage promptly before humid rainy spells intensify"
+        ],
+        "treatmentGuidance": [
+          "Spray Mancozeb 0.2% if leaf blight appears prematurely before scheduled cut"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Leaf tip necrosis and reddish-brown streaking"
+    ],
+    "prevention": [
+      "Prompt harvesting",
+      "Field sanitation"
+    ],
+    "treatment": [
+      "Sanitary cutting and pruning"
+    ],
+    "toxicityWarning": "Completely safe; culinary and herbal use.",
+    "edibleParts": [
+      "Tender leaf bases",
+      "Fresh or dried leaves for tea infusions"
+    ],
+    "economicImportance": "High commercial demand in export markets for citral, fragrances, vitamin A synthesis, and aroma chemicals.",
+    "synonyms": [
+      "East Indian Lemongrass",
+      "Cochin Grass",
+      "Gavati Chaha",
+      "Nimbu Ghas"
+    ],
+    "identificationKeywords": [
+      "lemongrass",
+      "cymbopogon flexuosus",
+      "nimbu ghas",
+      "citral",
+      "aromatic",
+      "herbal tea",
+      "gavati chaha"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Lemongrass (Nimbu Ghas)",
+        "description": "Fragrant perennial grass rich in citral, used for refreshing tea, aroma oil, and insect repellent."
+      },
+      "hi": {
+        "commonName": "नींबू घास (Nimbu Ghas / Lemongrass)",
+        "description": "तेज नींबू जैसी खुशबू वाली बहुवर्षीय घास, जिससे चाय और कीमती सुगंधित तेल बनता है।"
+      },
+      "kn": {
+        "commonName": "ಮಜ್ಜಿಗೆ ಹುಲ್ಲು (Majjige Hullu)",
+        "description": "ನಿಂಬೆ ಪರಿಮಳ ಹೊಂದಿರುವ, ಚಹಾ ಮತ್ತು ಪರಿಮಳ ತೈಲ ತಯಾರಿಕೆಗೆ ಬಳಸುವ ಹುಲ್ಲು."
+      },
+      "ta": {
+        "commonName": "எலுமிச்சை புல் (Elumichai Pul)",
+        "description": "எலுமிச்சை நறுமணம் கொண்ட, மூலிகை தேநீர் மற்றும் நறுமண எண்ணெய் தரும் புல்."
+      },
+      "te": {
+        "commonName": "నిమ్మ గడ్డి (Nimma Gaddi)",
+        "description": "నిమ్మ సువాసన కలిగిన మరియు ఔషధ తైలం అందించే ఉపయోగకరమైన గడ్డి."
+      },
+      "ml": {
+        "commonName": "ഇഞ്ചിപ്പുല്ല് (Inchippullu / Lemongrass)",
+        "description": "കേരളത്തിലെ വിഖ്യാതമായ സുഗന്ധതൈലവും ചായയും തരുന്ന പുല്ല്."
+      },
+      "mr": {
+        "commonName": "गवती चहा (Gavati Chaha)",
+        "description": "मसालेदार व सुगंधी चहासाठी वापरले जाणारे लोकप्रिय लिंबू गवताचे रोप."
+      },
+      "gu": {
+        "commonName": "લીલી ચા (Lili Cha / Lemongrass)",
+        "description": "સુગંધિત હર્બલ ચા અને તેલ બનાવવા માટે વપરાતું લીંબુ ઘાસ."
+      },
+      "bn": {
+        "commonName": "লেমনগ্রাস (Lemongrass)",
+        "description": "লেবুর সুবাসযুক্ত ভেষজ চা এবং সুগন্ধি তেল উৎপাদক জনপ্রিয় ঘাস।"
+      },
+      "pa": {
+        "commonName": "ਨਿੰਬੂ ਘਾਹ (Nimbu Gha)",
+        "description": "ਨਿੰਬੂ ਵਰਗੀ ਮਹਿਕ ਵਾਲਾ ਘਾਹ ਜੋ ਹਰਬਲ ਚਾਹ ਲਈ ਬਹੁਤ ਮਸ਼ਹੂਰ ਹੈ।"
+      },
+      "as": {
+        "commonName": "নেমু বন (Nemu Bon / Lemongrass)",
+        "description": "সুগন্ধি চাহ আৰু ঔষধি তেলৰ বাবে ব্যৱহৃত ঘাঁহ।"
+      },
+      "or": {
+        "commonName": "ଲେମ୍ବୁ ଘାସ (Lembu Ghasa)",
+        "description": "ଲେମ୍ବୁ ବାସ୍ନାଯୁକ୍ତ ଚାହା ଓ ସୁଗନ୍ଧ ତୈଳ ପ୍ରଦାନ କରୁଥିବା ଘାସ।"
+      },
+      "ur": {
+        "commonName": "لیمن گراس (Lemongrass)",
+        "description": "خوشبودار چائے اور اسنشل آئل کے لیے کارآمد لیموں کی خوشبو والی گھاس۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "नींबू घास (Nimbu Ghas)",
+      "kannada": "ಮಜ್ಜಿಗೆ ಹುಲ್ಲು (Majjige Hullu)",
+      "tamil": "எலுமிச்சை புல் (Elumichai Pul)",
+      "telugu": "నిమ్మ గడ్డి (Nimma Gaddi)",
+      "marathi": "गवती चहा (Gavati Chaha)",
+      "bengali": "লেমনগ্রাস (Lemongrass)",
+      "gujarati": "લીલી ચા (Lili Cha)",
+      "punjabi": "ਨਿੰਬੂ ਘਾਹ (Nimbu Gha)",
+      "malayalam": "ഇഞ്ചിപ്പുല്ല് (Inchippullu)",
+      "odia": "ଲେମ୍ବୁ ଘାସ (Lembu Ghasa)",
+      "assamese": "নেমু বন (Nemu Bon)",
+      "urdu": "لیمن گراس (Lemongrass)"
+    },
+    "climate": "Warm, humid to sub-humid tropical climate with plenty of sunshine",
+    "soil": "Sandy loam, laterite, gravelly soils with good drainage; tolerates eroded land",
+    "preferredPh": "5.5 - 7.5",
+    "temperature": "15°C - 42°C",
+    "rainfall": "700 - 2500 mm",
+    "sowingInformation": "Vegetative slips planted at 60x60 cm spacing during monsoon",
+    "harvestingInformation": "Cut shoots 10-15 cm above ground; 4 to 5 harvests per year for 4-5 years",
+    "growthDuration": "4 to 5 years economic plantation life",
+    "nutrientRequirements": "NPK 100:40:40 kg/ha/year in split doses after each harvest",
+    "symptoms": [
+      "Drying of central heart shoot"
+    ],
+    "treatmentGuidance": [
+      "Cut affected tillers at ground level; avoid synthetic chemical residues in aromatic oil"
+    ],
+    "regions": [
+      "Western Ghats",
+      "South India",
+      "North-East India",
+      "Tarai belt"
+    ],
+    "farmerTips": [
+      "Install on-farm steam distillation unit for higher profits by selling pure oil at Rs 1200-1600 per kg instead of raw grass."
+    ],
+    "iconType": "leaf"
+  }
+]

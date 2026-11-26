@@ -3,7 +3,8 @@
   "description": "Smart crop advisory, disease scanning, weather forecasts, and marketplace for farmers.",
   "requestFramePermissions": [
     "camera",
-    "geolocation"
+    "geolocation",
+    "microphone"
   ],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

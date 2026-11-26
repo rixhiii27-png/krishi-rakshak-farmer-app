@@ -1,0 +1,378 @@
+[
+  {
+    "id": "pudina",
+    "commonName": "Pudina (Field Mint / Indian Mint)",
+    "scientificName": "Mentha arvensis",
+    "family": "Lamiaceae",
+    "genus": "Mentha",
+    "species": "arvensis",
+    "category": "Herb",
+    "subCategory": "Aromatic & Culinary Herbs",
+    "description": "Fast-spreading perennial aromatic herb yielding menthol-rich essential oil and fresh pungent leaves essential for Indian chutneys, raitas, and cooling summer beverages.",
+    "identificationFeatures": [
+      "Foliage: Opposite, lanceolate-ovate, sharply serrated bright green leaves with intense cooling menthol aroma",
+      "Stem: Square (quadrangular) reddish or green stems creeping via surface stolons (runners)",
+      "Flowers: Tiny pale lilac or whitish flowers in dense axillary whorls"
+    ],
+    "nativeOrIntroduced": "naturalized",
+    "nativeRegions": [
+      "Temperate and Subtropical India",
+      "Indo-Gangetic Plain",
+      "Tarai Region"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Punjab",
+      "Haryana",
+      "Bihar",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "habitat": "Irrigated agricultural river basins, damp stream banks, and kitchen herb beds",
+    "season": "Spring to late autumn (January-February planting)",
+    "growthHabit": "Creeping herbaceous perennial forming dense aromatic ground mats (30-60 cm)",
+    "soilRequirements": "Rich, moist, friable alluvial sandy loam or organic clay loam with high humus content",
+    "waterRequirements": "High; irrigate every 6-8 days in hot weather",
+    "temperatureRange": "15°C - 38°C",
+    "sunlightRequirements": "Full sunlight to partial shade",
+    "propagation": "Underground stolons (runners / suckers) with 2-3 nodes planted in moist furrows",
+    "uses": [
+      "Culinary chutney and teas",
+      "Commercial menthol extraction",
+      "Digestive medicine"
+    ],
+    "cultivationInformation": "Plant root suckers at 45 cm x 15 cm in January-February. First harvest in 90 days, followed by second cut 60 days later.",
+    "commonPests": [
+      "Leaf roller",
+      "Hairy caterpillar"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Mint Rust",
+        "scientificPathogen": "Puccinia menthae",
+        "category": "fungal",
+        "symptoms": [
+          "Dusty orange-yellow pustules on leaf undersides in spring, turning dark brown in autumn"
+        ],
+        "prevention": [
+          "Avoid overhead sprinkling and maintain adequate spacing between rows"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with wettable sulfur 0.2% after cutting; rogue badly rusted patches"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Orange fungal pustules on foliage",
+      "Premature leaf drop"
+    ],
+    "prevention": [
+      "Clean cultivation and light traps"
+    ],
+    "treatment": [
+      "Neem oil spray on tender shoots"
+    ],
+    "toxicityWarning": "Safe; cooling digestive herb.",
+    "edibleParts": [
+      "Fresh leaves and tender shoot tips"
+    ],
+    "economicImportance": "India is the global leader in natural menthol production (Tarai belt of UP accounts for ~75% global supply).",
+    "synonyms": [
+      "Field Mint",
+      "Corn Mint",
+      "Pudina",
+      "Mentha"
+    ],
+    "identificationKeywords": [
+      "pudina",
+      "mentha arvensis",
+      "field mint",
+      "menthol",
+      "chutney",
+      "cooling herb"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Pudina (Field Mint)",
+        "description": "Refreshing aromatic herb rich in menthol, used in chutneys, teas, and digestive remedies."
+      },
+      "hi": {
+        "commonName": "पुदीना (Pudina)",
+        "description": "ताजगी भरी खुशबू वाला औषधीय पौधा, जिसकी चटनी और रस गर्मियों में पेट को ठंडक पहुंचाते हैं।"
+      },
+      "kn": {
+        "commonName": "ಪುದೀನಾ (Pudina)",
+        "description": "ತಂಪಾದ ಪರಿಮಳಯುಕ್ತ ಎಲೆಗಳನ್ನು ಹೊಂದಿರುವ, ಚಟ್ನಿ ಮತ್ತು ಬಿರಿಯಾನಿಗೆ ಬಳಸುವ ಪ್ರಸಿದ್ಧ ಗಿಡಮೂಲಿಕೆ."
+      },
+      "ta": {
+        "commonName": "புதினா (Pudhina)",
+        "description": "செரிமானத்தை தூண்டும் புத்துணர்ச்சியூட்டும் நறுமணமிக்க மருத்துவ கீரை."
+      },
+      "te": {
+        "commonName": "పుదీనా (Pudina)",
+        "description": "చట్నీలు, బిర్యానీలలో విశేషంగా వాడే చలువజేసే సువాసనగల ఆకుకూర."
+      },
+      "ml": {
+        "commonName": "പുതിന (Puthina)",
+        "description": "ദഹനത്തിന് ഉത്തമവും സുഗന്ധമുള്ളതുമായ പ്രശസ്തമായ ഔഷധ ഇല."
+      },
+      "mr": {
+        "commonName": "पुदिना (Pudina)",
+        "description": "पोटाला थंडावा देणारी व चटणी-पेयांमध्ये वापरली जाणारी सुगंधी औषधी वनस्पती."
+      },
+      "gu": {
+        "commonName": "ફુદીનો (Fudino / Pudina)",
+        "description": "પાચન માટે ઉત્તમ અને સ્વાદિષ્ટ ચટણી બનાવવા વપરાતી સુગંધિત ઔષધિ."
+      },
+      "bn": {
+        "commonName": "পুদিনা পাতা (Pudina Pata)",
+        "description": "হজম শক্তি বৃদ্ধিকারী ও শরীর ঠান্ডা রাখা তীব্র সুবাসিত জনপ্রিয় ভেষজ শাক।"
+      },
+      "pa": {
+        "commonName": "ਪੁਦੀਨਾ (Pudina)",
+        "description": "ਗਰਮੀਆਂ ਵਿੱਚ ਠੰਡਕ ਦੇਣ ਵਾਲੀ ਤੇ ਚਟਣੀ ਲਈ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਮਸ਼ਹੂਰ ਬੂਟੀ।"
+      },
+      "as": {
+        "commonName": "পদিনা (Podina)",
+        "description": "হজমি শক্তি বৃদ্ধিকাৰী আৰু সুবাসযুক্ত জনপ্ৰিয় ঔষধি বন।"
+      },
+      "or": {
+        "commonName": "ପୋଦିନା ପତ୍ର (Podina Patra)",
+        "description": "ପେଟ ଥଣ୍ଡା ରଖୁଥିବା ଚଟଣି ଓ ସର୍ବତ ପାଇଁ ବ୍ୟବହୃତ ସୁଗନ୍ଧିତ ପତ୍ର।"
+      },
+      "ur": {
+        "commonName": "پودینہ (Pudina)",
+        "description": "ہاضمے کے لیے مفید، فرحت بخش خوشبودار چٹنی اور شربت کی مشہور بوٹی۔"
+      }
+    },
+    "cropType": "Zaid / Summer",
+    "localNames": {
+      "hindi": "पुदीना (Pudina)",
+      "kannada": "ಪುದೀನಾ (Pudina)",
+      "tamil": "புதினா (Pudhina)",
+      "telugu": "పుదీనా (Pudina)",
+      "marathi": "पुदिना (Pudina)",
+      "bengali": "পুদিনা (Pudina)",
+      "gujarati": "ફુદીનો (Fudino)",
+      "punjabi": "ਪੁਦੀਨਾ (Pudina)",
+      "malayalam": "പുതിന (Puthina)",
+      "odia": "ପୋଦିନା (Podina)",
+      "assamese": "পদিনা (Podina)",
+      "urdu": "پودینہ (Pudina)"
+    },
+    "climate": "Subtropical to temperate with ample sunshine and moisture",
+    "soil": "Rich fertile sandy loam with high organic matter and neutral pH",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "15°C - 38°C",
+    "rainfall": "1000 - 2000 mm",
+    "sowingInformation": "Plant root stolons (8-10 cm long) in shallow furrows at 45 cm row spacing",
+    "harvestingInformation": "Cut shoots 4-5 cm above ground on clear sunny mornings when lower leaves begin to turn yellow",
+    "growthDuration": "Perennial ratoon (2 cuts per year)",
+    "nutrientRequirements": "FYM 15 tonnes/ha, NPK 120:60:60 kg/ha with nitrogen split after cuts",
+    "symptoms": [
+      "Rolled leaves and chewed foliage"
+    ],
+    "treatmentGuidance": [
+      "Spray NSKE 5% or neem oil 3% formulation"
+    ],
+    "regions": [
+      "North India (UP, Punjab)",
+      "Central India",
+      "Deccan"
+    ],
+    "farmerTips": [
+      "Harvest during bright sunny weather when menthol and oil content in the leaves reaches peak concentration."
+    ],
+    "iconType": "leaf"
+  },
+  {
+    "id": "sadabahar",
+    "commonName": "Sadabahar (Madagascar Periwinkle)",
+    "scientificName": "Catharanthus roseus",
+    "family": "Apocynaceae",
+    "genus": "Catharanthus",
+    "species": "roseus",
+    "category": "Ornamental",
+    "subCategory": "Ornamental & Anti-cancer Herbs",
+    "description": "Ever-blooming hardy ornamental and vital medicinal plant famous worldwide as the source of vinca alkaloids (vincristine, vinblastine) used in cancer chemotherapy.",
+    "identificationFeatures": [
+      "Flowers: Attractive 5-lobed salverform flowers in pure white or bright rosy-pink with red or yellow center eye",
+      "Foliage: Opposite, oblong, glossy dark-green leaves with pale midrib and milky white sap",
+      "Habit: Bushy, erect, ever-flowering subshrub (30-80 cm) blooming continuous 365 days a year"
+    ],
+    "nativeOrIntroduced": "naturalized",
+    "nativeRegions": [
+      "Thoroughly naturalized across entire Indian Subcontinent for centuries"
+    ],
+    "indianStates": [
+      "Pan-India",
+      "Tamil Nadu",
+      "Karnataka",
+      "Gujarat",
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "habitat": "Roadsides, wastelands, temple grounds, garden borders, and commercial alkaloid plantations",
+    "season": "Perennial (blooms 365 days a year)",
+    "growthHabit": "Evergreen perennial bushy subshrub (30-80 cm tall)",
+    "soilRequirements": "Extremely adaptable; flourishes in poor sandy, gravelly, calcareous, and wasteland soils",
+    "waterRequirements": "Very low; thrives on minimal moisture",
+    "temperatureRange": "10°C - 45°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Seeds (self-sows readily) or softwood stem cuttings",
+    "uses": [
+      "Chemotherapy alkaloid extraction",
+      "Anti-diabetic traditional therapy",
+      "Landscape ornamental"
+    ],
+    "cultivationInformation": "Sow seeds in nursery or direct drill at 45 cm x 30 cm. Requires minimal fertilizers and zero pesticides.",
+    "commonPests": [
+      "Hawk moth caterpillar"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Phytoplasma Dieback / Little Leaf",
+        "scientificPathogen": "Phytoplasma",
+        "category": "bacterial",
+        "symptoms": [
+          "Severe leaf stunting, clustering of small yellow leaves in broom-like appearance"
+        ],
+        "prevention": [
+          "Control vector leafhoppers using neem formulation sprays"
+        ],
+        "treatmentGuidance": [
+          "Rogue out affected plants to prevent spread in commercial medicinal blocks"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Clustered little leaves",
+      "Yellowing witches broom"
+    ],
+    "prevention": [
+      "Hand collection of hornworm caterpillars"
+    ],
+    "treatment": [
+      "Sanitary eradication of infected plants"
+    ],
+    "toxicityWarning": "All parts contain potent bioactive alkaloids; toxic if consumed in large quantities without medical guidance.",
+    "edibleParts": [
+      "None; strictly controlled medicinal and ornamental"
+    ],
+    "economicImportance": "High commercial demand from pharmaceutical companies for extraction of anti-cancer chemotherapeutic drugs.",
+    "synonyms": [
+      "Baramasi",
+      "Nithyakalyani",
+      "Ainkalani",
+      "Periwinkle",
+      "Nayantara"
+    ],
+    "identificationKeywords": [
+      "sadabahar",
+      "catharanthus roseus",
+      "baramasi",
+      "nithyakalyani",
+      "vincristine",
+      "periwinkle",
+      "anticancer"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Sadabahar (Periwinkle)",
+        "description": "Ever-blooming ornamental flower and vital medicinal plant yielding anti-cancer vinca alkaloids."
+      },
+      "hi": {
+        "commonName": "सदाबहार (Sadabahar / Baramasi)",
+        "description": "साल भर खिलने वाला सुंदर फूल, जिसकी पत्तियां कैंसर व मधुमेह की दवा में अत्यंत उपयोगी हैं।"
+      },
+      "kn": {
+        "commonName": "ಸದಾಪುಷ್ಪ (Sadapushpa / Nithyakalyani)",
+        "description": "ವರ್ಷಪೂರ್ತಿ ಹೂಬಿಡುವ ಸುಂದರ ಗಿಡ; ಕ್ಯಾನ್ಸರ್ ನಿರೋಧಕ ಔಷಧೀಯ ಗುಣಗಳನ್ನು ಹೊಂದಿದೆ."
+      },
+      "ta": {
+        "commonName": "நித்யகல்யாணி (Nithyakalyani)",
+        "description": "ஆண்டு முழுவதும் பூக்கும் மங்களகரமான பூ; புற்றுநோய் எதிர்ப்பு மருந்து தரும் மூலிகை."
+      },
+      "te": {
+        "commonName": "బిళ్ళ గన్నేరు (Billa Ganneru)",
+        "description": "సంవత్సరం పొడవునా పూసే అందమైన పూల మొక్క; క్యాన్సర్ నివారణ ఔషధాల తయారీలో కీలకం."
+      },
+      "ml": {
+        "commonName": "നിത്യകല്യാണി / ശവക്കോട്ടപ്പച്ച (Nithyakalyani)",
+        "description": "എല്ലാ കാലത്തും പൂക്കുന്ന ഔഷധസസ്യം; കാൻസർ ചികിത്സയ്ക്കുള്ള മരുന്നുകൾ നൽകുന്നു."
+      },
+      "mr": {
+        "commonName": "सदाफुली (Sadaphuli)",
+        "description": "वर्षभर टवटवीत फुले देणारे झाड, ज्याचा उपयोग कर्करोग व मधुमेहावरील औषधांमध्ये होतो."
+      },
+      "gu": {
+        "commonName": "બારમાસી (Barmasi)",
+        "description": "બારેય મહિના ખીલતાં સુંદર ફૂલો અને કેન્સરની દવા બનાવવામાં વપરાતી અમૂલ્ય ઔષધિ."
+      },
+      "bn": {
+        "commonName": "নয়নতারা (Nayantara)",
+        "description": "সারা বছর ফোটা নয়নভোলানো ফুল এবং ক্যান্সারের ওষুধ উৎপাদনে ব্যবহৃত জীবনদায়ী ভেষজ।"
+      },
+      "pa": {
+        "commonName": "ਸਦਾਬਹਾਰ (Sadabahar)",
+        "description": "ਸਾਰਾ ਸਾਲ ਖਿੜਨ ਵਾਲਾ ਸੁੰਦਰ ਫੁੱਲਦਾਰ ਬੂਟਾ ਜੋ ਕੈਂਸਰ ਦੀਆਂ ਦਵਾਈਆਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+      },
+      "as": {
+        "commonName": "নয়নতৰা (Noyantora)",
+        "description": "বছৰৰ বাৰেও মাহে ফুলা ধুনীয়া ফুল আৰু কৰ্কট ৰোগৰ ঔষধত ব্যৱহৃত বন।"
+      },
+      "or": {
+        "commonName": "ସଦାବିହାରୀ (Sadabihari / Ailanka)",
+        "description": "ସବୁବେଳେ ଫୁଟୁଥିବା ସୁନ୍ଦର ଫୁଲ ଯାହା କ୍ୟାନସର ଔଷଧ ତିଆରିରେ ବ୍ୟବହୃତ ହୁଏ।"
+      },
+      "ur": {
+        "commonName": "سدا بہار (Sada Bahar)",
+        "description": "ہر موسم میں کھلنے والا خوبصورت پھول جس سے کینسر کے علاج کی دوائیں بنتی ہیں۔"
+      }
+    },
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "सदाबहार (Sadabahar)",
+      "kannada": "ಸದಾಪುಷ್ಪ (Sadapushpa)",
+      "tamil": "நித்யகல்யாணி (Nithyakalyani)",
+      "telugu": "బిళ్ళ గన్నేరు (Billa Ganneru)",
+      "marathi": "सदाफुली (Sadaphuli)",
+      "bengali": "নয়নতারা (Nayantara)",
+      "gujarati": "બારમાસી (Barmasi)",
+      "punjabi": "ਸਦਾਬਹਾਰ (Sadabahar)",
+      "malayalam": "നിത്യകല്യാണി (Nithyakalyani)",
+      "odia": "ସଦାବିହାରୀ (Sadabihari)",
+      "assamese": "নয়নতৰা (Noyantora)",
+      "urdu": "سدا بہار (Sada Bahar)"
+    },
+    "climate": "Tropical, subtropical, and arid plains with high temperature tolerance",
+    "soil": "Poor sandy, rocky, red loam, and degraded soil with good drainage",
+    "preferredPh": "5.5 - 8.0",
+    "temperature": "10°C - 45°C",
+    "rainfall": "400 - 1500 mm",
+    "sowingInformation": "Direct seed drilling or nursery transplanting at 45x30 cm spacing",
+    "harvestingInformation": "Whole aerial biomass or roots uprooted after 10-12 months for pharmaceutical alkaloid processing",
+    "growthDuration": "Perennial (economic harvest at 10-12 months)",
+    "nutrientRequirements": "Minimal; tolerant of poor nutrient soils",
+    "symptoms": [
+      "Chewed leaves on young shoots"
+    ],
+    "treatmentGuidance": [
+      "Spray NSKE 5% if caterpillar outbreak occurs"
+    ],
+    "regions": [
+      "Pan-India",
+      "South India",
+      "Western India"
+    ],
+    "farmerTips": [
+      "Extremely low-risk commercial crop for arid wastelands where stray cattle and wild boars destroy other crops (animals avoid eating it)."
+    ],
+    "iconType": "flower"
+  }
+]

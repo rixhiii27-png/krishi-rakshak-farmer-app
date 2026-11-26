@@ -1,0 +1,1213 @@
+[
+  {
+    "id": "rose",
+    "commonName": "Rose",
+    "scientificName": "Rosa damascena / Rosa hybrida",
+    "family": "Rosaceae",
+    "genus": "Rosa",
+    "species": "damascena",
+    "category": "Flower / Ornamental",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "गुलाब (Gulab)",
+      "kannada": "ಗುಲಾಬಿ (Gulabi)",
+      "tamil": "ரோஜா (Roja)",
+      "telugu": "గులాబీ (Gulabi)",
+      "marathi": "गुलाब (Gulab)",
+      "bengali": "গোলাপ (Golap)",
+      "gujarati": "ગુલાબ (Gulab)",
+      "punjabi": "ਗੁਲਾਬ (Gulab)",
+      "malayalam": "റോസാപ്പൂവ് (Roja)",
+      "odia": "ଗୋଲାପ (Golapa)"
+    },
+    "season": "Perennial bush; peak blooms from Oct - March in plains; year-round under polyhouse",
+    "climate": "Bright sunshine (at least 6 hours direct sunlight daily) with moderate temperatures and good air circulation",
+    "soil": "Well-drained rich clay loam or sandy loam with high organic humus",
+    "preferredPh": "6.0 - 6.8",
+    "temperature": "15°C - 28°C",
+    "waterRequirements": "Medium; regular irrigation without waterlogging; avoid wetting flower buds directly",
+    "rainfall": "700 - 1200 mm",
+    "sowingInformation": "Budded plants (on Rosa multiflora or Edward rootstock) planted in 45x45x45cm pits at 60x60cm (loose flower) or 100x60cm spacing",
+    "harvestingInformation": "Cut loose flowers in the early morning at half-opened stage; cut long-stem greenhouse cut roses at tight bud stage (one petal unfurling)",
+    "growthDuration": "Perennial shrub yielding for 8-10 years",
+    "nutrientRequirements": "Pruning in October followed by FYM 10kg/bush + N:P:K (10:20:20) 100g/plant with rose special micronutrient foliar sprays",
+    "commonDiseases": [
+      {
+        "name": "Black Spot (Diplocarpon rosae)",
+        "scientificPathogen": "Diplocarpon rosae",
+        "category": "fungal",
+        "symptoms": [
+          "Circular black spots with fringed feathery margins on upper leaf surfaces",
+          "Surrounding leaf tissue turns yellow and falls off, causing complete defoliation"
+        ],
+        "prevention": [
+          "Collect and burn fallen diseased leaves",
+          "Avoid overhead sprinkler watering late in the evening"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Trifloxystrobin + Tebuconazole (0.7g/L) or Mancozeb (2g/L)"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Powdery Mildew (Podosphaera pannosa)",
+        "scientificPathogen": "Podosphaera pannosa",
+        "category": "fungal",
+        "symptoms": [
+          "White talcum-powder-like fungal growth on tender young shoots, leaves, and flower buds",
+          "Curling and distortion of leaves with failed flower bud opening"
+        ],
+        "prevention": [
+          "Prune dense central branches to increase sunlight and air circulation"
+        ],
+        "treatmentGuidance": [
+          "Spray Wettable Sulphur (2g/L) or Dinocap (1ml/L) or Hexaconazole (1ml/L)"
+        ],
+        "severity": "moderate"
+      },
+      {
+        "name": "Dieback (Botryodiplodia theobromae)",
+        "scientificPathogen": "Botryodiplodia theobromae",
+        "category": "fungal",
+        "symptoms": [
+          "Drying and blackening of pruned stem branches progressing from top cut end downward",
+          "Stem turns brown, shrivels, and dies"
+        ],
+        "prevention": [
+          "Always make slanting cuts when pruning and apply Bordeaux paste or Copper Oxychloride paste immediately on cut ends"
+        ],
+        "treatmentGuidance": [
+          "Cut affected branches 5cm below the blackened dead wood and paint cut surface with fungicide paste"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Rose Thrips (Frankliniella occidentalis)",
+      "Red Spider Mites",
+      "Aphids",
+      "Rose Chafer Beetle"
+    ],
+    "symptoms": [
+      "Brown scorched petals and curled deformed leaves",
+      "Fine webbing and speckled bronze leaves"
+    ],
+    "prevention": [
+      "Spray neem oil (3ml/L) periodically on flower buds and undersides of leaves",
+      "Collect and burn fallen diseased leaves",
+      "Avoid overhead sprinkler watering late in the evening",
+      "Prune dense central branches to increase sunlight and air circulation",
+      "Always make slanting cuts when pruning and apply Bordeaux paste or Copper Oxychloride paste immediately on cut ends"
+    ],
+    "treatmentGuidance": [
+      "Spray Abamectin 1.9% EC (0.5ml/L) for mites; Imidacloprid (0.3ml/L) for thrips and aphids"
+    ],
+    "uses": [
+      "Cut flowers for bouquets, garlands, and religious worship",
+      "Extraction of premium Rose Oil (Attar) and Rose Water (Gulab Jal)",
+      "Gulkand (sweet rose petal preserve) and herbal cosmetics"
+    ],
+    "regions": [
+      "Rajasthan (Pushkar, Haldighati - Damask Rose)",
+      "Karnataka (Bengaluru - cut rose export hub)",
+      "Maharashtra (Pune)",
+      "Tamil Nadu (Hosur)",
+      "West Bengal",
+      "Uttar Pradesh (Kannauj)"
+    ],
+    "searchKeywords": [
+      "rose",
+      "gulab",
+      "roja",
+      "gulabi",
+      "golap",
+      "rosa damascena",
+      "cut rose",
+      "gulkand",
+      "flower",
+      "ornamental"
+    ],
+    "farmerTips": [
+      "Annual pruning in October is the single most important cultural practice to trigger heavy winter flush of high-grade commercial rose blooms"
+    ],
+    "iconType": "flower",
+    "subCategory": "Commercial & Native Flowers",
+    "description": "Rose (Rosa damascena / Rosa hybrida) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Rajasthan (Pushkar, Haldighati - Damask Rose)",
+      "Karnataka (Bengaluru - cut rose export hub)",
+      "Maharashtra (Pune)",
+      "Tamil Nadu (Hosur)",
+      "West Bengal",
+      "Uttar Pradesh (Kannauj)"
+    ],
+    "indianStates": [
+      "Rajasthan (Pushkar, Haldighati - Damask Rose)",
+      "Karnataka (Bengaluru - cut rose export hub)",
+      "Maharashtra (Pune)",
+      "Tamil Nadu (Hosur)",
+      "West Bengal",
+      "Uttar Pradesh (Kannauj)"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Perennial Tree / Shrub",
+    "soilRequirements": "Well-drained rich clay loam or sandy loam with high organic humus",
+    "temperatureRange": "15°C - 28°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Budded plants (on Rosa multiflora or Edward rootstock) planted in 45x45x45cm pits at 60x60cm (loose flower) or 100x60cm spacing",
+    "cultivationInformation": "Budded plants (on Rosa multiflora or Edward rootstock) planted in 45x45x45cm pits at 60x60cm (loose flower) or 100x60cm spacing. Cut loose flowers in the early morning at half-opened stage; cut long-stem greenhouse cut roses at tight bud stage (one petal unfurling). Growth cycle: Perennial shrub yielding for 8-10 years. Fertilizer: Pruning in October followed by FYM 10kg/bush + N:P:K (10:20:20) 100g/plant with rose special micronutrient foliar sprays.",
+    "diseaseSymptoms": [
+      "Circular black spots with fringed feathery margins on upper leaf surfaces",
+      "Surrounding leaf tissue turns yellow and falls off, causing complete defoliation",
+      "White talcum-powder-like fungal growth on tender young shoots, leaves, and flower buds",
+      "Curling and distortion of leaves with failed flower bud opening",
+      "Drying and blackening of pruned stem branches progressing from top cut end downward",
+      "Stem turns brown, shrivels, and dies"
+    ],
+    "treatment": [
+      "Spray Abamectin 1.9% EC (0.5ml/L) for mites; Imidacloprid (0.3ml/L) for thrips and aphids",
+      "Foliar spray with Trifloxystrobin + Tebuconazole (0.7g/L) or Mancozeb (2g/L)",
+      "Spray Wettable Sulphur (2g/L) or Dinocap (1ml/L) or Hexaconazole (1ml/L)",
+      "Cut affected branches 5cm below the blackened dead wood and paint cut surface with fungicide paste"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Rose",
+      "Rosa damascena / Rosa hybrida",
+      "rose",
+      "gulab",
+      "roja",
+      "gulabi",
+      "golap",
+      "rosa damascena",
+      "cut rose",
+      "gulkand",
+      "flower",
+      "ornamental"
+    ],
+    "identificationKeywords": [
+      "rose",
+      "gulab",
+      "roja",
+      "gulabi",
+      "golap",
+      "rosa damascena",
+      "cut rose",
+      "gulkand",
+      "flower",
+      "ornamental"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "hi": {
+        "commonName": "गुलाब (Gulab)",
+        "description": "गुलाब (Gulab) - वैज्ञानिक नाम: Rosa damascena / Rosa hybrida।"
+      },
+      "kn": {
+        "commonName": "ಗುಲಾಬಿ (Gulabi)",
+        "description": "ಗುಲಾಬಿ (Gulabi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Rosa damascena / Rosa hybrida।"
+      },
+      "ta": {
+        "commonName": "ரோஜா (Roja)",
+        "description": "ரோஜா (Roja) - அறிவியல் பெயர்: Rosa damascena / Rosa hybrida."
+      },
+      "te": {
+        "commonName": "గులాబీ (Gulabi)",
+        "description": "గులాబీ (Gulabi) - శాస్త్రీయ నామం: Rosa damascena / Rosa hybrida."
+      },
+      "ml": {
+        "commonName": "റോസാപ്പൂവ് (Roja)",
+        "description": "റോസാപ്പൂവ് (Roja) - ശാസ്ത്രീയ നാമം: Rosa damascena / Rosa hybrida."
+      },
+      "mr": {
+        "commonName": "गुलाब (Gulab)",
+        "description": "गुलाब (Gulab) - शास्त्रीय नाव: Rosa damascena / Rosa hybrida।"
+      },
+      "gu": {
+        "commonName": "ગુલાબ (Gulab)",
+        "description": "ગુલાબ (Gulab) - વૈજ્ઞાનિક નામ: Rosa damascena / Rosa hybrida।"
+      },
+      "bn": {
+        "commonName": "গোলাপ (Golap)",
+        "description": "গোলাপ (Golap) - বৈজ্ঞানিক নাম: Rosa damascena / Rosa hybrida।"
+      },
+      "pa": {
+        "commonName": "ਗੁਲਾਬ (Gulab)",
+        "description": "ਗੁਲਾਬ (Gulab) - ਵਿਗਿਆਨਕ ਨਾਮ: Rosa damascena / Rosa hybrida।"
+      },
+      "as": {
+        "commonName": "Rose",
+        "description": "Rose - বৈজ্ঞানিক নাম: Rosa damascena / Rosa hybrida।"
+      },
+      "or": {
+        "commonName": "ଗୋଲାପ (Golapa)",
+        "description": "ଗୋଲାପ (Golapa) - ବୈଜ୍ଞାନିକ ନାମ: Rosa damascena / Rosa hybrida।"
+      },
+      "ur": {
+        "commonName": "Rose",
+        "description": "Rose - سائنسی نام: Rosa damascena / Rosa hybrida۔"
+      },
+      "ks": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "kok": {
+        "commonName": "गुलाब (Gulab)",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "ne": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "sa": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "mai": {
+        "commonName": "गुलाब (Gulab)",
+        "description": "गुलाब (Gulab) (Rosa damascena / Rosa hybrida)"
+      },
+      "mni": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "brx": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "doi": {
+        "commonName": "ਗੁਲਾਬ (Gulab)",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      },
+      "sat": {
+        "commonName": "Rose",
+        "description": "Rose (Rosa damascena / Rosa hybrida)"
+      }
+    }
+  },
+  {
+    "id": "jasmine",
+    "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+    "scientificName": "Jasminum sambac",
+    "family": "Oleaceae",
+    "genus": "Jasminum",
+    "species": "sambac",
+    "category": "Flower / Ornamental",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "मोगरा / चमेली (Mogra / Chameli)",
+      "kannada": "ಮಲ್ಲಿಗೆ (Mallige)",
+      "tamil": "மல்லிகை (Malligai / Madurai Malli)",
+      "telugu": "మల్లెపూలు (Mallepulu)",
+      "marathi": "मोगरा (Mogra)",
+      "bengali": "বেলি ফুল (Beli Phul)",
+      "gujarati": "મોગરો (Mogro)",
+      "punjabi": "ਮੋਤੀਆ (Motia)",
+      "malayalam": "മുല്ലപ്പൂവ് (Mulla)",
+      "odia": "ମଲ୍ଲୀ (Malli)"
+    },
+    "season": "Peak flowering from March - August (Warm summer months)",
+    "climate": "Warm tropical to sub-tropical climate with abundant bright sunshine and mild winters",
+    "soil": "Well-drained rich sandy loam or red loam rich in organic matter",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "22°C - 36°C",
+    "waterRequirements": "Medium; regular irrigation during flowering flush; withhold watering for 15-20 days before winter pruning",
+    "rainfall": "800 - 1500 mm",
+    "sowingInformation": "Semi-hardwood cuttings or ground layers planted in 45x45x45cm pits at 1.25x1.25m or 1.5x1.5m spacing in June-August",
+    "harvestingInformation": "Pluck tight unopened mature white flower buds in early morning hours (4 AM - 7 AM) before sunrise to preserve delicate fragrance",
+    "growthDuration": "Perennial bush yielding commercially for 12-15 years",
+    "nutrientRequirements": "Post-pruning application of FYM 10kg/bush + N:P:K 60:120:120 g/plant/year in 2 split doses",
+    "commonDiseases": [
+      {
+        "name": "Leaf Blight (Alternaria jasmini / Cercospora jasminicola)",
+        "scientificPathogen": "Alternaria jasmini",
+        "category": "fungal",
+        "symptoms": [
+          "Circular to irregular reddish-brown necrotic spots on leaves",
+          "Severe leaf yellowing and defoliation reducing flower bud yield"
+        ],
+        "prevention": [
+          "Prune dense vegetative branches in December-January",
+          "Spray Copper Oxychloride (2.5g/L) after pruning"
+        ],
+        "treatmentGuidance": [
+          "Spray Mancozeb (2g/L) or Carbendazim (1g/L) during rainy periods"
+        ],
+        "severity": "moderate"
+      },
+      {
+        "name": "Rust (Uromyces hobsonii)",
+        "scientificPathogen": "Uromyces hobsonii",
+        "category": "fungal",
+        "symptoms": [
+          "Orange-yellow pustules appearing on leaves, stems, and flower buds",
+          "Twig distortion and malformation of floral parts"
+        ],
+        "prevention": [
+          "Prune and destroy infected shoot tips"
+        ],
+        "treatmentGuidance": [
+          "Spray Wettable Sulphur (2.5g/L) or Hexaconazole (1ml/L)"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Bud Worm (Hendecasis duplifascialis)",
+      "Jasmine Leaf Webworm",
+      "Blossom Midge",
+      "Red Spider Mite"
+    ],
+    "symptoms": [
+      "Bore holes in flower buds with internal hollow feeding",
+      "Leaves webbed together with skeletonized green tissue"
+    ],
+    "prevention": [
+      "Set up light traps to catch adult moths; spray 5% Neem oil at bud initiation",
+      "Prune dense vegetative branches in December-January",
+      "Spray Copper Oxychloride (2.5g/L) after pruning",
+      "Prune and destroy infected shoot tips"
+    ],
+    "treatmentGuidance": [
+      "Spray Chlorantraniliprole 18.5% SC (0.3ml/L) or Novaluron 10% EC (1ml/L) for bud worm"
+    ],
+    "uses": [
+      "Sacred floral garlands, wedding adornments, and temple offerings",
+      "Madurai Malli GI (Geographical Indication) floral export",
+      "Essential oil / Jasmine concrete extraction for world-class perfumery"
+    ],
+    "regions": [
+      "Tamil Nadu (Madurai - Jasmine City of India, Dindigul)",
+      "Karnataka (Udupi Mallige, Mysuru Mallige)",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Gujarat"
+    ],
+    "searchKeywords": [
+      "jasmine",
+      "mogra",
+      "mallige",
+      "malligai",
+      "mallepulu",
+      "chameli",
+      "jasminum sambac",
+      "beli",
+      "flower",
+      "madurai malli",
+      "ornamental"
+    ],
+    "farmerTips": [
+      "Severe annual pruning in January down to 45cm height followed by defoliation triggers uniform, abundant blooming of high-grade fragrant buds from March onwards"
+    ],
+    "iconType": "flower",
+    "subCategory": "Commercial & Native Flowers",
+    "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Tamil Nadu (Madurai - Jasmine City of India, Dindigul)",
+      "Karnataka (Udupi Mallige, Mysuru Mallige)",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Gujarat"
+    ],
+    "indianStates": [
+      "Tamil Nadu (Madurai - Jasmine City of India, Dindigul)",
+      "Karnataka (Udupi Mallige, Mysuru Mallige)",
+      "Andhra Pradesh",
+      "Maharashtra",
+      "Gujarat"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Perennial Tree / Shrub",
+    "soilRequirements": "Well-drained rich sandy loam or red loam rich in organic matter",
+    "temperatureRange": "22°C - 36°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Semi-hardwood cuttings or ground layers planted in 45x45x45cm pits at 1.25x1.25m or 1.5x1.5m spacing in June-August",
+    "cultivationInformation": "Semi-hardwood cuttings or ground layers planted in 45x45x45cm pits at 1.25x1.25m or 1.5x1.5m spacing in June-August. Pluck tight unopened mature white flower buds in early morning hours (4 AM - 7 AM) before sunrise to preserve delicate fragrance. Growth cycle: Perennial bush yielding commercially for 12-15 years. Fertilizer: Post-pruning application of FYM 10kg/bush + N:P:K 60:120:120 g/plant/year in 2 split doses.",
+    "diseaseSymptoms": [
+      "Circular to irregular reddish-brown necrotic spots on leaves",
+      "Severe leaf yellowing and defoliation reducing flower bud yield",
+      "Orange-yellow pustules appearing on leaves, stems, and flower buds",
+      "Twig distortion and malformation of floral parts"
+    ],
+    "treatment": [
+      "Spray Chlorantraniliprole 18.5% SC (0.3ml/L) or Novaluron 10% EC (1ml/L) for bud worm",
+      "Spray Mancozeb (2g/L) or Carbendazim (1g/L) during rainy periods",
+      "Spray Wettable Sulphur (2.5g/L) or Hexaconazole (1ml/L)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Jasmine (Mogra / Arabian Jasmine)",
+      "Jasminum sambac",
+      "jasmine",
+      "mogra",
+      "mallige",
+      "malligai",
+      "mallepulu",
+      "chameli",
+      "jasminum sambac",
+      "beli",
+      "flower",
+      "madurai malli",
+      "ornamental"
+    ],
+    "identificationKeywords": [
+      "jasmine",
+      "mogra",
+      "mallige",
+      "malligai",
+      "mallepulu",
+      "chameli",
+      "jasminum sambac",
+      "beli",
+      "flower",
+      "madurai malli",
+      "ornamental"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "hi": {
+        "commonName": "मोगरा / चमेली (Mogra / Chameli)",
+        "description": "मोगरा / चमेली (Mogra / Chameli) - वैज्ञानिक नाम: Jasminum sambac।"
+      },
+      "kn": {
+        "commonName": "ಮಲ್ಲಿಗೆ (Mallige)",
+        "description": "ಮಲ್ಲಿಗೆ (Mallige) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Jasminum sambac।"
+      },
+      "ta": {
+        "commonName": "மல்லிகை (Malligai / Madurai Malli)",
+        "description": "மல்லிகை (Malligai / Madurai Malli) - அறிவியல் பெயர்: Jasminum sambac."
+      },
+      "te": {
+        "commonName": "మల్లెపూలు (Mallepulu)",
+        "description": "మల్లెపూలు (Mallepulu) - శాస్త్రీయ నామం: Jasminum sambac."
+      },
+      "ml": {
+        "commonName": "മുല്ലപ്പൂവ് (Mulla)",
+        "description": "മുല്ലപ്പൂവ് (Mulla) - ശാസ്ത്രീയ നാമം: Jasminum sambac."
+      },
+      "mr": {
+        "commonName": "मोगरा (Mogra)",
+        "description": "मोगरा (Mogra) - शास्त्रीय नाव: Jasminum sambac।"
+      },
+      "gu": {
+        "commonName": "મોગરો (Mogro)",
+        "description": "મોગરો (Mogro) - વૈજ્ઞાનિક નામ: Jasminum sambac।"
+      },
+      "bn": {
+        "commonName": "বেলি ফুল (Beli Phul)",
+        "description": "বেলি ফুল (Beli Phul) - বৈজ্ঞানিক নাম: Jasminum sambac।"
+      },
+      "pa": {
+        "commonName": "ਮੋਤੀਆ (Motia)",
+        "description": "ਮੋਤੀਆ (Motia) - ਵਿਗਿਆਨਕ ਨਾਮ: Jasminum sambac।"
+      },
+      "as": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) - বৈজ্ঞানিক নাম: Jasminum sambac।"
+      },
+      "or": {
+        "commonName": "ମଲ୍ଲୀ (Malli)",
+        "description": "ମଲ୍ଲୀ (Malli) - ବୈଜ୍ଞାନିକ ନାମ: Jasminum sambac।"
+      },
+      "ur": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) - سائنسی نام: Jasminum sambac۔"
+      },
+      "ks": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "kok": {
+        "commonName": "मोगरा (Mogra)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "ne": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "sa": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "mai": {
+        "commonName": "मोगरा / चमेली (Mogra / Chameli)",
+        "description": "मोगरा / चमेली (Mogra / Chameli) (Jasminum sambac)"
+      },
+      "mni": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "brx": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "doi": {
+        "commonName": "ਮੋਤੀਆ (Motia)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      },
+      "sat": {
+        "commonName": "Jasmine (Mogra / Arabian Jasmine)",
+        "description": "Jasmine (Mogra / Arabian Jasmine) (Jasminum sambac)"
+      }
+    }
+  },
+  {
+    "id": "marigold",
+    "commonName": "Marigold / Genda",
+    "scientificName": "Tagetes erecta / Tagetes patula",
+    "family": "Asteraceae",
+    "genus": "Tagetes",
+    "species": "erecta",
+    "category": "Flower",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "गेंदा (Genda)",
+      "kannada": "ಚೆಂಡು ಹೂ (Chendu Hoo)",
+      "tamil": "சாமந்தி (Samandhi)",
+      "telugu": "బంతి పువ్వు (Banthi Puvvu)",
+      "marathi": "झेंडू (Zendu)",
+      "bengali": "গাঁদা (Gada)",
+      "gujarati": "ગલગોટો (Galgoto)",
+      "punjabi": "ਗੈਂਦਾ (Genda)",
+      "malayalam": "ചെണ്ടുമല്ലി (Chendumalli)",
+      "odia": "ଗେଣ୍ଡୁ (Gendu)"
+    },
+    "leafCharacteristics": "Alternate or opposite, deeply pinnately divided into narrow lanceolate serrated leaflets (5-10 cm) dotted with translucent aromatic oil glands; pungent musky scent when touched.",
+    "stemCharacteristics": "Herbaceous, erect, angular, branched bushy stem, 45 - 90 cm tall; pale green with aromatic hairs.",
+    "flowerCharacteristics": "Large, showy, solitary, globular flower heads (capitulum, 5-12 cm diameter) borne on long stalks; densely packed with ruffled ray florets; bright golden-yellow, deep orange, bronze, or red; pungent herbal aroma.",
+    "fruitSeedCharacteristics": "Slender, elongated, black compressed achene seed crowned by a pale papery pappus scale.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Globular ruffled flower heads in golden yellow and orange, deeply pinnate pungent-smelling leaves, natural nematicidal root exudates (alpha-terthienyl).",
+    "confusablePlants": [
+      {
+        "name": "Chrysanthemum / Guldaudi (Chrysanthemum indicum)",
+        "distinction": "Chrysanthemum has lobed rounded grey-green leaves with a distinct sweet-herbal scent and flat daisy-like or button flowers, blooming exclusively in late autumn/winter."
+      }
+    ],
+    "season": "Year-round in three seasons: Rainy (June-July), Winter (September-October for Diwali/wedding peak), Summer (Jan-Feb)",
+    "climate": "Mild, sunny, open climate; requires bright sunshine for profuse blooming",
+    "soil": "Well-drained fertile sandy loam to clay loam; cannot tolerate water stagnation",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "18°C - 30°C",
+    "waterRequirements": "Moderate (350 - 450 mm); weekly irrigation",
+    "rainfall": "500 - 750 mm",
+    "sowingInformation": "Transplant 25-30 day seedlings at 45cm x 45cm or 60cm x 45cm; seed rate 1-1.5 kg/ha (open-pollinated) or 250 g/ha (hybrids); pinch terminal shoot at 35 DAS to promote branching",
+    "harvestingInformation": "Pluck fully opened fresh flower heads in early morning or evening; pack in ventilated bamboo baskets or net bags for flower markets",
+    "growthDuration": "90 - 120 days (blooms continuously for 2 months)",
+    "nutrientRequirements": "N: 100 kg, P2O5: 60 kg, K2O: 60 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Damping Off and Collar Rot",
+        "scientificPathogen": "Pythium, Rhizoctonia solani",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked rotting at collar region of seedlings and sudden collapse in nursery"
+        ],
+        "prevention": [
+          "Seed treatment with Trichoderma viride @ 5g/kg; raised nursery beds"
+        ],
+        "treatmentGuidance": [
+          "Drench nursery bed with Metalaxyl + Mancozeb @ 2g/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Red Spider Mite (Tetranychus urticae)",
+      "Thrips",
+      "Bud Borer (Helicoverpa armigera)"
+    ],
+    "symptoms": [
+      "Silvery speckling and fine webbing on leaves (mites); bore holes in developing flower buds"
+    ],
+    "prevention": [
+      "Intercrop in vegetable fields as a trap crop for fruit borers",
+      "Seed treatment with Trichoderma viride @ 5g/kg; raised nursery beds"
+    ],
+    "treatmentGuidance": [
+      "Spray Spiromesifen 22.9% SC @ 1ml/L for mites or Chlorantraniliprole @ 0.3ml/L for bud borer"
+    ],
+    "uses": [
+      "Religious worship garlands, festive decoration (Diwali, Dussehra, weddings), rangoli",
+      "Industrial extraction of lutein pigment (carotenoid for eye health supplements and poultry egg yolk coloration)",
+      "Intercrop trap crop and natural nematicide"
+    ],
+    "regions": [
+      "Karnataka (Bangalore rural, Kolar)",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Gujarat",
+      "West Bengal",
+      "Uttar Pradesh",
+      "Haryana"
+    ],
+    "searchKeywords": [
+      "marigold",
+      "genda",
+      "chendu hoo",
+      "samandhi",
+      "banthi puvvu",
+      "zendu",
+      "tagetes erecta",
+      "flower"
+    ],
+    "farmerTips": [
+      "Pinch off the apical terminal shoot (topping) at 30-35 days after transplanting; this forces the plant to produce 20-30 vigorous lateral branches and triples total flower yield."
+    ],
+    "iconType": "flower",
+    "subCategory": "Commercial & Native Flowers",
+    "description": "Globular ruffled flower heads in golden yellow and orange, deeply pinnate pungent-smelling leaves, natural nematicidal root exudates (alpha-terthienyl).",
+    "identificationFeatures": [
+      "Foliage: Alternate or opposite, deeply pinnately divided into narrow lanceolate serrated leaflets (5-10 cm) dotted with translucent aromatic oil glands; pungent musky scent when touched.",
+      "Stem/Shoot: Herbaceous, erect, angular, branched bushy stem, 45 - 90 cm tall; pale green with aromatic hairs.",
+      "Floral: Large, showy, solitary, globular flower heads (capitulum, 5-12 cm diameter) borne on long stalks; densely packed with ruffled ray florets; bright golden-yellow, deep orange, bronze, or red; pungent herbal aroma.",
+      "Fruit/Seed: Slender, elongated, black compressed achene seed crowned by a pale papery pappus scale.",
+      "Diagnostic: Globular ruffled flower heads in golden yellow and orange, deeply pinnate pungent-smelling leaves, natural nematicidal root exudates (alpha-terthienyl)."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Karnataka (Bangalore rural, Kolar)",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Gujarat",
+      "West Bengal",
+      "Uttar Pradesh",
+      "Haryana"
+    ],
+    "indianStates": [
+      "Karnataka (Bangalore rural, Kolar)",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Gujarat",
+      "West Bengal",
+      "Uttar Pradesh",
+      "Haryana"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Well-drained fertile sandy loam to clay loam; cannot tolerate water stagnation",
+    "temperatureRange": "18°C - 30°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 25-30 day seedlings at 45cm x 45cm or 60cm x 45cm; seed rate 1-1.5 kg/ha (open-pollinated) or 250 g/ha (hybrids); pinch terminal shoot at 35 DAS to promote branching",
+    "cultivationInformation": "Transplant 25-30 day seedlings at 45cm x 45cm or 60cm x 45cm; seed rate 1-1.5 kg/ha (open-pollinated) or 250 g/ha (hybrids); pinch terminal shoot at 35 DAS to promote branching. Pluck fully opened fresh flower heads in early morning or evening; pack in ventilated bamboo baskets or net bags for flower markets. Growth cycle: 90 - 120 days (blooms continuously for 2 months). Fertilizer: N: 100 kg, P2O5: 60 kg, K2O: 60 kg/ha.",
+    "diseaseSymptoms": [
+      "Water-soaked rotting at collar region of seedlings and sudden collapse in nursery"
+    ],
+    "treatment": [
+      "Spray Spiromesifen 22.9% SC @ 1ml/L for mites or Chlorantraniliprole @ 0.3ml/L for bud borer",
+      "Drench nursery bed with Metalaxyl + Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Marigold / Genda",
+      "Tagetes erecta / Tagetes patula",
+      "marigold",
+      "genda",
+      "chendu hoo",
+      "samandhi",
+      "banthi puvvu",
+      "zendu",
+      "tagetes erecta",
+      "flower"
+    ],
+    "identificationKeywords": [
+      "marigold",
+      "genda",
+      "chendu hoo",
+      "samandhi",
+      "banthi puvvu",
+      "zendu",
+      "tagetes erecta",
+      "flower"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Marigold / Genda",
+        "description": "Alternate or opposite, deeply pinnately divided into narrow lanceolate serrated leaflets (5-10 cm) dotted with translucent aromatic oil glands; pungent musky scent when touched."
+      },
+      "hi": {
+        "commonName": "गेंदा (Genda)",
+        "description": "गेंदा (Genda) - वैज्ञानिक नाम: Tagetes erecta / Tagetes patula।"
+      },
+      "kn": {
+        "commonName": "ಚೆಂಡು ಹೂ (Chendu Hoo)",
+        "description": "ಚೆಂಡು ಹೂ (Chendu Hoo) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Tagetes erecta / Tagetes patula।"
+      },
+      "ta": {
+        "commonName": "சாமந்தி (Samandhi)",
+        "description": "சாமந்தி (Samandhi) - அறிவியல் பெயர்: Tagetes erecta / Tagetes patula."
+      },
+      "te": {
+        "commonName": "బంతి పువ్వు (Banthi Puvvu)",
+        "description": "బంతి పువ్వు (Banthi Puvvu) - శాస్త్రీయ నామం: Tagetes erecta / Tagetes patula."
+      },
+      "ml": {
+        "commonName": "ചെണ്ടുമല്ലി (Chendumalli)",
+        "description": "ചെണ്ടുമല്ലി (Chendumalli) - ശാസ്ത്രീയ നാമം: Tagetes erecta / Tagetes patula."
+      },
+      "mr": {
+        "commonName": "झेंडू (Zendu)",
+        "description": "झेंडू (Zendu) - शास्त्रीय नाव: Tagetes erecta / Tagetes patula।"
+      },
+      "gu": {
+        "commonName": "ગલગોટો (Galgoto)",
+        "description": "ગલગોટો (Galgoto) - વૈજ્ઞાનિક નામ: Tagetes erecta / Tagetes patula।"
+      },
+      "bn": {
+        "commonName": "গাঁদা (Gada)",
+        "description": "গাঁদা (Gada) - বৈজ্ঞানিক নাম: Tagetes erecta / Tagetes patula।"
+      },
+      "pa": {
+        "commonName": "ਗੈਂਦਾ (Genda)",
+        "description": "ਗੈਂਦਾ (Genda) - ਵਿਗਿਆਨਕ ਨਾਮ: Tagetes erecta / Tagetes patula।"
+      },
+      "as": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda - বৈজ্ঞানিক নাম: Tagetes erecta / Tagetes patula।"
+      },
+      "or": {
+        "commonName": "ଗେଣ୍ଡୁ (Gendu)",
+        "description": "ଗେଣ୍ଡୁ (Gendu) - ବୈଜ୍ଞାନିକ ନାମ: Tagetes erecta / Tagetes patula।"
+      },
+      "ur": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda - سائنسی نام: Tagetes erecta / Tagetes patula۔"
+      },
+      "ks": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "kok": {
+        "commonName": "झेंडू (Zendu)",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "ne": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "sa": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "mai": {
+        "commonName": "गेंदा (Genda)",
+        "description": "गेंदा (Genda) (Tagetes erecta / Tagetes patula)"
+      },
+      "mni": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "brx": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "doi": {
+        "commonName": "ਗੈਂਦਾ (Genda)",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      },
+      "sat": {
+        "commonName": "Marigold / Genda",
+        "description": "Marigold / Genda (Tagetes erecta / Tagetes patula)"
+      }
+    }
+  },
+  {
+    "id": "lotus",
+    "commonName": "Indian Lotus (Kamal / National Flower of India)",
+    "scientificName": "Nelumbo nucifera",
+    "family": "Nelumbonaceae",
+    "genus": "Nelumbo",
+    "species": "nucifera",
+    "category": "Flower",
+    "subCategory": "Aquatic & Native Flowers",
+    "description": "The National Flower of India. Majestic aquatic perennial with emergent circular peltate leaves and large fragrant pink or white flowers revered for purity in Indian culture.",
+    "identificationFeatures": [
+      "Foliage: Large, orbicular, peltate leaves (60-90 cm) held well above water surface with super-hydrophobic \"Lotus Effect\"",
+      "Flowers: Large solitary fragrant blossoms (15-25 cm) with 15-30 petals opening at sunrise and closing at dusk",
+      "Fruit: Distinctive showerhead-like receptacle containing hard embedded seeds"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Freshwater wetlands throughout India"
+    ],
+    "indianStates": [
+      "Pan-India",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Bihar",
+      "Odisha",
+      "Kerala",
+      "Tamil Nadu",
+      "Assam"
+    ],
+    "habitat": "Shallow ponds, freshwater lakes, marshes, temple tanks, and commercial aquatic farms",
+    "season": "Perennial (blooms April through October)",
+    "growthHabit": "Aquatic perennial with creeping rhizomes anchored in bottom silt",
+    "soilRequirements": "Rich alluvial mud, heavy clay silt, or wetland soil high in organic matter",
+    "waterRequirements": "Continuous standing water depth (30 cm to 1.5 m)",
+    "temperatureRange": "15°C - 42°C",
+    "sunlightRequirements": "Full sunlight (minimum 6 hours daily for abundant flowering)",
+    "propagation": "Rhizome divisions (tubers with at least 2 growing eyes) or scarified seeds",
+    "uses": [
+      "National flower",
+      "Temple offerings",
+      "Vegetable (Kamal Kakdi)",
+      "Makhana superfood"
+    ],
+    "cultivationInformation": "Plant rhizomes horizontally in pond mud in spring (Feb-March). Flowers emerge continuously from April to October.",
+    "commonPests": [
+      "Caterpillars",
+      "Aphids on flower stems"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Lotus Leaf Spot",
+        "scientificPathogen": "Alternaria nelumbii",
+        "category": "fungal",
+        "symptoms": [
+          "Concentric brown spots on floating and emergent leaves causing leaf yellowing and necrosis"
+        ],
+        "prevention": [
+          "Maintain clean freshwater circulation and remove decaying old leaves"
+        ],
+        "treatmentGuidance": [
+          "Spray copper oxychloride 0.2% on emergent foliage; avoid polluting aquatic ecosystem"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Circular necrotic foliar spots"
+    ],
+    "prevention": [
+      "Hand collection in small ponds"
+    ],
+    "treatment": [
+      "Biological management"
+    ],
+    "toxicityWarning": "Completely safe; every part of the lotus is edible and medicinal.",
+    "edibleParts": [
+      "Rhizome (Kamal Kakdi)",
+      "Seeds (Kamalgatta / Makhana)",
+      "Petals",
+      "Tender leaves"
+    ],
+    "economicImportance": "High commercial revenue from fresh temple cut-flowers, vegetable rhizomes, and Makhana (puffed seeds) agro-industry.",
+    "synonyms": [
+      "Kamal",
+      "Padma",
+      "Tamara",
+      "Kamalam",
+      "Sacred Lotus"
+    ],
+    "identificationKeywords": [
+      "lotus",
+      "kamal",
+      "nelumbo nucifera",
+      "national flower",
+      "padma",
+      "makhana",
+      "kamal kakdi"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Indian Lotus (Kamal / National Flower)",
+        "description": "National Flower of India; sacred aquatic perennial with water-repellent leaves and edible lotus stem."
+      },
+      "hi": {
+        "commonName": "कमल (Kamal / Padma)",
+        "description": "भारत का राष्ट्रीय पुष्प, जिसके सुंदर फूल पूजा में चढ़ते हैं और तने (कमल ककड़ी) की स्वादिष्ट सब्जी बनती है।"
+      },
+      "kn": {
+        "commonName": "ಕಮಲ (Kamala)",
+        "description": "ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ಹೂವು; ಪವಿತ್ರವಾದ ಜಲ ಸಸ್ಯ ಮತ್ತು ತಾವರೆ ದಂಟು ಆಹಾರವಾಗಿ ಬಳಸಲ್ಪಡುತ್ತದೆ."
+      },
+      "ta": {
+        "commonName": "தாமரை (Thamarai)",
+        "description": "இந்தியாவின் தேசிய மலர்; ஆன்மீக வழிபாட்டிலும் மருத்துவத்திலும் பயன்படும் புனித நீர்வாழ் மலர்."
+      },
+      "te": {
+        "commonName": "తామర / కమలము (Tamara / Kamalamu)",
+        "description": "భారతదేశ జాతీయ పుష్పం; పవిత్రమైన జల పుష్పం మరియు దీని దుంపలు రుచికరమైన ఆహారం."
+      },
+      "ml": {
+        "commonName": "താമര (Thamara)",
+        "description": "ഇന്ത്യയുടെ ദേശീയ പുഷ്പം; സൗന്ദര്യത്തിനും പൂജകൾക്കും ഔഷധത്തിനും പ്രസിദ്ധമായ ജലസസ്യം."
+      },
+      "mr": {
+        "commonName": "कमळ (Kamal)",
+        "description": "भारताचे राष्ट्रीय फूल; पवित्र जलीय वनस्पती व ज्याच्या देठाची (कमळकंद) भाजी बनवतात."
+      },
+      "gu": {
+        "commonName": "કમળ (Kamal)",
+        "description": "ભારતનું રાષ્ટ્રીય ફૂલ; પવિત્ર જળપુષ્પ જેના બીજ અને મૂળ આહાર અને દવાઓમાં વપરાય છે."
+      },
+      "bn": {
+        "commonName": "পদ্ম ফুল (Padma Phul)",
+        "description": "ভারতের জাতীয় ফুল; পবিত্র জলজ উদ্ভিদ এবং যার ডাঁটা সুস্বাদু সবজি হিসেবে সমাদৃত।"
+      },
+      "pa": {
+        "commonName": "ਕੰਵਲ (Kanwal / Kamal)",
+        "description": "ਭਾਰਤ ਦਾ ਰਾਸ਼ਟਰੀ ਫੁੱਲ; ਪਵਿੱਤਰ ਜਲ ਸਬਜ਼ੀ ਜਿਸਦੀਆਂ ਜੜ੍ਹਾਂ (ਕਮਲ ਕਕੜੀ) ਸਬਜ਼ੀ ਵਜੋਂ ਖਾਧੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+      },
+      "as": {
+        "commonName": "পদ্ম / পদুম (Podum)",
+        "description": "ভাৰতৰ জাতীয় ফুল; পৱিত্ৰ আৰু সুন্দৰ জলজ উদ্ভিদ।"
+      },
+      "or": {
+        "commonName": "ପଦ୍ମ ଫୁଲ (Padma Phula)",
+        "description": "ଭାରତର ଜାତୀୟ ଫୁଲ; ପୂଜା ପାଇଁ ପବିତ୍ର ଓ ନାଳ (ପଦ୍ମ ନାଳ) ତରକାରି ପାଇଁ ବ୍ୟବହୃତ ବୃକ୍ଷ।"
+      },
+      "ur": {
+        "commonName": "کنول کا پھول (Kanwal / Kamal)",
+        "description": "بھارت کا قومی پھول، اس کی جڑ (کمل ککڑی) لذیذ سبزی کے طور پر پکائی جاتی ہے۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "कमल (Kamal)",
+      "kannada": "ಕಮಲ (Kamala)",
+      "tamil": "தாமரை (Thamarai)",
+      "telugu": "తామర (Tamara)",
+      "marathi": "कमळ (Kamal)",
+      "bengali": "পদ্ম (Padma)",
+      "gujarati": "કમળ (Kamal)",
+      "punjabi": "ਕੰਵਲ (Kanwal)",
+      "malayalam": "താമര (Thamara)",
+      "odia": "ପଦ୍ମ (Padma)",
+      "assamese": "পদুম (Podum)",
+      "urdu": "کنول (Kanwal)"
+    },
+    "climate": "Tropical to warm temperate wetlands with warm summers",
+    "soil": "Rich aquatic pond clay and silt rich in decomposed organic matter",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "15°C - 42°C",
+    "rainfall": "750 - 3000 mm",
+    "sowingInformation": "Rhizome cuttings with 2-3 nodes planted horizontally in pond mud in March",
+    "harvestingInformation": "Cut flowers early in morning when buds show color; harvest rhizomes (Kamal Kakdi) in winter when pond water recedes",
+    "growthDuration": "Perennial wetland crop",
+    "nutrientRequirements": "Pond bottom silt naturally enriched with decomposing aquatic organic matter",
+    "symptoms": [
+      "Chewed flower buds and petals"
+    ],
+    "treatmentGuidance": [
+      "Spray bio-pesticide NSKE 5% sparingly to protect fish and aquatic ecology"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Commercial farming of lotus in low-lying marshy farmland provides twin incomes: daily fresh cut-flowers in summer, and deep winter harvesting of lotus root vegetables (Kamal Kakdi)."
+    ],
+    "iconType": "flower"
+  },
+  {
+    "id": "rajnigandha",
+    "commonName": "Tuberose (Rajnigandha)",
+    "scientificName": "Polianthes tuberosa",
+    "family": "Asparagaceae",
+    "genus": "Polianthes",
+    "species": "tuberosa",
+    "category": "Flower",
+    "subCategory": "Commercial Cut & Fragrant Flowers",
+    "description": "Premier nocturnal commercial flower crop of India with tall spikes of pure white waxy flowers exuding an intoxicating, persistent sweet fragrance.",
+    "identificationFeatures": [
+      "Inflorescence: Long, erect flower spikes (75-100 cm) bearing pairs of waxy white tubular flowers",
+      "Fragrance: Intense sweet nocturnal scent that persists for days after cutting",
+      "Foliage: Basal rosette of long, narrow, grass-like glossy green leaves with reddish bases",
+      "Bulb: Underground tuberous bulb with concentric fleshy scales"
+    ],
+    "nativeOrIntroduced": "introduced",
+    "nativeRegions": [
+      "Introduced and thoroughly naturalized/cultivated across India"
+    ],
+    "indianStates": [
+      "West Bengal",
+      "Tamil Nadu",
+      "Karnataka",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Uttar Pradesh",
+      "Gujarat"
+    ],
+    "habitat": "Commercial floriculture fields, irrigated agricultural plains, and fragrant gardens",
+    "season": "Planted March-April or July-August; flowers bloom throughout the year",
+    "growthHabit": "Perennial bulbous erect flowering herb",
+    "soilRequirements": "Rich, fertile, well-drained sandy loam or clay loam with high organic matter",
+    "waterRequirements": "Moderate; irrigate every 7-10 days in winter and 4-5 days in summer",
+    "temperatureRange": "15°C - 35°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Underground bulbs and bulblets (spindle-shaped bulbs of 2-3 cm diameter)",
+    "uses": [
+      "Cut flowers",
+      "Religious garlands",
+      "Perfume extraction"
+    ],
+    "cultivationInformation": "Plant bulbs at 30 cm x 20 cm spacing, 4-5 cm deep in well-prepared beds. Yields flowers for 2-3 consecutive years from single planting.",
+    "commonPests": [
+      "Root knot nematode",
+      "Thrips"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Tuberose Stem & Bulb Rot",
+        "scientificPathogen": "Sclerotium rolfsii",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked brown decay at collar region with white fan-like fungal mycelium and mustard seed-like sclerotia"
+        ],
+        "prevention": [
+          "Select certified healthy bulbs; treat with Trichoderma viride before planting"
+        ],
+        "treatmentGuidance": [
+          "Drench collar region with Trichoderma bio-formulation or Copper Oxychloride 0.25%"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Collar rot and spike wilting",
+      "Yellowing leaves"
+    ],
+    "prevention": [
+      "Soil solarization",
+      "Intercrop with marigold to repel nematodes"
+    ],
+    "treatment": [
+      "Trichoderma bio-fungicide drench"
+    ],
+    "toxicityWarning": "Non-toxic; fragrant ornamental.",
+    "edibleParts": [
+      "None; primarily floral and aromatic"
+    ],
+    "economicImportance": "High commercial cash crop in Nadia (WB), Dindigul (TN), and Pune (MH); steady daily cash flow for farmers.",
+    "synonyms": [
+      "Rajnigandha",
+      "Gulshabbo",
+      "Nila Sampangi",
+      "Polianthes"
+    ],
+    "identificationKeywords": [
+      "rajnigandha",
+      "tuberose",
+      "polianthes tuberosa",
+      "sampangi",
+      "cut flower",
+      "fragrance",
+      "garland"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Tuberose (Rajnigandha)",
+        "description": "Night-blooming white flower with intoxicating fragrance, prized for garlands, perfumes, and cut flowers."
+      },
+      "hi": {
+        "commonName": "रजनीगंधा (Rajnigandha)",
+        "description": "रात में महकने वाले मोतिया सफेद फूलों वाली व्यावसायिक फसल, जिससे मालाएं व इत्र बनते हैं।"
+      },
+      "kn": {
+        "commonName": "ಸುಗಂಧರಾಜ (Sugandharaja)",
+        "description": "ತೀವ್ರ ಸುಗಂಧ ಹೊಂದಿರುವ, ಹೂಮಾಲೆ ಮತ್ತು ಹೂದಾನಿಗಳಿಗೆ ಬಳಸುವ ವಾಣಿಜ್ಯ ಹೂವಿನ ಬೆಳೆ."
+      },
+      "ta": {
+        "commonName": "சம்பங்கி (Sampangi)",
+        "description": "மால கட்டவும் நறுமணத்திற்கும் பயன்படும் நீண்ட வெண்ணிற சம்பங்கி மலர்."
+      },
+      "te": {
+        "commonName": "సంపంగి / రజనీగంధ (Sampangi / Rajanigandha)",
+        "description": "సువాసనగల తెల్లటి పూల దండలు మరియు కట్ ఫ్లవర్స్‌గా ప్రసిద్ధి చెందిన పూల పంట."
+      },
+      "ml": {
+        "commonName": "രജനീഗന്ധ (Rajanigandha)",
+        "description": "രാത്രിയിൽ മനംമയക്കുന്ന സുഗന്ധം പരത്തുന്ന വെളുത്ത പൂക്കളുടെ വാണിജ്യ സസ്യം."
+      },
+      "mr": {
+        "commonName": "गुलछडी / निशिगंध (Gulchhadi / Nishigandha)",
+        "description": "अतिशय सुवासिक पांढरी फुले देणारे व हार-तुरे बनवण्यासाठी प्रसिद्ध असलेले नगदी पीक."
+      },
+      "gu": {
+        "commonName": "રજનીગંધા / ગુલછડી (Rajnigandha / Gulchhadi)",
+        "description": "તીવ્ર સુગંધવાળા સફેદ ફૂલો આપતી જાણીતી વ્યાપારી ફૂલની ખેતી."
+      },
+      "bn": {
+        "commonName": "রজনীগন্ধা (Rajanigandha)",
+        "description": "বাংলার জনপ্রিয় সুগন্ধি ফুল যা মালা ও তোড়া তৈরিতে বাণিজ্যিকভাবে চাষ হয়।"
+      },
+      "pa": {
+        "commonName": "ਰਜਨੀਗੰਧਾ (Rajnigandha)",
+        "description": "ਸੁਗੰਧਿਤ ਚਿੱਟੇ ਫੁੱਲਾਂ ਵਾਲੀ ਫਸਲ ਜੋ ਗੁਲਦਸਤਿਆਂ ਤੇ ਹਾਰਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+      },
+      "as": {
+        "commonName": "ৰজনীগন্ধা (Rajnigandha)",
+        "description": "নিশা আমোলমোল সুগন্ধ বিয়পোৱা জনপ্ৰিয় বগা ফুলৰ খেতি।"
+      },
+      "or": {
+        "commonName": "ରଜନୀଗନ୍ଧା (Rajanigandha)",
+        "description": "ମହକିତ ଧଳା ରଙ୍ଗର ବ୍ୟବସାୟିକ ଫୁଲ ଯାହା ମାଳ ଓ ତୋଡ଼ା ପାଇଁ ବ୍ୟବହୃତ ହୁଏ।"
+      },
+      "ur": {
+        "commonName": "رجنی گندھا / گل شبو (Gul-e-Shabbo)",
+        "description": "رات میں مہکنے والا موتیے جیسا سفید پھول جو عطر اور مالاؤں کے لیے مقبول ہے۔"
+      }
+    },
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "रजनीगंधा (Rajnigandha)",
+      "kannada": "ಸುಗಂಧರಾಜ (Sugandharaja)",
+      "tamil": "சம்பங்கி (Sampangi)",
+      "telugu": "సంపంగి (Sampangi)",
+      "marathi": "निशिगंध (Nishigandha)",
+      "bengali": "রজনীগন্ধা (Rajanigandha)",
+      "gujarati": "ગુલછડી (Gulchhadi)",
+      "punjabi": "ਰਜਨੀਗੰਧਾ (Rajnigandha)",
+      "malayalam": "രജനീഗന്ധ (Rajanigandha)",
+      "odia": "ରଜନୀଗନ୍ଧା (Rajanigandha)",
+      "assamese": "ৰজনীগন্ধা (Rajnigandha)",
+      "urdu": "گل شبو (Gul-e-Shabbo)"
+    },
+    "climate": "Warm, humid to sub-humid tropical and subtropical weather with bright sunshine",
+    "soil": "Deep, rich, well-drained loams with pH 6.5 to 7.5 and high organic matter",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "15°C - 35°C",
+    "rainfall": "700 - 1500 mm",
+    "sowingInformation": "Bulbs of 2.5-3.0 cm diameter planted at 30x20 cm spacing, 5 cm deep",
+    "harvestingInformation": "Cut spikes when first 1-2 lower florets open for distant flower markets",
+    "growthDuration": "Perennial crop ratooned for 2 to 3 years",
+    "nutrientRequirements": "FYM 20 tonnes/ha, NPK 200:200:200 kg/ha in split doses",
+    "symptoms": [
+      "Galls on roots and distorted flower tips"
+    ],
+    "treatmentGuidance": [
+      "Incorporate neem cake 500 kg/ha and Paecilomyces lilacinus bio-nematicide into soil"
+    ],
+    "regions": [
+      "West Bengal",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "farmerTips": [
+      "Intercrop with Mexican Marigold (Genda); marigold root exudates naturally kill root-knot nematodes that attack tuberose bulbs."
+    ],
+    "iconType": "flower"
+  }
+]

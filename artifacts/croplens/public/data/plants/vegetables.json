@@ -1,0 +1,4323 @@
+[
+  {
+    "id": "tomato",
+    "commonName": "Tomato",
+    "scientificName": "Solanum lycopersicum",
+    "family": "Solanaceae",
+    "genus": "Solanum",
+    "species": "lycopersicum",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "टमाटर (Tamatar)",
+      "kannada": "ಟೊಮೆಟೊ (Tomato / Tamate)",
+      "tamil": "தக்காளி (Thakkali)",
+      "telugu": "టమోటా (Tamota)",
+      "marathi": "टोमॅटो (Tomato)",
+      "bengali": "টমেটো (Tomato)",
+      "gujarati": "ટામેટા (Tameta)",
+      "punjabi": "ਟਮਾਟਰ (Tamatar)",
+      "malayalam": "തക്കാളി (Thakkali)",
+      "odia": "ବିଲାତି ବାଇଗଣ (Bilati Baigana)"
+    },
+    "leafCharacteristics": "Alternate, odd-pinnately compound leaves (15-30 cm) with 5-9 ovate to oblong serrated leaflets and interspersed smaller folioles; glandular hairs secrete distinctive pungent solanaceous aroma.",
+    "stemCharacteristics": "Herbaceous, erect or sprawling/vining, branching stem densely clothed in glandular and non-glandular hairs, becoming semi-woody with age; 60 - 200 cm tall.",
+    "flowerCharacteristics": "Curved cymes of 3-12 nodding, bright yellow, star-shaped flowers; 5-6 reflexed petals and a prominent central yellow staminal cone enclosing the style.",
+    "fruitSeedCharacteristics": "Fleshy globose, oblate, or pear-shaped berry; green ripening to bright red (lycopene), orange, or yellow; 2 to many locules containing juicy placenta and numerous small flat hairy seeds.",
+    "distinguishingFeatures": "Compound serrated leaves with strong pungent glandular aroma, bright yellow reflexed star flowers with central cone, succulent red berry with green persistent calyx.",
+    "confusablePlants": [
+      {
+        "name": "Potato (Solanum tuberosum)",
+        "distinction": "Potato foliage has rounded terminal leaflets, white/purple flowers with orange-yellow anthers, and underground starchy tubers."
+      },
+      {
+        "name": "Black Nightshade / Makoi (Solanum nigrum)",
+        "distinction": "Makoi has simple leaves, tiny white star flowers, and clusters of tiny black or orange pea-sized berries."
+      }
+    ],
+    "season": "Kharif, Rabi, and Summer (Year-round under irrigation)",
+    "climate": "Warm temperate to sub-tropical; optimum fruit set between 20°C - 27°C",
+    "soil": "Well-drained fertile sandy loam to rich clay loam with high organic matter",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "18°C - 28°C (pollen becomes sterile above 35°C)",
+    "waterRequirements": "Medium; uniform moisture is essential to prevent blossom-end rot and fruit cracking",
+    "rainfall": "600 - 1000 mm",
+    "sowingInformation": "Transplant 25-30 day old nursery seedlings at 60x45cm (determinate) or 90x60cm (indeterminate staked)",
+    "harvestingInformation": "Pick at breaker/pink stage for transport, or table-ripe red stage for local fresh consumption",
+    "growthDuration": "90 - 130 days from transplanting",
+    "nutrientRequirements": "FYM 25 t/ha + N:P:K 120-150 : 80-100 : 80-100 kg/ha with calcium nitrate foliar spray at fruit swell",
+    "commonDiseases": [
+      {
+        "name": "Early Blight (Alternaria solani)",
+        "scientificPathogen": "Alternaria solani",
+        "category": "fungal",
+        "symptoms": [
+          "Concentric dark brown rings with target-board appearance on older leaves",
+          "Yellow halo surrounding necrotic spots",
+          "Stem collar rot in young seedlings"
+        ],
+        "prevention": [
+          "Crop rotation away from Solanaceae for 2 years",
+          "Stake plants and prune lower 15cm leaves to prevent soil splash"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb (2.5g/L) or Azoxystrobin (1ml/L) at first symptom appearance"
+        ],
+        "severity": "moderate"
+      },
+      {
+        "name": "Tomato Leaf Curl Virus (ToLCV)",
+        "scientificPathogen": "Tomato leaf curl begomovirus (transmitted by Bemisia tabaci whitefly)",
+        "category": "viral",
+        "symptoms": [
+          "Severe upward curling and puckering of leaves",
+          "Stunted bushy plant growth",
+          "Interveinal chlorosis and complete flower abortion"
+        ],
+        "prevention": [
+          "Install yellow sticky traps @ 15-20 per acre to monitor and trap whitefly vectors",
+          "Use nylon insect-proof net (40 mesh) in nursery"
+        ],
+        "treatmentGuidance": [
+          "Spray Acetamiprid (0.2g/L) or Spiromesifen (1ml/L) to manage vector; uproot and burn infected viral plants immediately"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Late Blight (Phytophthora infestans)",
+        "scientificPathogen": "Phytophthora infestans",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked dark lesions rapidly expanding on leaves in humid weather",
+          "White mildew growth on leaf undersides",
+          "Brown firm greasy rot on green fruits"
+        ],
+        "prevention": [
+          "Avoid overhead sprinkler irrigation in cloudy humid weather"
+        ],
+        "treatmentGuidance": [
+          "Spray Cymoxanil + Mancozeb (2g/L) or Dimethomorph (1g/L) during persistent fog/rain"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Fruit Borer (Helicoverpa armigera)",
+      "Whitefly (Bemisia tabaci)",
+      "Leaf Miner (Tuta absoluta)",
+      "Red Spider Mites"
+    ],
+    "symptoms": [
+      "Round bore holes in fruits with caterpillar droppings",
+      "Silver/white serpentine mines inside leaf tissue"
+    ],
+    "prevention": [
+      "Plant African Marigold as a trap crop (1 row marigold for every 16 rows tomato)",
+      "Install pheromone traps @ 8/acre for fruit borer",
+      "Crop rotation away from Solanaceae for 2 years",
+      "Stake plants and prune lower 15cm leaves to prevent soil splash",
+      "Install yellow sticky traps @ 15-20 per acre to monitor and trap whitefly vectors",
+      "Use nylon insect-proof net (40 mesh) in nursery",
+      "Avoid overhead sprinkler irrigation in cloudy humid weather"
+    ],
+    "treatmentGuidance": [
+      "Spray Emamectin Benzoate 5% SG (0.4g/L) or Chlorantraniliprole 18.5% SC (0.3ml/L) for borers"
+    ],
+    "uses": [
+      "Fresh culinary vegetable",
+      "Sauce, puree, paste, ketchup processing",
+      "High dietary source of Lycopene antioxidant"
+    ],
+    "regions": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Karnataka (Kolar)",
+      "Maharashtra (Nashik)",
+      "Gujarat",
+      "Odisha",
+      "West Bengal"
+    ],
+    "searchKeywords": [
+      "tomato",
+      "tamatar",
+      "thakkali",
+      "tamota",
+      "solanum lycopersicum",
+      "tameta",
+      "cherry tomato",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Drip fertigation saves 40% water and increases marketable yield by 35% compared to furrow flood irrigation"
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Compound serrated leaves with strong pungent glandular aroma, bright yellow reflexed star flowers with central cone, succulent red berry with green persistent calyx.",
+    "identificationFeatures": [
+      "Foliage: Alternate, odd-pinnately compound leaves (15-30 cm) with 5-9 ovate to oblong serrated leaflets and interspersed smaller folioles; glandular hairs secrete distinctive pungent solanaceous aroma.",
+      "Stem/Shoot: Herbaceous, erect or sprawling/vining, branching stem densely clothed in glandular and non-glandular hairs, becoming semi-woody with age; 60 - 200 cm tall.",
+      "Floral: Curved cymes of 3-12 nodding, bright yellow, star-shaped flowers; 5-6 reflexed petals and a prominent central yellow staminal cone enclosing the style.",
+      "Fruit/Seed: Fleshy globose, oblate, or pear-shaped berry; green ripening to bright red (lycopene), orange, or yellow; 2 to many locules containing juicy placenta and numerous small flat hairy seeds.",
+      "Diagnostic: Compound serrated leaves with strong pungent glandular aroma, bright yellow reflexed star flowers with central cone, succulent red berry with green persistent calyx."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Karnataka (Kolar)",
+      "Maharashtra (Nashik)",
+      "Gujarat",
+      "Odisha",
+      "West Bengal"
+    ],
+    "indianStates": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Karnataka (Kolar)",
+      "Maharashtra (Nashik)",
+      "Gujarat",
+      "Odisha",
+      "West Bengal"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Well-drained fertile sandy loam to rich clay loam with high organic matter",
+    "temperatureRange": "18°C - 28°C (pollen becomes sterile above 35°C)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 25-30 day old nursery seedlings at 60x45cm (determinate) or 90x60cm (indeterminate staked)",
+    "cultivationInformation": "Transplant 25-30 day old nursery seedlings at 60x45cm (determinate) or 90x60cm (indeterminate staked). Pick at breaker/pink stage for transport, or table-ripe red stage for local fresh consumption. Growth cycle: 90 - 130 days from transplanting. Fertilizer: FYM 25 t/ha + N:P:K 120-150 : 80-100 : 80-100 kg/ha with calcium nitrate foliar spray at fruit swell.",
+    "diseaseSymptoms": [
+      "Concentric dark brown rings with target-board appearance on older leaves",
+      "Yellow halo surrounding necrotic spots",
+      "Stem collar rot in young seedlings",
+      "Severe upward curling and puckering of leaves",
+      "Stunted bushy plant growth",
+      "Interveinal chlorosis and complete flower abortion",
+      "Water-soaked dark lesions rapidly expanding on leaves in humid weather",
+      "White mildew growth on leaf undersides",
+      "Brown firm greasy rot on green fruits"
+    ],
+    "treatment": [
+      "Spray Emamectin Benzoate 5% SG (0.4g/L) or Chlorantraniliprole 18.5% SC (0.3ml/L) for borers",
+      "Foliar spray with Mancozeb (2.5g/L) or Azoxystrobin (1ml/L) at first symptom appearance",
+      "Spray Acetamiprid (0.2g/L) or Spiromesifen (1ml/L) to manage vector; uproot and burn infected viral plants immediately",
+      "Spray Cymoxanil + Mancozeb (2g/L) or Dimethomorph (1g/L) during persistent fog/rain"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Tomato",
+      "Solanum lycopersicum",
+      "tomato",
+      "tamatar",
+      "thakkali",
+      "tamota",
+      "solanum lycopersicum",
+      "tameta",
+      "cherry tomato",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "tomato",
+      "tamatar",
+      "thakkali",
+      "tamota",
+      "solanum lycopersicum",
+      "tameta",
+      "cherry tomato",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Tomato",
+        "description": "Alternate, odd-pinnately compound leaves (15-30 cm) with 5-9 ovate to oblong serrated leaflets and interspersed smaller folioles; glandular hairs secrete distinctive pungent solanaceous aroma."
+      },
+      "hi": {
+        "commonName": "टमाटर (Tamatar)",
+        "description": "टमाटर (Tamatar) - वैज्ञानिक नाम: Solanum lycopersicum।"
+      },
+      "kn": {
+        "commonName": "ಟೊಮೆಟೊ (Tomato / Tamate)",
+        "description": "ಟೊಮೆಟೊ (Tomato / Tamate) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Solanum lycopersicum।"
+      },
+      "ta": {
+        "commonName": "தக்காளி (Thakkali)",
+        "description": "தக்காளி (Thakkali) - அறிவியல் பெயர்: Solanum lycopersicum."
+      },
+      "te": {
+        "commonName": "టమోటా (Tamota)",
+        "description": "టమోటా (Tamota) - శాస్త్రీయ నామం: Solanum lycopersicum."
+      },
+      "ml": {
+        "commonName": "തക്കാളി (Thakkali)",
+        "description": "തക്കാളി (Thakkali) - ശാസ്ത്രീയ നാമം: Solanum lycopersicum."
+      },
+      "mr": {
+        "commonName": "टोमॅटो (Tomato)",
+        "description": "टोमॅटो (Tomato) - शास्त्रीय नाव: Solanum lycopersicum।"
+      },
+      "gu": {
+        "commonName": "ટામેટા (Tameta)",
+        "description": "ટામેટા (Tameta) - વૈજ્ઞાનિક નામ: Solanum lycopersicum।"
+      },
+      "bn": {
+        "commonName": "টমেটো (Tomato)",
+        "description": "টমেটো (Tomato) - বৈজ্ঞানিক নাম: Solanum lycopersicum।"
+      },
+      "pa": {
+        "commonName": "ਟਮਾਟਰ (Tamatar)",
+        "description": "ਟਮਾਟਰ (Tamatar) - ਵਿਗਿਆਨਕ ਨਾਮ: Solanum lycopersicum।"
+      },
+      "as": {
+        "commonName": "Tomato",
+        "description": "Tomato - বৈজ্ঞানিক নাম: Solanum lycopersicum।"
+      },
+      "or": {
+        "commonName": "ବିଲାତି ବାଇଗଣ (Bilati Baigana)",
+        "description": "ବିଲାତି ବାଇଗଣ (Bilati Baigana) - ବୈଜ୍ଞାନିକ ନାମ: Solanum lycopersicum।"
+      },
+      "ur": {
+        "commonName": "Tomato",
+        "description": "Tomato - سائنسی نام: Solanum lycopersicum۔"
+      },
+      "ks": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "kok": {
+        "commonName": "टोमॅटो (Tomato)",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "ne": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "sa": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "mai": {
+        "commonName": "टमाटर (Tamatar)",
+        "description": "टमाटर (Tamatar) (Solanum lycopersicum)"
+      },
+      "mni": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "brx": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "doi": {
+        "commonName": "ਟਮਾਟਰ (Tamatar)",
+        "description": "Tomato (Solanum lycopersicum)"
+      },
+      "sat": {
+        "commonName": "Tomato",
+        "description": "Tomato (Solanum lycopersicum)"
+      }
+    }
+  },
+  {
+    "id": "potato",
+    "commonName": "Potato",
+    "scientificName": "Solanum tuberosum",
+    "family": "Solanaceae",
+    "genus": "Solanum",
+    "species": "tuberosum",
+    "category": "Vegetable",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "आलू (Aloo)",
+      "kannada": "ಆಲೂಗಡ್ಡೆ (Aaloogadde)",
+      "tamil": "உருளைக்கிழங்கு (Urulaikizhangu)",
+      "telugu": "బంగాళాదుంప (Bangaladumpa)",
+      "marathi": "बटाटा (Batata)",
+      "bengali": "আলু (Alu)",
+      "gujarati": "બટાકા (Bataka)",
+      "punjabi": "ਆਲੂ (Aloo)",
+      "malayalam": "ഉരുളക്കിഴങ്ങ് (Urulakizhangu)",
+      "odia": "ଆଳୁ (Alu)"
+    },
+    "season": "Rabi (Oct - Nov planting, harvest Jan - March)",
+    "climate": "Cool climate with bright sunny days and cool nights; tuberization requires night temp 15°C - 20°C",
+    "soil": "Well-aerated, loose, fertile sandy loam with high organic matter; free from stones and clods",
+    "preferredPh": "5.2 - 6.4 (slightly acidic soil prevents potato scab)",
+    "temperature": "15°C - 24°C (tuberization completely stops if soil temperature exceeds 29°C)",
+    "waterRequirements": "Medium; light, frequent irrigations (5-7 days interval); 450-600 mm",
+    "rainfall": "300 - 500 mm",
+    "sowingInformation": "Plant certified, sprouted seed tubers (30-40g each) with 2-3 eyes on ridges at 60x20cm spacing at 5-7cm depth",
+    "harvestingInformation": "Dehaulm (cut foliage) 10-12 days before harvest to allow skin to harden; dig tubers carefully without bruising",
+    "growthDuration": "75 - 90 days (early varieties) or 100 - 120 days (main crop)",
+    "nutrientRequirements": "FYM 25-30 t/ha + N:P:K 150-180 : 80-100 : 100-120 kg/ha; apply full P & K and half N as basal",
+    "commonDiseases": [
+      {
+        "name": "Late Blight (Phytophthora infestans)",
+        "scientificPathogen": "Phytophthora infestans",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked dark irregular spots rapidly expanding from leaf tips and margins",
+          "White powdery mildew ring on the underside of leaves during morning dew",
+          "Tuber rot with dry brownish granular decay under skin"
+        ],
+        "prevention": [
+          "Use certified disease-free seed tubers from hills or seed plot scheme (Kufri Jyoti, Kufri Pukhraj)",
+          "Spray preventive Mancozeb (2.5g/L) before canopy closure"
+        ],
+        "treatmentGuidance": [
+          "Spray Metalaxyl + Mancozeb (2.5g/L) or Cymoxanil + Mancozeb (2g/L) at first blight forecasting alert"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Early Blight (Alternaria solani)",
+        "scientificPathogen": "Alternaria solani",
+        "category": "fungal",
+        "symptoms": [
+          "Dark brown angular spots with characteristic concentric rings on mature leaves",
+          "Lower leaves turn yellow and drop prematurely"
+        ],
+        "prevention": [
+          "Maintain balanced potash nutrition and avoid moisture stress"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Propineb (2g/L) or Difenoconazole (0.5ml/L)"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Potato Tuber Moth (Phthorimaea operculella)",
+      "Aphids (Myzus persicae - viral vectors)",
+      "Cutworms",
+      "White Grubs"
+    ],
+    "symptoms": [
+      "Mined leaves and gallery tunneling inside stored tubers",
+      "Seedlings cut near soil level during night"
+    ],
+    "prevention": [
+      "Thorough earthing up at 30 and 45 days so tubers are covered by at least 5cm soil to block moth oviposition",
+      "Use certified disease-free seed tubers from hills or seed plot scheme (Kufri Jyoti, Kufri Pukhraj)",
+      "Spray preventive Mancozeb (2.5g/L) before canopy closure",
+      "Maintain balanced potash nutrition and avoid moisture stress"
+    ],
+    "treatmentGuidance": [
+      "Cover stored seed potatoes with 2.5cm layer of dry Lantana or Eucalyptus leaves to deter tuber moths"
+    ],
+    "uses": [
+      "Universal staple root vegetable consumed across all Indian households",
+      "Potato chips, French fries, starch, and dehydrated flakes manufacturing"
+    ],
+    "regions": [
+      "Uttar Pradesh (largest producer)",
+      "West Bengal",
+      "Bihar",
+      "Gujarat (Deesa - high tech potato hub)",
+      "Punjab",
+      "Madhya Pradesh",
+      "Karnataka (Hassan)"
+    ],
+    "searchKeywords": [
+      "potato",
+      "aloo",
+      "batata",
+      "aaloogadde",
+      "urulaikizhangu",
+      "bangaladumpa",
+      "alu",
+      "solanum tuberosum",
+      "kufri",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Earthing up is the most critical cultural operation in potato farming; it protects developing tubers from sun-greening (solanine formation) and tuber moth attacks"
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Potato (Solanum tuberosum) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Uttar Pradesh (largest producer)",
+      "West Bengal",
+      "Bihar",
+      "Gujarat (Deesa - high tech potato hub)",
+      "Punjab",
+      "Madhya Pradesh",
+      "Karnataka (Hassan)"
+    ],
+    "indianStates": [
+      "Uttar Pradesh (largest producer)",
+      "West Bengal",
+      "Bihar",
+      "Gujarat (Deesa - high tech potato hub)",
+      "Punjab",
+      "Madhya Pradesh",
+      "Karnataka (Hassan)"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Well-aerated, loose, fertile sandy loam with high organic matter; free from stones and clods",
+    "temperatureRange": "15°C - 24°C (tuberization completely stops if soil temperature exceeds 29°C)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant certified, sprouted seed tubers (30-40g each) with 2-3 eyes on ridges at 60x20cm spacing at 5-7cm depth",
+    "cultivationInformation": "Plant certified, sprouted seed tubers (30-40g each) with 2-3 eyes on ridges at 60x20cm spacing at 5-7cm depth. Dehaulm (cut foliage) 10-12 days before harvest to allow skin to harden; dig tubers carefully without bruising. Growth cycle: 75 - 90 days (early varieties) or 100 - 120 days (main crop). Fertilizer: FYM 25-30 t/ha + N:P:K 150-180 : 80-100 : 100-120 kg/ha; apply full P & K and half N as basal.",
+    "diseaseSymptoms": [
+      "Water-soaked dark irregular spots rapidly expanding from leaf tips and margins",
+      "White powdery mildew ring on the underside of leaves during morning dew",
+      "Tuber rot with dry brownish granular decay under skin",
+      "Dark brown angular spots with characteristic concentric rings on mature leaves",
+      "Lower leaves turn yellow and drop prematurely"
+    ],
+    "treatment": [
+      "Cover stored seed potatoes with 2.5cm layer of dry Lantana or Eucalyptus leaves to deter tuber moths",
+      "Spray Metalaxyl + Mancozeb (2.5g/L) or Cymoxanil + Mancozeb (2g/L) at first blight forecasting alert",
+      "Foliar spray with Propineb (2g/L) or Difenoconazole (0.5ml/L)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Potato",
+      "Solanum tuberosum",
+      "potato",
+      "aloo",
+      "batata",
+      "aaloogadde",
+      "urulaikizhangu",
+      "bangaladumpa",
+      "alu",
+      "solanum tuberosum",
+      "kufri",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "potato",
+      "aloo",
+      "batata",
+      "aaloogadde",
+      "urulaikizhangu",
+      "bangaladumpa",
+      "alu",
+      "solanum tuberosum",
+      "kufri",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "hi": {
+        "commonName": "आलू (Aloo)",
+        "description": "आलू (Aloo) - वैज्ञानिक नाम: Solanum tuberosum।"
+      },
+      "kn": {
+        "commonName": "ಆಲೂಗಡ್ಡೆ (Aaloogadde)",
+        "description": "ಆಲೂಗಡ್ಡೆ (Aaloogadde) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Solanum tuberosum।"
+      },
+      "ta": {
+        "commonName": "உருளைக்கிழங்கு (Urulaikizhangu)",
+        "description": "உருளைக்கிழங்கு (Urulaikizhangu) - அறிவியல் பெயர்: Solanum tuberosum."
+      },
+      "te": {
+        "commonName": "బంగాళాదుంప (Bangaladumpa)",
+        "description": "బంగాళాదుంప (Bangaladumpa) - శాస్త్రీయ నామం: Solanum tuberosum."
+      },
+      "ml": {
+        "commonName": "ഉരുളക്കിഴങ്ങ് (Urulakizhangu)",
+        "description": "ഉരുളക്കിഴങ്ങ് (Urulakizhangu) - ശാസ്ത്രീയ നാമം: Solanum tuberosum."
+      },
+      "mr": {
+        "commonName": "बटाटा (Batata)",
+        "description": "बटाटा (Batata) - शास्त्रीय नाव: Solanum tuberosum।"
+      },
+      "gu": {
+        "commonName": "બટાકા (Bataka)",
+        "description": "બટાકા (Bataka) - વૈજ્ઞાનિક નામ: Solanum tuberosum।"
+      },
+      "bn": {
+        "commonName": "আলু (Alu)",
+        "description": "আলু (Alu) - বৈজ্ঞানিক নাম: Solanum tuberosum।"
+      },
+      "pa": {
+        "commonName": "ਆਲੂ (Aloo)",
+        "description": "ਆਲੂ (Aloo) - ਵਿਗਿਆਨਕ ਨਾਮ: Solanum tuberosum।"
+      },
+      "as": {
+        "commonName": "Potato",
+        "description": "Potato - বৈজ্ঞানিক নাম: Solanum tuberosum।"
+      },
+      "or": {
+        "commonName": "ଆଳୁ (Alu)",
+        "description": "ଆଳୁ (Alu) - ବୈଜ୍ଞାନିକ ନାମ: Solanum tuberosum।"
+      },
+      "ur": {
+        "commonName": "Potato",
+        "description": "Potato - سائنسی نام: Solanum tuberosum۔"
+      },
+      "ks": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "kok": {
+        "commonName": "बटाटा (Batata)",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "ne": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "sa": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "mai": {
+        "commonName": "आलू (Aloo)",
+        "description": "आलू (Aloo) (Solanum tuberosum)"
+      },
+      "mni": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "brx": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "doi": {
+        "commonName": "ਆਲੂ (Aloo)",
+        "description": "Potato (Solanum tuberosum)"
+      },
+      "sat": {
+        "commonName": "Potato",
+        "description": "Potato (Solanum tuberosum)"
+      }
+    }
+  },
+  {
+    "id": "onion",
+    "commonName": "Onion",
+    "scientificName": "Allium cepa",
+    "family": "Amaryllidaceae (Alliaceae)",
+    "genus": "Allium",
+    "species": "cepa",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "प्याज़ (Pyaz)",
+      "kannada": "ಈರುಳ್ಳಿ (Eerulli)",
+      "tamil": "வெங்காயம் (Vengayam)",
+      "telugu": "ఉల్లిపాయ (Ullipaya)",
+      "marathi": "कांदा (Kanda)",
+      "bengali": "পেঁয়াজ (Peyaj)",
+      "gujarati": "ડુંગળી / કાંદા (Dungli / Kanda)",
+      "punjabi": "ਗੰਢਾ / ਪਿਆਜ਼ (Gandha / Pyaz)",
+      "malayalam": "സവാള / ഉള്ളി (Savala / Ulli)",
+      "odia": "ପିଆଜ (Piaja)"
+    },
+    "season": "Kharif (June - Nov), Late Kharif (Aug - Feb), Rabi (Oct - May)",
+    "climate": "Mild climate without extreme heat or severe cold; requires cool vegetative stage and warm dry weather for bulb maturity",
+    "soil": "Rich, well-drained, loose sandy loam or red loam rich in humus; avoid heavy clay that hinders bulb expansion",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "13°C - 24°C (bulb development requires 20°C - 25°C with 10-12 hours photoperiod)",
+    "waterRequirements": "Medium; requires 12-15 light irrigations; stop watering 10-15 days prior to harvest",
+    "rainfall": "650 - 750 mm",
+    "sowingInformation": "Transplant 6-7 week old nursery seedlings in flat beds or broad bed furrows (BBF) at 15x10cm spacing",
+    "harvestingInformation": "Harvest when 50% of the field shows top neck fall (foliage yellowing and lodging naturally); cure under shade for 10-12 days",
+    "growthDuration": "110 - 140 days",
+    "nutrientRequirements": "FYM 20 t/ha + N:P:K 100-120 : 50 : 60-80 kg/ha + Sulphur (30 kg/ha for pungency and storage quality)",
+    "commonDiseases": [
+      {
+        "name": "Purple Blotch (Alternaria porri)",
+        "scientificPathogen": "Alternaria porri",
+        "category": "fungal",
+        "symptoms": [
+          "Small sunken whitish spots turning purple-brown with dark concentric rings on foliage and flower stalks",
+          "Leaves break at lesion point and dry out from tip downward"
+        ],
+        "prevention": [
+          "Seed treatment with Thiram (3g/kg)",
+          "Crop rotation and avoiding high density planting"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb (2.5g/L) or Tebuconazole (1ml/L) + non-ionic sticker (Triton/Sandovit 0.5ml/L)"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Basal Rot / Damping Off (Fusarium oxysporum f. sp. cepae)",
+        "scientificPathogen": "Fusarium oxysporum f. sp. cepae",
+        "category": "fungal",
+        "symptoms": [
+          "Progressive yellowing and drying of leaves from tip",
+          "Roots rot and turn pinkish-brown; bulb base decays during storage"
+        ],
+        "prevention": [
+          "Dip seedling roots in Trichoderma viride or Carbendazim (1g/L) before transplanting"
+        ],
+        "treatmentGuidance": [
+          "Soil drenching with Copper Oxychloride (3g/L)"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Onion Thrips (Thrips tabaci)",
+      "Head Borer (Helicoverpa armigera)",
+      "Maggots"
+    ],
+    "symptoms": [
+      "Silvery white speckled patches on leaves turning brown and curled",
+      "Central leaf whorl drying"
+    ],
+    "prevention": [
+      "Sprinkler irrigation during initial stages washes away thrips colonies",
+      "Install blue sticky traps @ 20/acre",
+      "Seed treatment with Thiram (3g/kg)",
+      "Crop rotation and avoiding high density planting",
+      "Dip seedling roots in Trichoderma viride or Carbendazim (1g/L) before transplanting"
+    ],
+    "treatmentGuidance": [
+      "Spray Spinosad 45% SC (0.3ml/L) or Fipronil 5% SC (1.5ml/L) mixed with sticker"
+    ],
+    "uses": [
+      "Essential culinary vegetable, aromatics, seasoning in nearly every Indian curry",
+      "Dehydrated onion flakes and powder for export",
+      "Rich in Quercetin and organosulfur antibacterial compounds"
+    ],
+    "regions": [
+      "Maharashtra (Nashik - onion capital of India)",
+      "Karnataka (Hubballi, Bagalkote)",
+      "Madhya Pradesh",
+      "Gujarat (Bhavnagar)",
+      "Rajasthan (Alwar)",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+    ],
+    "searchKeywords": [
+      "onion",
+      "pyaz",
+      "kanda",
+      "eerulli",
+      "vengayam",
+      "ullipaya",
+      "dungli",
+      "allium cepa",
+      "shallot",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Never apply excessive Nitrogen fertilizer close to harvest as it causes thick necks (bull necks) that rot quickly during warehouse storage"
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Onion (Allium cepa) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Maharashtra (Nashik - onion capital of India)",
+      "Karnataka (Hubballi, Bagalkote)",
+      "Madhya Pradesh",
+      "Gujarat (Bhavnagar)",
+      "Rajasthan (Alwar)",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Maharashtra (Nashik - onion capital of India)",
+      "Karnataka (Hubballi, Bagalkote)",
+      "Madhya Pradesh",
+      "Gujarat (Bhavnagar)",
+      "Rajasthan (Alwar)",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Rich, well-drained, loose sandy loam or red loam rich in humus; avoid heavy clay that hinders bulb expansion",
+    "temperatureRange": "13°C - 24°C (bulb development requires 20°C - 25°C with 10-12 hours photoperiod)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 6-7 week old nursery seedlings in flat beds or broad bed furrows (BBF) at 15x10cm spacing",
+    "cultivationInformation": "Transplant 6-7 week old nursery seedlings in flat beds or broad bed furrows (BBF) at 15x10cm spacing. Harvest when 50% of the field shows top neck fall (foliage yellowing and lodging naturally); cure under shade for 10-12 days. Growth cycle: 110 - 140 days. Fertilizer: FYM 20 t/ha + N:P:K 100-120 : 50 : 60-80 kg/ha + Sulphur (30 kg/ha for pungency and storage quality).",
+    "diseaseSymptoms": [
+      "Small sunken whitish spots turning purple-brown with dark concentric rings on foliage and flower stalks",
+      "Leaves break at lesion point and dry out from tip downward",
+      "Progressive yellowing and drying of leaves from tip",
+      "Roots rot and turn pinkish-brown; bulb base decays during storage"
+    ],
+    "treatment": [
+      "Spray Spinosad 45% SC (0.3ml/L) or Fipronil 5% SC (1.5ml/L) mixed with sticker",
+      "Foliar spray with Mancozeb (2.5g/L) or Tebuconazole (1ml/L) + non-ionic sticker (Triton/Sandovit 0.5ml/L)",
+      "Soil drenching with Copper Oxychloride (3g/L)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Onion",
+      "Allium cepa",
+      "onion",
+      "pyaz",
+      "kanda",
+      "eerulli",
+      "vengayam",
+      "ullipaya",
+      "dungli",
+      "allium cepa",
+      "shallot",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "onion",
+      "pyaz",
+      "kanda",
+      "eerulli",
+      "vengayam",
+      "ullipaya",
+      "dungli",
+      "allium cepa",
+      "shallot",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "hi": {
+        "commonName": "प्याज़ (Pyaz)",
+        "description": "प्याज़ (Pyaz) - वैज्ञानिक नाम: Allium cepa।"
+      },
+      "kn": {
+        "commonName": "ಈರುಳ್ಳಿ (Eerulli)",
+        "description": "ಈರುಳ್ಳಿ (Eerulli) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Allium cepa।"
+      },
+      "ta": {
+        "commonName": "வெங்காயம் (Vengayam)",
+        "description": "வெங்காயம் (Vengayam) - அறிவியல் பெயர்: Allium cepa."
+      },
+      "te": {
+        "commonName": "ఉల్లిపాయ (Ullipaya)",
+        "description": "ఉల్లిపాయ (Ullipaya) - శాస్త్రీయ నామం: Allium cepa."
+      },
+      "ml": {
+        "commonName": "സവാള / ഉള്ളി (Savala / Ulli)",
+        "description": "സവാള / ഉള്ളി (Savala / Ulli) - ശാസ്ത്രീയ നാമം: Allium cepa."
+      },
+      "mr": {
+        "commonName": "कांदा (Kanda)",
+        "description": "कांदा (Kanda) - शास्त्रीय नाव: Allium cepa।"
+      },
+      "gu": {
+        "commonName": "ડુંગળી / કાંદા (Dungli / Kanda)",
+        "description": "ડુંગળી / કાંદા (Dungli / Kanda) - વૈજ્ઞાનિક નામ: Allium cepa।"
+      },
+      "bn": {
+        "commonName": "পেঁয়াজ (Peyaj)",
+        "description": "পেঁয়াজ (Peyaj) - বৈজ্ঞানিক নাম: Allium cepa।"
+      },
+      "pa": {
+        "commonName": "ਗੰਢਾ / ਪਿਆਜ਼ (Gandha / Pyaz)",
+        "description": "ਗੰਢਾ / ਪਿਆਜ਼ (Gandha / Pyaz) - ਵਿਗਿਆਨਕ ਨਾਮ: Allium cepa।"
+      },
+      "as": {
+        "commonName": "Onion",
+        "description": "Onion - বৈজ্ঞানিক নাম: Allium cepa।"
+      },
+      "or": {
+        "commonName": "ପିଆଜ (Piaja)",
+        "description": "ପିଆଜ (Piaja) - ବୈଜ୍ଞାନିକ ନାମ: Allium cepa।"
+      },
+      "ur": {
+        "commonName": "Onion",
+        "description": "Onion - سائنسی نام: Allium cepa۔"
+      },
+      "ks": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "kok": {
+        "commonName": "कांदा (Kanda)",
+        "description": "Onion (Allium cepa)"
+      },
+      "ne": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "sa": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "mai": {
+        "commonName": "प्याज़ (Pyaz)",
+        "description": "प्याज़ (Pyaz) (Allium cepa)"
+      },
+      "mni": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "brx": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      },
+      "doi": {
+        "commonName": "ਗੰਢਾ / ਪਿਆਜ਼ (Gandha / Pyaz)",
+        "description": "Onion (Allium cepa)"
+      },
+      "sat": {
+        "commonName": "Onion",
+        "description": "Onion (Allium cepa)"
+      }
+    }
+  },
+  {
+    "id": "brinjal",
+    "commonName": "Brinjal / Eggplant / Aubergine",
+    "scientificName": "Solanum melongena",
+    "family": "Solanaceae",
+    "genus": "Solanum",
+    "species": "melongena",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "बैंगन (Baingan)",
+      "kannada": "ಬದನೆಕಾಯಿ (Badanekaayi)",
+      "tamil": "கத்தரிக்காய் (Katharikaai)",
+      "telugu": "వంకాయ (Vankaaya)",
+      "marathi": "वांगे (Vange)",
+      "bengali": "বেগুন (Begun)",
+      "gujarati": "રીંગણ (Ringan)",
+      "punjabi": "ਬੈਂਗਣ (Baingan)",
+      "malayalam": "വഴുതനങ്ങ (Vazhuthananga)",
+      "odia": "ବାଇଗଣ (Baigana)"
+    },
+    "leafCharacteristics": "Large, alternate, ovate to oblong-ovate leaves with sinuate-lobed margins; densely covered with star-like (stellate) hairs, often prickly on veins.",
+    "stemCharacteristics": "Herbaceous to semi-woody, erect, branched bushy stem, 60 - 120 cm tall; often armed with sharp spines/prickles.",
+    "flowerCharacteristics": "Solitary or clustered flowers in leaf axils; 5-lobed violet, purple, or bluish-white star-shaped corolla with prominent yellow central staminal cone.",
+    "fruitSeedCharacteristics": "Large fleshy berry, oval, round, oblong, or slender cylindrical; glossy deep purple, green, white, or striped; persistent fleshy green calyx; numerous small soft flat seeds.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Purple star-shaped flowers with bright yellow central anther cone, spiny/stellate hairy leaves, glossy purple or green fleshy fruit with persistent calyx.",
+    "confusablePlants": [
+      {
+        "name": "Wild Brinjal / Kantakari (Solanum surattense)",
+        "distinction": "Kantakari is a deeply prickly prostrate weed with yellow spiny fruits and blue flowers, not a tall cultivated vegetable bush."
+      },
+      {
+        "name": "Tomato (Solanum lycopersicum)",
+        "distinction": "Tomato has compound pinnate leaves with a pungent scent and yellow flowers, unlike broad simple leaves and purple flowers of brinjal."
+      }
+    ],
+    "season": "Year-round in three overlapping seasons: Kharif (June-July), Rabi (October-November), Summer (February-March)",
+    "climate": "Warm-season crop; sensitive to severe frost and continuous cold cloudy weather",
+    "soil": "Fertile, deep, well-drained silt loam to clay loam rich in organic matter",
+    "preferredPh": "5.5 - 6.8",
+    "temperature": "21°C - 30°C",
+    "waterRequirements": "Moderate to High (500 - 700 mm); regular irrigation at 4-6 day intervals",
+    "rainfall": "600 - 900 mm",
+    "sowingInformation": "Nursery bed sowing followed by transplanting 30-35 day seedlings at 60cm x 60cm or 75cm x 60cm; seed rate 350-400 g/ha (hybrids 150-200 g/ha)",
+    "harvestingInformation": "Harvest when fruits reach full size with high gloss; harvest before seeds harden and flesh becomes spongy or bitter",
+    "growthDuration": "120 - 160 days (multiple pickings for 2-3 months)",
+    "nutrientRequirements": "N: 100-120 kg, P2O5: 60-80 kg, K2O: 60 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Little Leaf Disease",
+        "scientificPathogen": "Phytoplasma (vectored by Leafhopper Hishimonus phycitis)",
+        "category": "bacterial",
+        "symptoms": [
+          "Extreme reduction in leaf size (tiny, narrow, clustering leaves)",
+          "Shortened internodes leading to dense bushy broom appearance and complete sterile flower failure"
+        ],
+        "prevention": [
+          "Rogue out and destroy infected plants immediately",
+          "Dip seedling roots in Tetracycline 500 ppm before transplanting"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Imidacloprid 17.8% SL @ 0.3ml/L or Dimethoate 30% EC @ 1.7ml/L to control the leafhopper vector"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Bacterial Wilt",
+        "scientificPathogen": "Ralstonia solanacearum",
+        "category": "bacterial",
+        "symptoms": [
+          "Rapid wilting of foliage without yellowing; milky white bacterial streaming from stem cut in clear water"
+        ],
+        "prevention": [
+          "Sow wilt-resistant varieties (Pusa Purple Cluster, Pant Rituraj, Utkal Anushree)",
+          "Soil solarization and crop rotation with corn"
+        ],
+        "treatmentGuidance": [
+          "Drench soil with Streptocycline @ 0.1g/L + Copper Oxychloride @ 2.5g/L at early infection spots"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Shoot and Fruit Borer (Leucinodes orbonalis)",
+      "Epilachna Beetle",
+      "Whitefly",
+      "Red Spider Mite"
+    ],
+    "symptoms": [
+      "Wilting and drooping of tender terminal shoots; bore holes in fruits plugged with caterpillar frass"
+    ],
+    "prevention": [
+      "Clip and destroy wilted shoots weekly; install pheromone traps (Lucin-lure) @ 25/ha",
+      "Rogue out and destroy infected plants immediately",
+      "Dip seedling roots in Tetracycline 500 ppm before transplanting",
+      "Sow wilt-resistant varieties (Pusa Purple Cluster, Pant Rituraj, Utkal Anushree)",
+      "Soil solarization and crop rotation with corn"
+    ],
+    "treatmentGuidance": [
+      "Spray Chlorantraniliprole 18.5% SC @ 0.4 ml/L or Emamectin Benzoate 5% SG @ 0.4 g/L or Spinosad 45% SC @ 0.3 ml/L alternately"
+    ],
+    "uses": [
+      "Major daily vegetable: Baingan bharta, sambar, gutti vankaya, stuffed bharwa baingan, beguni",
+      "Rich in anthocyanin antioxidants (nasunin in purple peel) and dietary fiber"
+    ],
+    "regions": [
+      "West Bengal",
+      "Odisha",
+      "Gujarat",
+      "Bihar",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Andhra Pradesh"
+    ],
+    "searchKeywords": [
+      "brinjal",
+      "eggplant",
+      "baingan",
+      "badanekaayi",
+      "katharikaai",
+      "vankaaya",
+      "solanum melongena",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Regularly clip and drop drooping shoots containing shoot borer caterpillars into kerosene water every week to keep 80% fruit borer damage in check without heavy spraying."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Purple star-shaped flowers with bright yellow central anther cone, spiny/stellate hairy leaves, glossy purple or green fleshy fruit with persistent calyx.",
+    "identificationFeatures": [
+      "Foliage: Large, alternate, ovate to oblong-ovate leaves with sinuate-lobed margins; densely covered with star-like (stellate) hairs, often prickly on veins.",
+      "Stem/Shoot: Herbaceous to semi-woody, erect, branched bushy stem, 60 - 120 cm tall; often armed with sharp spines/prickles.",
+      "Floral: Solitary or clustered flowers in leaf axils; 5-lobed violet, purple, or bluish-white star-shaped corolla with prominent yellow central staminal cone.",
+      "Fruit/Seed: Large fleshy berry, oval, round, oblong, or slender cylindrical; glossy deep purple, green, white, or striped; persistent fleshy green calyx; numerous small soft flat seeds.",
+      "Diagnostic: Purple star-shaped flowers with bright yellow central anther cone, spiny/stellate hairy leaves, glossy purple or green fleshy fruit with persistent calyx."
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "West Bengal",
+      "Odisha",
+      "Gujarat",
+      "Bihar",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Andhra Pradesh"
+    ],
+    "indianStates": [
+      "West Bengal",
+      "Odisha",
+      "Gujarat",
+      "Bihar",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Andhra Pradesh"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, deep, well-drained silt loam to clay loam rich in organic matter",
+    "temperatureRange": "21°C - 30°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Nursery bed sowing followed by transplanting 30-35 day seedlings at 60cm x 60cm or 75cm x 60cm; seed rate 350-400 g/ha (hybrids 150-200 g/ha)",
+    "cultivationInformation": "Nursery bed sowing followed by transplanting 30-35 day seedlings at 60cm x 60cm or 75cm x 60cm; seed rate 350-400 g/ha (hybrids 150-200 g/ha). Harvest when fruits reach full size with high gloss; harvest before seeds harden and flesh becomes spongy or bitter. Growth cycle: 120 - 160 days (multiple pickings for 2-3 months). Fertilizer: N: 100-120 kg, P2O5: 60-80 kg, K2O: 60 kg/ha.",
+    "diseaseSymptoms": [
+      "Extreme reduction in leaf size (tiny, narrow, clustering leaves)",
+      "Shortened internodes leading to dense bushy broom appearance and complete sterile flower failure",
+      "Rapid wilting of foliage without yellowing; milky white bacterial streaming from stem cut in clear water"
+    ],
+    "treatment": [
+      "Spray Chlorantraniliprole 18.5% SC @ 0.4 ml/L or Emamectin Benzoate 5% SG @ 0.4 g/L or Spinosad 45% SC @ 0.3 ml/L alternately",
+      "Foliar spray with Imidacloprid 17.8% SL @ 0.3ml/L or Dimethoate 30% EC @ 1.7ml/L to control the leafhopper vector",
+      "Drench soil with Streptocycline @ 0.1g/L + Copper Oxychloride @ 2.5g/L at early infection spots"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Brinjal / Eggplant / Aubergine",
+      "Solanum melongena",
+      "brinjal",
+      "eggplant",
+      "baingan",
+      "badanekaayi",
+      "katharikaai",
+      "vankaaya",
+      "solanum melongena",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "brinjal",
+      "eggplant",
+      "baingan",
+      "badanekaayi",
+      "katharikaai",
+      "vankaaya",
+      "solanum melongena",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Large, alternate, ovate to oblong-ovate leaves with sinuate-lobed margins; densely covered with star-like (stellate) hairs, often prickly on veins."
+      },
+      "hi": {
+        "commonName": "बैंगन (Baingan)",
+        "description": "बैंगन (Baingan) - वैज्ञानिक नाम: Solanum melongena।"
+      },
+      "kn": {
+        "commonName": "ಬದನೆಕಾಯಿ (Badanekaayi)",
+        "description": "ಬದನೆಕಾಯಿ (Badanekaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Solanum melongena।"
+      },
+      "ta": {
+        "commonName": "கத்தரிக்காய் (Katharikaai)",
+        "description": "கத்தரிக்காய் (Katharikaai) - அறிவியல் பெயர்: Solanum melongena."
+      },
+      "te": {
+        "commonName": "వంకాయ (Vankaaya)",
+        "description": "వంకాయ (Vankaaya) - శాస్త్రీయ నామం: Solanum melongena."
+      },
+      "ml": {
+        "commonName": "വഴുതനങ്ങ (Vazhuthananga)",
+        "description": "വഴുതനങ്ങ (Vazhuthananga) - ശാസ്ത്രീയ നാമം: Solanum melongena."
+      },
+      "mr": {
+        "commonName": "वांगे (Vange)",
+        "description": "वांगे (Vange) - शास्त्रीय नाव: Solanum melongena।"
+      },
+      "gu": {
+        "commonName": "રીંગણ (Ringan)",
+        "description": "રીંગણ (Ringan) - વૈજ્ઞાનિક નામ: Solanum melongena।"
+      },
+      "bn": {
+        "commonName": "বেগুন (Begun)",
+        "description": "বেগুন (Begun) - বৈজ্ঞানিক নাম: Solanum melongena।"
+      },
+      "pa": {
+        "commonName": "ਬੈਂਗਣ (Baingan)",
+        "description": "ਬੈਂਗਣ (Baingan) - ਵਿਗਿਆਨਕ ਨਾਮ: Solanum melongena।"
+      },
+      "as": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine - বৈজ্ঞানিক নাম: Solanum melongena।"
+      },
+      "or": {
+        "commonName": "ବାଇଗଣ (Baigana)",
+        "description": "ବାଇଗଣ (Baigana) - ବୈଜ୍ଞାନିକ ନାମ: Solanum melongena।"
+      },
+      "ur": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine - سائنسی نام: Solanum melongena۔"
+      },
+      "ks": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "kok": {
+        "commonName": "वांगे (Vange)",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "ne": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "sa": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "mai": {
+        "commonName": "बैंगन (Baingan)",
+        "description": "बैंगन (Baingan) (Solanum melongena)"
+      },
+      "mni": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "brx": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "doi": {
+        "commonName": "ਬੈਂਗਣ (Baingan)",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      },
+      "sat": {
+        "commonName": "Brinjal / Eggplant / Aubergine",
+        "description": "Brinjal / Eggplant / Aubergine (Solanum melongena)"
+      }
+    }
+  },
+  {
+    "id": "okra",
+    "commonName": "Okra / Ladyfinger / Bhindi",
+    "scientificName": "Abelmoschus esculentus",
+    "family": "Malvaceae",
+    "genus": "Abelmoschus",
+    "species": "esculentus",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "भिंडी (Bhindi)",
+      "kannada": "ಬೆಂಡೆಕಾಯಿ (Bendekaayi)",
+      "tamil": "வெண்டைக்காய் (Vendaikaai)",
+      "telugu": "బెండకాయ (Bendakaaya)",
+      "marathi": "भेंडी (Bhendi)",
+      "bengali": "ঢ্যাঁড়শ (Dherosh)",
+      "gujarati": "ભીંડા (Bhinda)",
+      "punjabi": "ਭਿੰਡੀ (Bhindi)",
+      "malayalam": "വെണ്ടയ്ക്ക (Vendakka)",
+      "odia": "ଭେଣ୍ଡି (Bhendi)"
+    },
+    "leafCharacteristics": "Large, alternate, orbicular leaves with 3-7 deep palmate lobes, coarsely toothed margins, and bristly hairs on both surfaces; long petiole.",
+    "stemCharacteristics": "Stout, erect, fibrous, hairy semi-woody stem, branching at base, 1 - 2 m tall.",
+    "flowerCharacteristics": "Large, solitary, showy cup-shaped flowers in leaf axils; 5 pale yellow or creamy petals with a deep red or purple-brown blotch at the throat.",
+    "fruitSeedCharacteristics": "Elongated, pyramidal, 5-8 ribbed, beaked capsule (pod); green to dark green (rarely red); contains mucilage and numerous spherical white/grey seeds.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Showy yellow hibiscus-like flowers with maroon throat, ribbed mucilaginous elongated green pods, palmate lobed rough leaves.",
+    "confusablePlants": [
+      {
+        "name": "Cotton (Gossypium hirsutum)",
+        "distinction": "Cotton produces round bolls that burst into white cotton lint, whereas Okra produces long edible ribbed green pods."
+      },
+      {
+        "name": "Roselle / Gongura (Hibiscus sabdariffa)",
+        "distinction": "Gongura is cultivated for its sour edible leaves and fleshy red calyces, not long ribbed edible green pods."
+      }
+    ],
+    "season": "Kharif (June-July) and Summer (February-March)",
+    "climate": "Warm humid tropical and subtropical climate; highly sensitive to cold and frost",
+    "soil": "Fertile, loose, well-drained sandy loam to clay loam rich in organic matter",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "24°C - 35°C",
+    "waterRequirements": "Moderate (400 - 500 mm); weekly irrigation in summer",
+    "rainfall": "600 - 800 mm",
+    "sowingInformation": "Direct sowing on ridges at 45cm x 30cm (Kharif) or 30cm x 15cm (Summer); seed rate 8-10 kg/ha (Kharif), 12-15 kg/ha (Summer)",
+    "harvestingInformation": "Harvest tender, crisp, non-fibrous immature pods (7-10 cm) every 2-3 days; snap tip to test tenderness",
+    "growthDuration": "90 - 110 days (harvest begins at 45-50 DAS)",
+    "nutrientRequirements": "N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Yellow Vein Mosaic Virus (YVMV)",
+        "scientificPathogen": "Bhendi yellow vein mosaic virus (vectored by Whitefly Bemisia tabaci)",
+        "category": "viral",
+        "symptoms": [
+          "Network of bright yellow veins contrasting with green leaf blade",
+          "Complete chlorosis of leaves and stunted, fibrous, yellowish-white unmarketable pods"
+        ],
+        "prevention": [
+          "Sow YVMV-resistant hybrids (Arka Anamika, Parbhani Kranti, Kashi Kranti, Varsha Uphar)",
+          "Seed treatment with Imidacloprid 70% WS @ 5g/kg"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Acetamiprid 20% SP @ 0.3g/L or Diafenthiuron @ 1g/L to control whitefly vectors"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Enation Leaf Curl Virus (ELCV)",
+        "scientificPathogen": "Bhendi enation leaf curl virus",
+        "category": "viral",
+        "symptoms": [
+          "Curling and curling upwards of leaves, enations (wart-like outgrowths) on leaf underside, severely stunted plant"
+        ],
+        "prevention": [
+          "Grow resistant cultivars (Kashi Pragati, Pusa Sawani)"
+        ],
+        "treatmentGuidance": [
+          "Manage whitefly vectors with systemic insecticides"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Shoot and Fruit Borer (Earias vittella)",
+      "Jassids / Leafhoppers (Amrasca biguttula)",
+      "Whitefly",
+      "Spider Mites"
+    ],
+    "symptoms": [
+      "Hopperburn (yellowing and downward curling of leaf margins with burnt tips from jassids); bore holes in pods"
+    ],
+    "prevention": [
+      "Install yellow sticky traps @ 20/ha; pheromone traps for Earias borer @ 10/ha",
+      "Sow YVMV-resistant hybrids (Arka Anamika, Parbhani Kranti, Kashi Kranti, Varsha Uphar)",
+      "Seed treatment with Imidacloprid 70% WS @ 5g/kg",
+      "Grow resistant cultivars (Kashi Pragati, Pusa Sawani)"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray of Thiamethoxam 25% WG @ 0.3g/L for jassids; Chlorantraniliprole 18.5% SC @ 0.3ml/L or Emamectin Benzoate @ 0.4g/L for fruit borer"
+    ],
+    "uses": [
+      "Popular vegetable: Kurkuri bhindi, bhindi masala, sambar, soup thickening agent due to natural pectin mucilage",
+      "Rich in soluble dietary fiber and folate"
+    ],
+    "regions": [
+      "Gujarat",
+      "West Bengal",
+      "Bihar",
+      "Madhya Pradesh",
+      "Odisha",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "searchKeywords": [
+      "okra",
+      "ladyfinger",
+      "bhindi",
+      "bendekaayi",
+      "vendaikaai",
+      "bendakaaya",
+      "abelmoschus esculentus",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Always harvest pods every 48 hours; leaving mature pods on the plant halts new flower production and causes premature vine aging."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Showy yellow hibiscus-like flowers with maroon throat, ribbed mucilaginous elongated green pods, palmate lobed rough leaves.",
+    "identificationFeatures": [
+      "Foliage: Large, alternate, orbicular leaves with 3-7 deep palmate lobes, coarsely toothed margins, and bristly hairs on both surfaces; long petiole.",
+      "Stem/Shoot: Stout, erect, fibrous, hairy semi-woody stem, branching at base, 1 - 2 m tall.",
+      "Floral: Large, solitary, showy cup-shaped flowers in leaf axils; 5 pale yellow or creamy petals with a deep red or purple-brown blotch at the throat.",
+      "Fruit/Seed: Elongated, pyramidal, 5-8 ribbed, beaked capsule (pod); green to dark green (rarely red); contains mucilage and numerous spherical white/grey seeds.",
+      "Diagnostic: Showy yellow hibiscus-like flowers with maroon throat, ribbed mucilaginous elongated green pods, palmate lobed rough leaves."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Gujarat",
+      "West Bengal",
+      "Bihar",
+      "Madhya Pradesh",
+      "Odisha",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Gujarat",
+      "West Bengal",
+      "Bihar",
+      "Madhya Pradesh",
+      "Odisha",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, loose, well-drained sandy loam to clay loam rich in organic matter",
+    "temperatureRange": "24°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Direct sowing on ridges at 45cm x 30cm (Kharif) or 30cm x 15cm (Summer); seed rate 8-10 kg/ha (Kharif), 12-15 kg/ha (Summer)",
+    "cultivationInformation": "Direct sowing on ridges at 45cm x 30cm (Kharif) or 30cm x 15cm (Summer); seed rate 8-10 kg/ha (Kharif), 12-15 kg/ha (Summer). Harvest tender, crisp, non-fibrous immature pods (7-10 cm) every 2-3 days; snap tip to test tenderness. Growth cycle: 90 - 110 days (harvest begins at 45-50 DAS). Fertilizer: N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha.",
+    "diseaseSymptoms": [
+      "Network of bright yellow veins contrasting with green leaf blade",
+      "Complete chlorosis of leaves and stunted, fibrous, yellowish-white unmarketable pods",
+      "Curling and curling upwards of leaves, enations (wart-like outgrowths) on leaf underside, severely stunted plant"
+    ],
+    "treatment": [
+      "Foliar spray of Thiamethoxam 25% WG @ 0.3g/L for jassids; Chlorantraniliprole 18.5% SC @ 0.3ml/L or Emamectin Benzoate @ 0.4g/L for fruit borer",
+      "Foliar spray with Acetamiprid 20% SP @ 0.3g/L or Diafenthiuron @ 1g/L to control whitefly vectors",
+      "Manage whitefly vectors with systemic insecticides"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Okra / Ladyfinger / Bhindi",
+      "Abelmoschus esculentus",
+      "okra",
+      "ladyfinger",
+      "bhindi",
+      "bendekaayi",
+      "vendaikaai",
+      "bendakaaya",
+      "abelmoschus esculentus",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "okra",
+      "ladyfinger",
+      "bhindi",
+      "bendekaayi",
+      "vendaikaai",
+      "bendakaaya",
+      "abelmoschus esculentus",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Large, alternate, orbicular leaves with 3-7 deep palmate lobes, coarsely toothed margins, and bristly hairs on both surfaces; long petiole."
+      },
+      "hi": {
+        "commonName": "भिंडी (Bhindi)",
+        "description": "भिंडी (Bhindi) - वैज्ञानिक नाम: Abelmoschus esculentus।"
+      },
+      "kn": {
+        "commonName": "ಬೆಂಡೆಕಾಯಿ (Bendekaayi)",
+        "description": "ಬೆಂಡೆಕಾಯಿ (Bendekaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Abelmoschus esculentus।"
+      },
+      "ta": {
+        "commonName": "வெண்டைக்காய் (Vendaikaai)",
+        "description": "வெண்டைக்காய் (Vendaikaai) - அறிவியல் பெயர்: Abelmoschus esculentus."
+      },
+      "te": {
+        "commonName": "బెండకాయ (Bendakaaya)",
+        "description": "బెండకాయ (Bendakaaya) - శాస్త్రీయ నామం: Abelmoschus esculentus."
+      },
+      "ml": {
+        "commonName": "വെണ്ടയ്ക്ക (Vendakka)",
+        "description": "വെണ്ടയ്ക്ക (Vendakka) - ശാസ്ത്രീയ നാമം: Abelmoschus esculentus."
+      },
+      "mr": {
+        "commonName": "भेंडी (Bhendi)",
+        "description": "भेंडी (Bhendi) - शास्त्रीय नाव: Abelmoschus esculentus।"
+      },
+      "gu": {
+        "commonName": "ભીંડા (Bhinda)",
+        "description": "ભીંડા (Bhinda) - વૈજ્ઞાનિક નામ: Abelmoschus esculentus।"
+      },
+      "bn": {
+        "commonName": "ঢ্যাঁড়শ (Dherosh)",
+        "description": "ঢ্যাঁড়শ (Dherosh) - বৈজ্ঞানিক নাম: Abelmoschus esculentus।"
+      },
+      "pa": {
+        "commonName": "ਭਿੰਡੀ (Bhindi)",
+        "description": "ਭਿੰਡੀ (Bhindi) - ਵਿਗਿਆਨਕ ਨਾਮ: Abelmoschus esculentus।"
+      },
+      "as": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi - বৈজ্ঞানিক নাম: Abelmoschus esculentus।"
+      },
+      "or": {
+        "commonName": "ଭେଣ୍ଡି (Bhendi)",
+        "description": "ଭେଣ୍ଡି (Bhendi) - ବୈଜ୍ଞାନିକ ନାମ: Abelmoschus esculentus।"
+      },
+      "ur": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi - سائنسی نام: Abelmoschus esculentus۔"
+      },
+      "ks": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "kok": {
+        "commonName": "भेंडी (Bhendi)",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "ne": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "sa": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "mai": {
+        "commonName": "भिंडी (Bhindi)",
+        "description": "भिंडी (Bhindi) (Abelmoschus esculentus)"
+      },
+      "mni": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "brx": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "doi": {
+        "commonName": "ਭਿੰਡੀ (Bhindi)",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      },
+      "sat": {
+        "commonName": "Okra / Ladyfinger / Bhindi",
+        "description": "Okra / Ladyfinger / Bhindi (Abelmoschus esculentus)"
+      }
+    }
+  },
+  {
+    "id": "cabbage",
+    "commonName": "Cabbage / Patta Gobhi",
+    "scientificName": "Brassica oleracea var. capitata",
+    "family": "Brassicaceae",
+    "genus": "Brassica",
+    "species": "oleracea",
+    "category": "Vegetable",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "पत्ता गोभी / बंद गोभी (Patta Gobhi / Bandh Gobhi)",
+      "kannada": "ಎಲೆಕೋಸು (Elekosu)",
+      "tamil": "முட்டைக்கோஸ் (Muttaikos)",
+      "telugu": "క్యాబేజీ (Cabbage)",
+      "marathi": "कोबी (Kobi)",
+      "bengali": "বাঁধাকপি (Badhakopi)",
+      "gujarati": "કોબીજ (Kobij)",
+      "punjabi": "ਬੰਦ ਗੋਭੀ (Bandh Gobhi)",
+      "malayalam": "കാബേജ് (Cabbage)",
+      "odia": "ବନ୍ଧାକୋବି (Bandhakobi)"
+    },
+    "leafCharacteristics": "Thick, fleshy, broad, glaucous blue-green leaves with prominent white veins and waxy bloom; inner leaves tightly packed into a dense compact head.",
+    "stemCharacteristics": "Short, thick, unbranched fleshy stem completely enclosed by tightly overlapping leaves.",
+    "flowerCharacteristics": "Pale yellow cruciform flowers produced only in second year (biennial bolting triggered by winter chilling).",
+    "fruitSeedCharacteristics": "Round, compact, firm vegetative terminal bud (head); smooth green, pale green, or red-purple.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Dense, spherical or flattened-round solid head of tightly overlapping waxy leaves with glaucous blue-green tone.",
+    "confusablePlants": [
+      {
+        "name": "Cauliflower (Brassica oleracea var. botrytis)",
+        "distinction": "Cauliflower forms an edible white immature flower curd surrounded by loose green wrapper leaves, not a tightly folded green leaf head."
+      },
+      {
+        "name": "Knol Khol / Kohlrabi (Brassica oleracea var. gongylodes)",
+        "distinction": "Kohlrabi produces an enlarged spherical swollen stem bulb above ground with protruding leaves, not a head of leaves."
+      }
+    ],
+    "season": "Rabi (September-October nursery, October-November transplanting, January-March harvest); year-round in Nilgiris/hills",
+    "climate": "Cool, moist climate; sensitive to sudden heat which causes loose heads and premature bolting",
+    "soil": "Fertile, deep, moisture-retentive loam to clay loam rich in organic manure",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "15°C - 20°C",
+    "waterRequirements": "Moderate to High (400 - 500 mm); regular moisture prevents head splitting",
+    "rainfall": "500 - 700 mm",
+    "sowingInformation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (late); seed rate 300-400 g/ha (hybrids 150-200 g/ha)",
+    "harvestingInformation": "Harvest when heads become firm, hard, and solid to pressure; cut with 2-3 outer wrapper leaves to protect head in transport",
+    "growthDuration": "70 - 100 days after transplanting",
+    "nutrientRequirements": "N: 120-150 kg, P2O5: 80 kg, K2O: 60-80 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Black Rot",
+        "scientificPathogen": "Xanthomonas campestris pv. campestris",
+        "category": "bacterial",
+        "symptoms": [
+          "V-shaped chlorotic to yellow lesions starting from leaf margins with base of V pointing toward leaf vein",
+          "Blackening of vascular vein strands"
+        ],
+        "prevention": [
+          "Hot water seed treatment at 50°C for 30 minutes",
+          "Crop rotation for 3 years"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Streptocycline @ 0.1g/L + Copper Oxychloride 50% WP @ 2.5g/L"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Clubroot",
+        "scientificPathogen": "Plasmodiophora brassicae",
+        "category": "fungal",
+        "symptoms": [
+          "Swollen, distorted, club-like or spindle-shaped roots resulting in daytime wilting and stunted growth"
+        ],
+        "prevention": [
+          "Apply agricultural lime to raise soil pH above 7.2",
+          "Avoid infested nursery beds"
+        ],
+        "treatmentGuidance": [
+          "Soil drenching around seedlings with Fluazinam or Carbendazim 0.1%"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Diamondback Moth (DBM - Plutella xylostella)",
+      "Cabbage Butterfly (Pieris brassicae)",
+      "Cabbage Aphid"
+    ],
+    "symptoms": [
+      "Window-pane feeding marks and skeletonized leaf holes caused by small green DBM caterpillars"
+    ],
+    "prevention": [
+      "Grow Mustard as a trap crop (2 rows of mustard for every 25 rows of cabbage); install DBM pheromone traps @ 10/ha",
+      "Hot water seed treatment at 50°C for 30 minutes",
+      "Crop rotation for 3 years",
+      "Apply agricultural lime to raise soil pH above 7.2",
+      "Avoid infested nursery beds"
+    ],
+    "treatmentGuidance": [
+      "Spray Bacillus thuringiensis (Bt) @ 1 kg/ha or Spinosad 45% SC @ 0.3 ml/L or Chlorantraniliprole 18.5% SC @ 0.3 ml/L"
+    ],
+    "uses": [
+      "Popular culinary vegetable: Patta gobhi sabzi, chow mein, coleslaw, momos, rolls, fermented sauerkraut",
+      "Rich in glucosinolates, Vitamin C, and dietary fiber"
+    ],
+    "regions": [
+      "West Bengal",
+      "Odisha",
+      "Bihar",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Himachal Pradesh"
+    ],
+    "searchKeywords": [
+      "cabbage",
+      "patta gobhi",
+      "bandh gobhi",
+      "elekosu",
+      "muttaikos",
+      "kobi",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Planting 2 rows of mustard as a trap crop around the cabbage plot lures 80% of Diamondback moths away from cabbage heads."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Dense, spherical or flattened-round solid head of tightly overlapping waxy leaves with glaucous blue-green tone.",
+    "identificationFeatures": [
+      "Foliage: Thick, fleshy, broad, glaucous blue-green leaves with prominent white veins and waxy bloom; inner leaves tightly packed into a dense compact head.",
+      "Stem/Shoot: Short, thick, unbranched fleshy stem completely enclosed by tightly overlapping leaves.",
+      "Floral: Pale yellow cruciform flowers produced only in second year (biennial bolting triggered by winter chilling).",
+      "Fruit/Seed: Round, compact, firm vegetative terminal bud (head); smooth green, pale green, or red-purple.",
+      "Diagnostic: Dense, spherical or flattened-round solid head of tightly overlapping waxy leaves with glaucous blue-green tone."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "West Bengal",
+      "Odisha",
+      "Bihar",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Himachal Pradesh"
+    ],
+    "indianStates": [
+      "West Bengal",
+      "Odisha",
+      "Bihar",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Himachal Pradesh"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, deep, moisture-retentive loam to clay loam rich in organic manure",
+    "temperatureRange": "15°C - 20°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (late); seed rate 300-400 g/ha (hybrids 150-200 g/ha)",
+    "cultivationInformation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (late); seed rate 300-400 g/ha (hybrids 150-200 g/ha). Harvest when heads become firm, hard, and solid to pressure; cut with 2-3 outer wrapper leaves to protect head in transport. Growth cycle: 70 - 100 days after transplanting. Fertilizer: N: 120-150 kg, P2O5: 80 kg, K2O: 60-80 kg/ha.",
+    "diseaseSymptoms": [
+      "V-shaped chlorotic to yellow lesions starting from leaf margins with base of V pointing toward leaf vein",
+      "Blackening of vascular vein strands",
+      "Swollen, distorted, club-like or spindle-shaped roots resulting in daytime wilting and stunted growth"
+    ],
+    "treatment": [
+      "Spray Bacillus thuringiensis (Bt) @ 1 kg/ha or Spinosad 45% SC @ 0.3 ml/L or Chlorantraniliprole 18.5% SC @ 0.3 ml/L",
+      "Foliar spray with Streptocycline @ 0.1g/L + Copper Oxychloride 50% WP @ 2.5g/L",
+      "Soil drenching around seedlings with Fluazinam or Carbendazim 0.1%"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Cabbage / Patta Gobhi",
+      "Brassica oleracea var. capitata",
+      "cabbage",
+      "patta gobhi",
+      "bandh gobhi",
+      "elekosu",
+      "muttaikos",
+      "kobi",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "cabbage",
+      "patta gobhi",
+      "bandh gobhi",
+      "elekosu",
+      "muttaikos",
+      "kobi",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Thick, fleshy, broad, glaucous blue-green leaves with prominent white veins and waxy bloom; inner leaves tightly packed into a dense compact head."
+      },
+      "hi": {
+        "commonName": "पत्ता गोभी / बंद गोभी (Patta Gobhi / Bandh Gobhi)",
+        "description": "पत्ता गोभी / बंद गोभी (Patta Gobhi / Bandh Gobhi) - वैज्ञानिक नाम: Brassica oleracea var. capitata।"
+      },
+      "kn": {
+        "commonName": "ಎಲೆಕೋಸು (Elekosu)",
+        "description": "ಎಲೆಕೋಸು (Elekosu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Brassica oleracea var. capitata।"
+      },
+      "ta": {
+        "commonName": "முட்டைக்கோஸ் (Muttaikos)",
+        "description": "முட்டைக்கோஸ் (Muttaikos) - அறிவியல் பெயர்: Brassica oleracea var. capitata."
+      },
+      "te": {
+        "commonName": "క్యాబేజీ (Cabbage)",
+        "description": "క్యాబేజీ (Cabbage) - శాస్త్రీయ నామం: Brassica oleracea var. capitata."
+      },
+      "ml": {
+        "commonName": "കാബേജ് (Cabbage)",
+        "description": "കാബേജ് (Cabbage) - ശാസ്ത്രീയ നാമം: Brassica oleracea var. capitata."
+      },
+      "mr": {
+        "commonName": "कोबी (Kobi)",
+        "description": "कोबी (Kobi) - शास्त्रीय नाव: Brassica oleracea var. capitata।"
+      },
+      "gu": {
+        "commonName": "કોબીજ (Kobij)",
+        "description": "કોબીજ (Kobij) - વૈજ્ઞાનિક નામ: Brassica oleracea var. capitata।"
+      },
+      "bn": {
+        "commonName": "বাঁধাকপি (Badhakopi)",
+        "description": "বাঁধাকপি (Badhakopi) - বৈজ্ঞানিক নাম: Brassica oleracea var. capitata।"
+      },
+      "pa": {
+        "commonName": "ਬੰਦ ਗੋਭੀ (Bandh Gobhi)",
+        "description": "ਬੰਦ ਗੋਭੀ (Bandh Gobhi) - ਵਿਗਿਆਨਕ ਨਾਮ: Brassica oleracea var. capitata।"
+      },
+      "as": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi - বৈজ্ঞানিক নাম: Brassica oleracea var. capitata।"
+      },
+      "or": {
+        "commonName": "ବନ୍ଧାକୋବି (Bandhakobi)",
+        "description": "ବନ୍ଧାକୋବି (Bandhakobi) - ବୈଜ୍ଞାନିକ ନାମ: Brassica oleracea var. capitata।"
+      },
+      "ur": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi - سائنسی نام: Brassica oleracea var. capitata۔"
+      },
+      "ks": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "kok": {
+        "commonName": "कोबी (Kobi)",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "ne": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "sa": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "mai": {
+        "commonName": "पत्ता गोभी / बंद गोभी (Patta Gobhi / Bandh Gobhi)",
+        "description": "पत्ता गोभी / बंद गोभी (Patta Gobhi / Bandh Gobhi) (Brassica oleracea var. capitata)"
+      },
+      "mni": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "brx": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "doi": {
+        "commonName": "ਬੰਦ ਗੋਭੀ (Bandh Gobhi)",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      },
+      "sat": {
+        "commonName": "Cabbage / Patta Gobhi",
+        "description": "Cabbage / Patta Gobhi (Brassica oleracea var. capitata)"
+      }
+    }
+  },
+  {
+    "id": "cauliflower",
+    "commonName": "Cauliflower / Phool Gobhi",
+    "scientificName": "Brassica oleracea var. botrytis",
+    "family": "Brassicaceae",
+    "genus": "Brassica",
+    "species": "oleracea",
+    "category": "Vegetable",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "फूल गोभी (Phool Gobhi)",
+      "kannada": "ಹೂಕೋಸು (Hookosu)",
+      "tamil": "காலிஃபிளவர் (Cauliflower)",
+      "telugu": "కాలీఫ్లవర్ (Cauliflower)",
+      "marathi": "फ्लॉवर (Flower)",
+      "bengali": "ফুলকপি (Phulkopi)",
+      "gujarati": "ફ્લાવર (Flower)",
+      "punjabi": "ਫੁੱਲ ਗੋਭੀ (Phull Gobhi)",
+      "malayalam": "കോളിഫ്ലവർ (Cauliflower)",
+      "odia": "ଫୁଲକୋବି (Phulakobi)"
+    },
+    "leafCharacteristics": "Long, erect, oblong, glaucous blue-green leaves with prominent white midrib; outer leaves spreading, inner wrapper leaves curve inwards to shade curd.",
+    "stemCharacteristics": "Short, stout, thick unbranched stem terminating in a fleshy apical meristem.",
+    "flowerCharacteristics": "Edible 'curd' is an aborted, pre-floral hypertrophied fleshy meristematic tissue clustered tightly into a dome.",
+    "fruitSeedCharacteristics": "Dense, compact, convex white to creamy dome-shaped head (curd) surrounded by green jacket leaves.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Compact snow-white to cream curd of tightly packed abortive flower shoots framed by upright blue-green wrapper leaves.",
+    "confusablePlants": [
+      {
+        "name": "Broccoli (Brassica oleracea var. italica)",
+        "distinction": "Broccoli forms a dark green or purple head made of fully differentiated, unopened flower buds on loose stalks, not a dense white aborted curd."
+      },
+      {
+        "name": "Cabbage (Brassica oleracea var. capitata)",
+        "distinction": "Cabbage produces a head of folded leaves, not a floral curd."
+      }
+    ],
+    "season": "Rabi (Early: May-Aug sowing; Mid: Sept-Oct; Late: Nov-Dec); Year-round in hill stations",
+    "climate": "Cool, moist climate with specific thermal requirements; sensitive to high temperature during curd initiation which causes riceyness and buttoning",
+    "soil": "Deep, well-drained fertile loam rich in organic matter",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "15°C - 20°C (temperature above 25°C prevents compact curd formation)",
+    "waterRequirements": "Moderate to High (400 - 500 mm); uniform soil moisture prevents curd looseness",
+    "rainfall": "500 - 750 mm",
+    "sowingInformation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (main season); seed rate 350-400 g/ha (hybrids 150-200 g/ha)",
+    "harvestingInformation": "Harvest when curds are solid, compact, white, and full sized; harvest before curd loosens, bolts, or turns ricely/purple",
+    "growthDuration": "65 - 110 days after transplanting depending on group",
+    "nutrientRequirements": "N: 120-150 kg, P2O5: 80 kg, K2O: 60 kg, Boron: 1-1.5 kg/ha, Molybdenum: 1 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Browning / Brown Rot (Boron Deficiency)",
+        "scientificPathogen": "Abiotic physiological disorder (Boron deficiency)",
+        "category": "nutrient_deficiency",
+        "symptoms": [
+          "Small water-soaked blisters on curd turning rusty brown; hollow stem with brown pith"
+        ],
+        "prevention": [
+          "Apply Borax @ 10-15 kg/ha to soil during final land preparation"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray of Solubor (Borax 20%) @ 1.5g/L at curd initiation"
+        ],
+        "severity": "moderate"
+      },
+      {
+        "name": "Whiptail (Molybdenum Deficiency)",
+        "scientificPathogen": "Abiotic physiological disorder (Molybdenum deficiency in acidic soils)",
+        "category": "nutrient_deficiency",
+        "symptoms": [
+          "Leaf blades fail to develop leaving only a bare puckered midrib resembling a whip; curd fails to form"
+        ],
+        "prevention": [
+          "Lime acidic soils to pH 6.5; apply Ammonium Molybdate @ 1 kg/ha"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Ammonium Molybdate @ 0.5g/L at 2-3 leaf stage"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Diamondback Moth (DBM)",
+      "Tobacco Caterpillar (Spodoptera litura)",
+      "Cabbage Aphid"
+    ],
+    "symptoms": [
+      "Holes in wrapper leaves, caterpillar frass contaminating white curd"
+    ],
+    "prevention": [
+      "Trap crop with Mustard; installation of pheromone traps",
+      "Apply Borax @ 10-15 kg/ha to soil during final land preparation",
+      "Lime acidic soils to pH 6.5; apply Ammonium Molybdate @ 1 kg/ha"
+    ],
+    "treatmentGuidance": [
+      "Spray Chlorantraniliprole 18.5% SC @ 0.3ml/L or Spinetoram 11.7% SC @ 0.5ml/L directed on foliage"
+    ],
+    "uses": [
+      "Staple winter vegetable: Aloo gobhi, gobhi paratha, mixed veg, pakora, Manchurian",
+      "Rich in sulforaphane, Vitamin C, and choline"
+    ],
+    "regions": [
+      "West Bengal",
+      "Bihar",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Odisha",
+      "Gujarat",
+      "Haryana",
+      "Punjab",
+      "Maharashtra"
+    ],
+    "searchKeywords": [
+      "cauliflower",
+      "phool gobhi",
+      "hookosu",
+      "phulkopi",
+      "flower",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Practice 'blanching' (tying the outer leaves over the developing curd with a rubber band 4-5 days before harvest) to block sunlight and keep curds snow-white."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Compact snow-white to cream curd of tightly packed abortive flower shoots framed by upright blue-green wrapper leaves.",
+    "identificationFeatures": [
+      "Foliage: Long, erect, oblong, glaucous blue-green leaves with prominent white midrib; outer leaves spreading, inner wrapper leaves curve inwards to shade curd.",
+      "Stem/Shoot: Short, stout, thick unbranched stem terminating in a fleshy apical meristem.",
+      "Floral: Edible 'curd' is an aborted, pre-floral hypertrophied fleshy meristematic tissue clustered tightly into a dome.",
+      "Fruit/Seed: Dense, compact, convex white to creamy dome-shaped head (curd) surrounded by green jacket leaves.",
+      "Diagnostic: Compact snow-white to cream curd of tightly packed abortive flower shoots framed by upright blue-green wrapper leaves."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "West Bengal",
+      "Bihar",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Odisha",
+      "Gujarat",
+      "Haryana",
+      "Punjab",
+      "Maharashtra"
+    ],
+    "indianStates": [
+      "West Bengal",
+      "Bihar",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Odisha",
+      "Gujarat",
+      "Haryana",
+      "Punjab",
+      "Maharashtra"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, well-drained fertile loam rich in organic matter",
+    "temperatureRange": "15°C - 20°C (temperature above 25°C prevents compact curd formation)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (main season); seed rate 350-400 g/ha (hybrids 150-200 g/ha)",
+    "cultivationInformation": "Transplant 25-30 day seedlings at 45cm x 45cm (early) or 60cm x 45cm (main season); seed rate 350-400 g/ha (hybrids 150-200 g/ha). Harvest when curds are solid, compact, white, and full sized; harvest before curd loosens, bolts, or turns ricely/purple. Growth cycle: 65 - 110 days after transplanting depending on group. Fertilizer: N: 120-150 kg, P2O5: 80 kg, K2O: 60 kg, Boron: 1-1.5 kg/ha, Molybdenum: 1 kg/ha.",
+    "diseaseSymptoms": [
+      "Small water-soaked blisters on curd turning rusty brown; hollow stem with brown pith",
+      "Leaf blades fail to develop leaving only a bare puckered midrib resembling a whip; curd fails to form"
+    ],
+    "treatment": [
+      "Spray Chlorantraniliprole 18.5% SC @ 0.3ml/L or Spinetoram 11.7% SC @ 0.5ml/L directed on foliage",
+      "Foliar spray of Solubor (Borax 20%) @ 1.5g/L at curd initiation",
+      "Foliar spray with Ammonium Molybdate @ 0.5g/L at 2-3 leaf stage"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Cauliflower / Phool Gobhi",
+      "Brassica oleracea var. botrytis",
+      "cauliflower",
+      "phool gobhi",
+      "hookosu",
+      "phulkopi",
+      "flower",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "cauliflower",
+      "phool gobhi",
+      "hookosu",
+      "phulkopi",
+      "flower",
+      "brassica oleracea",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Long, erect, oblong, glaucous blue-green leaves with prominent white midrib; outer leaves spreading, inner wrapper leaves curve inwards to shade curd."
+      },
+      "hi": {
+        "commonName": "फूल गोभी (Phool Gobhi)",
+        "description": "फूल गोभी (Phool Gobhi) - वैज्ञानिक नाम: Brassica oleracea var. botrytis।"
+      },
+      "kn": {
+        "commonName": "ಹೂಕೋಸು (Hookosu)",
+        "description": "ಹೂಕೋಸು (Hookosu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Brassica oleracea var. botrytis।"
+      },
+      "ta": {
+        "commonName": "காலிஃபிளவர் (Cauliflower)",
+        "description": "காலிஃபிளவர் (Cauliflower) - அறிவியல் பெயர்: Brassica oleracea var. botrytis."
+      },
+      "te": {
+        "commonName": "కాలీఫ్లవర్ (Cauliflower)",
+        "description": "కాలీఫ్లవర్ (Cauliflower) - శాస్త్రీయ నామం: Brassica oleracea var. botrytis."
+      },
+      "ml": {
+        "commonName": "കോളിഫ്ലവർ (Cauliflower)",
+        "description": "കോളിഫ്ലവർ (Cauliflower) - ശാസ്ത്രീയ നാമം: Brassica oleracea var. botrytis."
+      },
+      "mr": {
+        "commonName": "फ्लॉवर (Flower)",
+        "description": "फ्लॉवर (Flower) - शास्त्रीय नाव: Brassica oleracea var. botrytis।"
+      },
+      "gu": {
+        "commonName": "ફ્લાવર (Flower)",
+        "description": "ફ્લાવર (Flower) - વૈજ્ઞાનિક નામ: Brassica oleracea var. botrytis।"
+      },
+      "bn": {
+        "commonName": "ফুলকপি (Phulkopi)",
+        "description": "ফুলকপি (Phulkopi) - বৈজ্ঞানিক নাম: Brassica oleracea var. botrytis।"
+      },
+      "pa": {
+        "commonName": "ਫੁੱਲ ਗੋਭੀ (Phull Gobhi)",
+        "description": "ਫੁੱਲ ਗੋਭੀ (Phull Gobhi) - ਵਿਗਿਆਨਕ ਨਾਮ: Brassica oleracea var. botrytis।"
+      },
+      "as": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi - বৈজ্ঞানিক নাম: Brassica oleracea var. botrytis।"
+      },
+      "or": {
+        "commonName": "ଫୁଲକୋବି (Phulakobi)",
+        "description": "ଫୁଲକୋବି (Phulakobi) - ବୈଜ୍ଞାନିକ ନାମ: Brassica oleracea var. botrytis।"
+      },
+      "ur": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi - سائنسی نام: Brassica oleracea var. botrytis۔"
+      },
+      "ks": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "kok": {
+        "commonName": "फ्लॉवर (Flower)",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "ne": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "sa": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "mai": {
+        "commonName": "फूल गोभी (Phool Gobhi)",
+        "description": "फूल गोभी (Phool Gobhi) (Brassica oleracea var. botrytis)"
+      },
+      "mni": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "brx": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "doi": {
+        "commonName": "ਫੁੱਲ ਗੋਭੀ (Phull Gobhi)",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      },
+      "sat": {
+        "commonName": "Cauliflower / Phool Gobhi",
+        "description": "Cauliflower / Phool Gobhi (Brassica oleracea var. botrytis)"
+      }
+    }
+  },
+  {
+    "id": "bittergourd",
+    "commonName": "Bitter Gourd / Karela",
+    "scientificName": "Momordica charantia",
+    "family": "Cucurbitaceae",
+    "genus": "Momordica",
+    "species": "charantia",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "करेला (Karela)",
+      "kannada": "ಹಾಗಲಕಾಯಿ (Hagalakaayi)",
+      "tamil": "பாகற்காய் (Pavakkai)",
+      "telugu": "కాకరకాయ (Kakarakaya)",
+      "marathi": "कारले (Karle)",
+      "bengali": "করলা (Korola)",
+      "gujarati": "કારેલા (Karela)",
+      "punjabi": "ਕਰੇਲਾ (Karela)",
+      "malayalam": "പാവയ്ക്ക (Pavakka)",
+      "odia": "କଲରା (Kalara)"
+    },
+    "leafCharacteristics": "Simple, alternate, deeply palmately 5-9 lobed leaves (5-12 cm across) with deeply cordate base, toothed margins, and unpleasant scent when crushed.",
+    "stemCharacteristics": "Slender, grooved, 5-angled herbaceous climbing or trailing vine with unbranched tendrils in leaf axils.",
+    "flowerCharacteristics": "Solitary, bright yellow, 5-petaled flowers with a prominent circular leafy bract (bracteole) on the flower stalk; monoecious (separate male and female flowers).",
+    "fruitSeedCharacteristics": "Elongated, spindle-shaped, or oblong fruit with prominent blunt or sharp warty ridges (tubercles) on the surface; green turning bright orange-yellow when ripe; splitting to reveal red-coated seeds with momordicin bitter glycoside.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Deeply 5-7 lobed palmate leaves, bright yellow flowers with leafy circular bracteole on stalk, prominent warty ribbed bitter green fruit.",
+    "confusablePlants": [
+      {
+        "name": "Spine Gourd / Kantola (Momordica dioica)",
+        "distinction": "Kantola is a dioecious perennial tuberous vine with small dense soft spines (not warty ridges) and mild non-bitter taste."
+      }
+    ],
+    "season": "Summer (January-March) and Kharif (June-July)",
+    "climate": "Warm, humid tropical and subtropical climate; cannot tolerate frost",
+    "soil": "Well-drained fertile sandy loam to silt loam rich in organic matter",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "24°C - 35°C",
+    "waterRequirements": "Moderate (400 - 500 mm); regular irrigation prevents bitter fruit distortion",
+    "rainfall": "600 - 900 mm",
+    "sowingInformation": "Sow in basins or furrows on bower/trellis at 2m x 1m spacing; seed rate 4-5 kg/ha; soak seeds in water for 24h before sowing",
+    "harvestingInformation": "Harvest tender, dark green, firm immature fruits every 3-4 days before they turn yellow and seeds harden",
+    "growthDuration": "100 - 120 days (starts yielding 55-60 days from sowing)",
+    "nutrientRequirements": "N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Downy Mildew",
+        "scientificPathogen": "Pseudoperonospora cubensis",
+        "category": "fungal",
+        "symptoms": [
+          "Angular chlorotic yellow spots restricted by leaf veins on upper surface",
+          "Purplish-grey downy fungal felt on lower surface"
+        ],
+        "prevention": [
+          "Avoid overhead irrigation; grow on bower trellis to ensure air circulation"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Cymoxanil + Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L at first notice"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Fruit Fly (Bactrocera cucurbitae)",
+      "Epilachna Beetle",
+      "Red Pumpkin Beetle"
+    ],
+    "symptoms": [
+      "Punctures on fruits with oozing droplets; decaying rotting fruit infested with white jumping maggots"
+    ],
+    "prevention": [
+      "Install Cue-lure pheromone traps @ 20/ha; bag developing fruits with paper bags",
+      "Avoid overhead irrigation; grow on bower trellis to ensure air circulation"
+    ],
+    "treatmentGuidance": [
+      "Bait spray with Malathion 50% EC @ 2ml/L + jaggery 10g/L on borders"
+    ],
+    "uses": [
+      "Culinary: Bharwa karela, karela fry, theeyal, bitter gourd juice",
+      "Renowned anti-diabetic medicinal vegetable: Charantin, polypeptide-p, and vicine lower blood glucose"
+    ],
+    "regions": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Gujarat",
+      "Rajasthan",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "searchKeywords": [
+      "bittergourd",
+      "karela",
+      "hagalakaayi",
+      "pavakkai",
+      "kakarakaya",
+      "momordica charantia",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Trellising bitter gourd vines on a bower or wire trellis increases marketable grade-A fruit yield by over 40% and drastically reduces fruit fly damage."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Deeply 5-7 lobed palmate leaves, bright yellow flowers with leafy circular bracteole on stalk, prominent warty ribbed bitter green fruit.",
+    "identificationFeatures": [
+      "Foliage: Simple, alternate, deeply palmately 5-9 lobed leaves (5-12 cm across) with deeply cordate base, toothed margins, and unpleasant scent when crushed.",
+      "Stem/Shoot: Slender, grooved, 5-angled herbaceous climbing or trailing vine with unbranched tendrils in leaf axils.",
+      "Floral: Solitary, bright yellow, 5-petaled flowers with a prominent circular leafy bract (bracteole) on the flower stalk; monoecious (separate male and female flowers).",
+      "Fruit/Seed: Elongated, spindle-shaped, or oblong fruit with prominent blunt or sharp warty ridges (tubercles) on the surface; green turning bright orange-yellow when ripe; splitting to reveal red-coated seeds with momordicin bitter glycoside.",
+      "Diagnostic: Deeply 5-7 lobed palmate leaves, bright yellow flowers with leafy circular bracteole on stalk, prominent warty ribbed bitter green fruit."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Gujarat",
+      "Rajasthan",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Gujarat",
+      "Rajasthan",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Well-drained fertile sandy loam to silt loam rich in organic matter",
+    "temperatureRange": "24°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in basins or furrows on bower/trellis at 2m x 1m spacing; seed rate 4-5 kg/ha; soak seeds in water for 24h before sowing",
+    "cultivationInformation": "Sow in basins or furrows on bower/trellis at 2m x 1m spacing; seed rate 4-5 kg/ha; soak seeds in water for 24h before sowing. Harvest tender, dark green, firm immature fruits every 3-4 days before they turn yellow and seeds harden. Growth cycle: 100 - 120 days (starts yielding 55-60 days from sowing). Fertilizer: N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha.",
+    "diseaseSymptoms": [
+      "Angular chlorotic yellow spots restricted by leaf veins on upper surface",
+      "Purplish-grey downy fungal felt on lower surface"
+    ],
+    "treatment": [
+      "Bait spray with Malathion 50% EC @ 2ml/L + jaggery 10g/L on borders",
+      "Foliar spray with Cymoxanil + Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L at first notice"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Bitter Gourd / Karela",
+      "Momordica charantia",
+      "bittergourd",
+      "karela",
+      "hagalakaayi",
+      "pavakkai",
+      "kakarakaya",
+      "momordica charantia",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "bittergourd",
+      "karela",
+      "hagalakaayi",
+      "pavakkai",
+      "kakarakaya",
+      "momordica charantia",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Simple, alternate, deeply palmately 5-9 lobed leaves (5-12 cm across) with deeply cordate base, toothed margins, and unpleasant scent when crushed."
+      },
+      "hi": {
+        "commonName": "करेला (Karela)",
+        "description": "करेला (Karela) - वैज्ञानिक नाम: Momordica charantia।"
+      },
+      "kn": {
+        "commonName": "ಹಾಗಲಕಾಯಿ (Hagalakaayi)",
+        "description": "ಹಾಗಲಕಾಯಿ (Hagalakaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Momordica charantia।"
+      },
+      "ta": {
+        "commonName": "பாகற்காய் (Pavakkai)",
+        "description": "பாகற்காய் (Pavakkai) - அறிவியல் பெயர்: Momordica charantia."
+      },
+      "te": {
+        "commonName": "కాకరకాయ (Kakarakaya)",
+        "description": "కాకరకాయ (Kakarakaya) - శాస్త్రీయ నామం: Momordica charantia."
+      },
+      "ml": {
+        "commonName": "പാവയ്ക്ക (Pavakka)",
+        "description": "പാവയ്ക്ക (Pavakka) - ശാസ്ത്രീയ നാമം: Momordica charantia."
+      },
+      "mr": {
+        "commonName": "कारले (Karle)",
+        "description": "कारले (Karle) - शास्त्रीय नाव: Momordica charantia।"
+      },
+      "gu": {
+        "commonName": "કારેલા (Karela)",
+        "description": "કારેલા (Karela) - વૈજ્ઞાનિક નામ: Momordica charantia।"
+      },
+      "bn": {
+        "commonName": "করলা (Korola)",
+        "description": "করলা (Korola) - বৈজ্ঞানিক নাম: Momordica charantia।"
+      },
+      "pa": {
+        "commonName": "ਕਰੇਲਾ (Karela)",
+        "description": "ਕਰੇਲਾ (Karela) - ਵਿਗਿਆਨਕ ਨਾਮ: Momordica charantia।"
+      },
+      "as": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela - বৈজ্ঞানিক নাম: Momordica charantia।"
+      },
+      "or": {
+        "commonName": "କଲରା (Kalara)",
+        "description": "କଲରା (Kalara) - ବୈଜ୍ଞାନିକ ନାମ: Momordica charantia।"
+      },
+      "ur": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela - سائنسی نام: Momordica charantia۔"
+      },
+      "ks": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "kok": {
+        "commonName": "कारले (Karle)",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "ne": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "sa": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "mai": {
+        "commonName": "करेला (Karela)",
+        "description": "करेला (Karela) (Momordica charantia)"
+      },
+      "mni": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "brx": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "doi": {
+        "commonName": "ਕਰੇਲਾ (Karela)",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      },
+      "sat": {
+        "commonName": "Bitter Gourd / Karela",
+        "description": "Bitter Gourd / Karela (Momordica charantia)"
+      }
+    }
+  },
+  {
+    "id": "bottlegourd",
+    "commonName": "Bottle Gourd / Lauki / Ghiya",
+    "scientificName": "Lagenaria siceraria",
+    "family": "Cucurbitaceae",
+    "genus": "Lagenaria",
+    "species": "siceraria",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "लौकी / घिया (Lauki / Ghiya)",
+      "kannada": "ಸೋರೆಕಾಯಿ (Sorekaayi)",
+      "tamil": "சுரைக்காய் (Suraikkai)",
+      "telugu": "ఆనపకాయ / సొరకాయ (Anapakaya / Sorakaya)",
+      "marathi": "दुधी भोपळा (Dudhi Bhopla)",
+      "bengali": "লাউ (Lau)",
+      "gujarati": "દૂધી (Dudhi)",
+      "punjabi": "ਘੀਆ / ਲੌਕੀ (Ghiya / Lauki)",
+      "malayalam": "ചുരയ്ക്ക (Churakka)",
+      "odia": "ଲାଉ (Lau)"
+    },
+    "leafCharacteristics": "Large, soft, velvety, cordate to reniform leaves (15-30 cm across) with shallow lobes, wavy margins, and musky scent; long petiole with two prominent glands at junction with blade.",
+    "stemCharacteristics": "Vigorous, thick, grooved, velvety hairy climbing or trailing vine with branched tendrils; reaching 5-10 m length.",
+    "flowerCharacteristics": "Large, showy, solitary, nocturnal white flowers with 5 wrinkled petals; opening in late afternoon and evening for moth pollination.",
+    "fruitSeedCharacteristics": "Large, smooth, cylindrical, club-shaped, or round fruit with pale green skin and soft white succulent edible pulp; hardens into a woody hollow bottle/vessel when fully mature; flat rectangular seeds.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Pure white nocturnal flowers (unlike yellow flowers of most other cucurbits), two glands on petiole apex, velvety soft foliage, smooth pale green cylindrical or bottle fruits.",
+    "confusablePlants": [
+      {
+        "name": "Ash Gourd (Benincasa hispida)",
+        "distinction": "Ash gourd has yellow flowers and develops a heavy powdery white wax bloom on its fruit surface, unlike smooth wax-free bottle gourd."
+      }
+    ],
+    "season": "Summer (January-March) and Kharif (June-July)",
+    "climate": "Warm, sunny, frost-free tropical climate",
+    "soil": "Deep, fertile, well-drained sandy loam rich in organic matter",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "25°C - 35°C",
+    "waterRequirements": "Moderate to High (500 - 600 mm)",
+    "rainfall": "600 - 800 mm",
+    "sowingInformation": "Sow in pits or basins at 2.5m x 1m spacing; seed rate 3-4 kg/ha",
+    "harvestingInformation": "Harvest tender, light green, succulent fruits when skin is soft and easily pierced by thumbnail",
+    "growthDuration": "110 - 135 days (starts yielding at 50-60 DAS)",
+    "nutrientRequirements": "N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Powdery Mildew",
+        "scientificPathogen": "Podosphaera xanthii",
+        "category": "fungal",
+        "symptoms": [
+          "White talcum powder-like patches on leaves and vines leading to chlorosis and defoliation"
+        ],
+        "prevention": [
+          "Avoid overhead irrigation; grow on trellises"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Dinocap 48% EC @ 1ml/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Fruit Fly",
+      "Red Pumpkin Beetle (Aulacophora foveicollis)",
+      "Aphids"
+    ],
+    "symptoms": [
+      "Oval holes in seedling cotyledons by bright orange beetles; maggot-infested decaying fruits"
+    ],
+    "prevention": [
+      "Dusting wood ash on young seedlings; installing Cue-lure traps",
+      "Avoid overhead irrigation; grow on trellises"
+    ],
+    "treatmentGuidance": [
+      "Spray Chlorpyrifos 20% EC @ 2ml/L on seedling soil or Malathion bait spray"
+    ],
+    "uses": [
+      "Lauki sabzi, dudhi halwa, kofta, raita, fresh cooling summer juice",
+      "Matured dried shells used as resonators for Indian musical instruments (tanpura, veena, sitar) and water gourds"
+    ],
+    "regions": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Madhya Pradesh",
+      "Haryana",
+      "Punjab",
+      "West Bengal",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka"
+    ],
+    "searchKeywords": [
+      "bottlegourd",
+      "lauki",
+      "ghiya",
+      "sorekaayi",
+      "dudhi",
+      "suraikkai",
+      "lagenaria siceraria",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Do not consume bottle gourd juice if it tastes extremely bitter; severe bitterness indicates dangerous levels of cucurbitacin triterpenoid toxins."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Pure white nocturnal flowers (unlike yellow flowers of most other cucurbits), two glands on petiole apex, velvety soft foliage, smooth pale green cylindrical or bottle fruits.",
+    "identificationFeatures": [
+      "Foliage: Large, soft, velvety, cordate to reniform leaves (15-30 cm across) with shallow lobes, wavy margins, and musky scent; long petiole with two prominent glands at junction with blade.",
+      "Stem/Shoot: Vigorous, thick, grooved, velvety hairy climbing or trailing vine with branched tendrils; reaching 5-10 m length.",
+      "Floral: Large, showy, solitary, nocturnal white flowers with 5 wrinkled petals; opening in late afternoon and evening for moth pollination.",
+      "Fruit/Seed: Large, smooth, cylindrical, club-shaped, or round fruit with pale green skin and soft white succulent edible pulp; hardens into a woody hollow bottle/vessel when fully mature; flat rectangular seeds.",
+      "Diagnostic: Pure white nocturnal flowers (unlike yellow flowers of most other cucurbits), two glands on petiole apex, velvety soft foliage, smooth pale green cylindrical or bottle fruits."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Madhya Pradesh",
+      "Haryana",
+      "Punjab",
+      "West Bengal",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Madhya Pradesh",
+      "Haryana",
+      "Punjab",
+      "West Bengal",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Karnataka"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, fertile, well-drained sandy loam rich in organic matter",
+    "temperatureRange": "25°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in pits or basins at 2.5m x 1m spacing; seed rate 3-4 kg/ha",
+    "cultivationInformation": "Sow in pits or basins at 2.5m x 1m spacing; seed rate 3-4 kg/ha. Harvest tender, light green, succulent fruits when skin is soft and easily pierced by thumbnail. Growth cycle: 110 - 135 days (starts yielding at 50-60 DAS). Fertilizer: N: 80-100 kg, P2O5: 50 kg, K2O: 50 kg/ha.",
+    "diseaseSymptoms": [
+      "White talcum powder-like patches on leaves and vines leading to chlorosis and defoliation"
+    ],
+    "treatment": [
+      "Spray Chlorpyrifos 20% EC @ 2ml/L on seedling soil or Malathion bait spray",
+      "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Dinocap 48% EC @ 1ml/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Bottle Gourd / Lauki / Ghiya",
+      "Lagenaria siceraria",
+      "bottlegourd",
+      "lauki",
+      "ghiya",
+      "sorekaayi",
+      "dudhi",
+      "suraikkai",
+      "lagenaria siceraria",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "bottlegourd",
+      "lauki",
+      "ghiya",
+      "sorekaayi",
+      "dudhi",
+      "suraikkai",
+      "lagenaria siceraria",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Large, soft, velvety, cordate to reniform leaves (15-30 cm across) with shallow lobes, wavy margins, and musky scent; long petiole with two prominent glands at junction with blade."
+      },
+      "hi": {
+        "commonName": "लौकी / घिया (Lauki / Ghiya)",
+        "description": "लौकी / घिया (Lauki / Ghiya) - वैज्ञानिक नाम: Lagenaria siceraria।"
+      },
+      "kn": {
+        "commonName": "ಸೋರೆಕಾಯಿ (Sorekaayi)",
+        "description": "ಸೋರೆಕಾಯಿ (Sorekaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Lagenaria siceraria।"
+      },
+      "ta": {
+        "commonName": "சுரைக்காய் (Suraikkai)",
+        "description": "சுரைக்காய் (Suraikkai) - அறிவியல் பெயர்: Lagenaria siceraria."
+      },
+      "te": {
+        "commonName": "ఆనపకాయ / సొరకాయ (Anapakaya / Sorakaya)",
+        "description": "ఆనపకాయ / సొరకాయ (Anapakaya / Sorakaya) - శాస్త్రీయ నామం: Lagenaria siceraria."
+      },
+      "ml": {
+        "commonName": "ചുരയ്ക്ക (Churakka)",
+        "description": "ചുരയ്ക്ക (Churakka) - ശാസ്ത്രീയ നാമം: Lagenaria siceraria."
+      },
+      "mr": {
+        "commonName": "दुधी भोपळा (Dudhi Bhopla)",
+        "description": "दुधी भोपळा (Dudhi Bhopla) - शास्त्रीय नाव: Lagenaria siceraria।"
+      },
+      "gu": {
+        "commonName": "દૂધી (Dudhi)",
+        "description": "દૂધી (Dudhi) - વૈજ્ઞાનિક નામ: Lagenaria siceraria।"
+      },
+      "bn": {
+        "commonName": "লাউ (Lau)",
+        "description": "লাউ (Lau) - বৈজ্ঞানিক নাম: Lagenaria siceraria।"
+      },
+      "pa": {
+        "commonName": "ਘੀਆ / ਲੌਕੀ (Ghiya / Lauki)",
+        "description": "ਘੀਆ / ਲੌਕੀ (Ghiya / Lauki) - ਵਿਗਿਆਨਕ ਨਾਮ: Lagenaria siceraria।"
+      },
+      "as": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya - বৈজ্ঞানিক নাম: Lagenaria siceraria।"
+      },
+      "or": {
+        "commonName": "ଲାଉ (Lau)",
+        "description": "ଲାଉ (Lau) - ବୈଜ୍ଞାନିକ ନାମ: Lagenaria siceraria।"
+      },
+      "ur": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya - سائنسی نام: Lagenaria siceraria۔"
+      },
+      "ks": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "kok": {
+        "commonName": "दुधी भोपळा (Dudhi Bhopla)",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "ne": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "sa": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "mai": {
+        "commonName": "लौकी / घिया (Lauki / Ghiya)",
+        "description": "लौकी / घिया (Lauki / Ghiya) (Lagenaria siceraria)"
+      },
+      "mni": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "brx": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "doi": {
+        "commonName": "ਘੀਆ / ਲੌਕੀ (Ghiya / Lauki)",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      },
+      "sat": {
+        "commonName": "Bottle Gourd / Lauki / Ghiya",
+        "description": "Bottle Gourd / Lauki / Ghiya (Lagenaria siceraria)"
+      }
+    }
+  },
+  {
+    "id": "cucumber",
+    "commonName": "Cucumber / Kheera",
+    "scientificName": "Cucumis sativus",
+    "family": "Cucurbitaceae",
+    "genus": "Cucumis",
+    "species": "sativus",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "खीरा / ककड़ी (Kheera / Kakdi)",
+      "kannada": "ಸೌತೆಕಾಯಿ (Southekaayi)",
+      "tamil": "வெள்ளரிக்காய் (Vellarikkaai)",
+      "telugu": "దోసకాయ (Dosakaya)",
+      "marathi": "काकडी (Kakdi)",
+      "bengali": "শসা (Shosha)",
+      "gujarati": "કાકડી (Kakdi)",
+      "punjabi": "ਖੀਰਾ (Kheera)",
+      "malayalam": "വെള്ളരിക്ക (Vellarikka)",
+      "odia": "କାକୁଡ଼ି (Kakudi)"
+    },
+    "leafCharacteristics": "Alternate, triangular-ovate leaves with 3-5 sharp angular pointed lobes, rough scabrid hairy surface, and deeply cordate base.",
+    "stemCharacteristics": "Rough, bristly, 4-5 angled climbing or trailing herbaceous vine with simple unbranched tendrils.",
+    "flowerCharacteristics": "Small yellow flowers (2-3 cm) with 5 crinkled petals; monoecious (staminate in clusters, pistillate solitary with inferior bristly ovary).",
+    "fruitSeedCharacteristics": "Elongated, cylindrical berry (pepo) with smooth, ribbed, or prickly green skin; crisp watery succulent flesh (96% water) with central cavity of flat white seeds.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Triangular sharply lobed scabrid leaves, small yellow flowers, crisp cylindrical green fruit with prickly surface.",
+    "confusablePlants": [
+      {
+        "name": "Muskmelon / Kharbooja (Cucumis melo)",
+        "distinction": "Muskmelon leaves have rounded blunt lobes (not sharply angular) and produce sweet aromatic netted fruits with separate seeds in a hollow cavity."
+      },
+      {
+        "name": "Zucchini (Cucurbita pepo)",
+        "distinction": "Zucchini is a non-trailing bush with massive deeply dissected leaves, huge trumpet flowers, and soft edible skin."
+      }
+    ],
+    "season": "Summer (January-March) and Rainy season (June-July); polyhouses year-round",
+    "climate": "Warm-season crop with rapid growth; sensitive to frost and waterlogging",
+    "soil": "Fertile, loose, well-drained sandy loam rich in organic matter",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "22°C - 32°C",
+    "waterRequirements": "Moderate (350 - 450 mm); frequent light irrigations maintain fruit crispness",
+    "rainfall": "500 - 700 mm",
+    "sowingInformation": "Sow in basins at 1.5m x 0.6m or polyhouse trellis; seed rate 2.5-3 kg/ha (parthenocarpic 1-1.5 kg/ha)",
+    "harvestingInformation": "Harvest crisp, green, tender fruits before skin thickens, turns yellow, or seeds harden",
+    "growthDuration": "70 - 90 days (harvest begins at 40-45 DAS)",
+    "nutrientRequirements": "N: 80-100 kg, P2O5: 50 kg, K2O: 50-60 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Downy Mildew",
+        "scientificPathogen": "Pseudoperonospora cubensis",
+        "category": "fungal",
+        "symptoms": [
+          "Bright angular yellow spots bounded by veins on upper leaf surface, grey-purple downy mold below"
+        ],
+        "prevention": [
+          "Avoid evening irrigation; trellising ensures dry foliage"
+        ],
+        "treatmentGuidance": [
+          "Spray Cymoxanil + Mancozeb @ 2g/L or Dimethomorph @ 1g/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Fruit Fly",
+      "Red Pumpkin Beetle",
+      "Thrips",
+      "Spider Mites"
+    ],
+    "symptoms": [
+      "Curled distorted leaves from thrips; punctured rotting fruit with maggots"
+    ],
+    "prevention": [
+      "Install pheromone traps and blue sticky traps",
+      "Avoid evening irrigation; trellising ensures dry foliage"
+    ],
+    "treatmentGuidance": [
+      "Spray Spinosad 45% SC @ 0.3ml/L for thrips and fruit fly"
+    ],
+    "uses": [
+      "Essential salad vegetable, raita, pickles, cooling summer hydration",
+      "Cosmetic eye pads and skin hydrating toner"
+    ],
+    "regions": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Andhra Pradesh",
+      "West Bengal",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "searchKeywords": [
+      "cucumber",
+      "kheera",
+      "kakdi",
+      "southekaayi",
+      "dosakaya",
+      "cucumis sativus",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "In protected polyhouses, parthenocarpic gynoecious hybrids produce 3-4 times higher yields without requiring bee pollination."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Triangular sharply lobed scabrid leaves, small yellow flowers, crisp cylindrical green fruit with prickly surface.",
+    "identificationFeatures": [
+      "Foliage: Alternate, triangular-ovate leaves with 3-5 sharp angular pointed lobes, rough scabrid hairy surface, and deeply cordate base.",
+      "Stem/Shoot: Rough, bristly, 4-5 angled climbing or trailing herbaceous vine with simple unbranched tendrils.",
+      "Floral: Small yellow flowers (2-3 cm) with 5 crinkled petals; monoecious (staminate in clusters, pistillate solitary with inferior bristly ovary).",
+      "Fruit/Seed: Elongated, cylindrical berry (pepo) with smooth, ribbed, or prickly green skin; crisp watery succulent flesh (96% water) with central cavity of flat white seeds.",
+      "Diagnostic: Triangular sharply lobed scabrid leaves, small yellow flowers, crisp cylindrical green fruit with prickly surface."
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Andhra Pradesh",
+      "West Bengal",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Andhra Pradesh",
+      "West Bengal",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, loose, well-drained sandy loam rich in organic matter",
+    "temperatureRange": "22°C - 32°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in basins at 1.5m x 0.6m or polyhouse trellis; seed rate 2.5-3 kg/ha (parthenocarpic 1-1.5 kg/ha)",
+    "cultivationInformation": "Sow in basins at 1.5m x 0.6m or polyhouse trellis; seed rate 2.5-3 kg/ha (parthenocarpic 1-1.5 kg/ha). Harvest crisp, green, tender fruits before skin thickens, turns yellow, or seeds harden. Growth cycle: 70 - 90 days (harvest begins at 40-45 DAS). Fertilizer: N: 80-100 kg, P2O5: 50 kg, K2O: 50-60 kg/ha.",
+    "diseaseSymptoms": [
+      "Bright angular yellow spots bounded by veins on upper leaf surface, grey-purple downy mold below"
+    ],
+    "treatment": [
+      "Spray Spinosad 45% SC @ 0.3ml/L for thrips and fruit fly",
+      "Spray Cymoxanil + Mancozeb @ 2g/L or Dimethomorph @ 1g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Cucumber / Kheera",
+      "Cucumis sativus",
+      "cucumber",
+      "kheera",
+      "kakdi",
+      "southekaayi",
+      "dosakaya",
+      "cucumis sativus",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "cucumber",
+      "kheera",
+      "kakdi",
+      "southekaayi",
+      "dosakaya",
+      "cucumis sativus",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Alternate, triangular-ovate leaves with 3-5 sharp angular pointed lobes, rough scabrid hairy surface, and deeply cordate base."
+      },
+      "hi": {
+        "commonName": "खीरा / ककड़ी (Kheera / Kakdi)",
+        "description": "खीरा / ककड़ी (Kheera / Kakdi) - वैज्ञानिक नाम: Cucumis sativus।"
+      },
+      "kn": {
+        "commonName": "ಸೌತೆಕಾಯಿ (Southekaayi)",
+        "description": "ಸೌತೆಕಾಯಿ (Southekaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Cucumis sativus।"
+      },
+      "ta": {
+        "commonName": "வெள்ளரிக்காய் (Vellarikkaai)",
+        "description": "வெள்ளரிக்காய் (Vellarikkaai) - அறிவியல் பெயர்: Cucumis sativus."
+      },
+      "te": {
+        "commonName": "దోసకాయ (Dosakaya)",
+        "description": "దోసకాయ (Dosakaya) - శాస్త్రీయ నామం: Cucumis sativus."
+      },
+      "ml": {
+        "commonName": "വെള്ളരിക്ക (Vellarikka)",
+        "description": "വെള്ളരിക്ക (Vellarikka) - ശാസ്ത്രീയ നാമം: Cucumis sativus."
+      },
+      "mr": {
+        "commonName": "काकडी (Kakdi)",
+        "description": "काकडी (Kakdi) - शास्त्रीय नाव: Cucumis sativus।"
+      },
+      "gu": {
+        "commonName": "કાકડી (Kakdi)",
+        "description": "કાકડી (Kakdi) - વૈજ્ઞાનિક નામ: Cucumis sativus।"
+      },
+      "bn": {
+        "commonName": "শসা (Shosha)",
+        "description": "শসা (Shosha) - বৈজ্ঞানিক নাম: Cucumis sativus।"
+      },
+      "pa": {
+        "commonName": "ਖੀਰਾ (Kheera)",
+        "description": "ਖੀਰਾ (Kheera) - ਵਿਗਿਆਨਕ ਨਾਮ: Cucumis sativus।"
+      },
+      "as": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera - বৈজ্ঞানিক নাম: Cucumis sativus।"
+      },
+      "or": {
+        "commonName": "କାକୁଡ଼ି (Kakudi)",
+        "description": "କାକୁଡ଼ି (Kakudi) - ବୈଜ୍ଞାନିକ ନାମ: Cucumis sativus।"
+      },
+      "ur": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera - سائنسی نام: Cucumis sativus۔"
+      },
+      "ks": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "kok": {
+        "commonName": "काकडी (Kakdi)",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "ne": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "sa": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "mai": {
+        "commonName": "खीरा / ककड़ी (Kheera / Kakdi)",
+        "description": "खीरा / ककड़ी (Kheera / Kakdi) (Cucumis sativus)"
+      },
+      "mni": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "brx": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "doi": {
+        "commonName": "ਖੀਰਾ (Kheera)",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      },
+      "sat": {
+        "commonName": "Cucumber / Kheera",
+        "description": "Cucumber / Kheera (Cucumis sativus)"
+      }
+    }
+  },
+  {
+    "id": "carrot",
+    "commonName": "Carrot / Gajar",
+    "scientificName": "Daucus carota",
+    "family": "Apiaceae",
+    "genus": "Daucus",
+    "species": "carota",
+    "category": "Vegetable",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "गाजर (Gajar)",
+      "kannada": "ಗಜ್ಜರಿ (Gajjari)",
+      "tamil": "கேரட் (Carrot)",
+      "telugu": "క్యారెట్ (Carrot)",
+      "marathi": "गाजर (Gajar)",
+      "bengali": "গাজর (Gajor)",
+      "gujarati": "ગાજર (Gajar)",
+      "punjabi": "ਗਾਜਰ (Gajar)",
+      "malayalam": "കാരറ്റ് (Carrot)",
+      "odia": "ଗାଜର (Gajara)"
+    },
+    "leafCharacteristics": "Alternate, 2-3 pinnately dissected feathery leaves with narrow linear segments, long grooved petioles, and aromatic parsley-like scent when crushed.",
+    "stemCharacteristics": "Compressed stem plate at root crown in first year; bolts into a tall erect branched flowering stalk (60-100 cm) in second year.",
+    "flowerCharacteristics": "Compound flat-topped terminal umbel composed of hundreds of minute white flowers, often with a solitary dark red or purple sterile flower in the exact center.",
+    "fruitSeedCharacteristics": "Enlarged, fleshy, conical or cylindrical storage taproot; orange (beta-carotene rich European type) or deep red/black (lycopene/anthocyanin rich Asiatic Desi type); schizocarp seed with stiff hooked bristles.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Feathery fern-like aromatic foliage, swollen sweet crisp conical red or orange taproot, flat compound white umbels with central red floret.",
+    "confusablePlants": [
+      {
+        "name": "Parthenium / Congress Grass (Parthenium hysterophorus - Weed)",
+        "distinction": "Parthenium leaves resemble carrot but it has an erect woody stem with tiny white star flowers and severe contact allergenicity, lacking an edible sweet taproot."
+      },
+      {
+        "name": "Wild Carrot / Queen Anne's Lace (Daucus carota subsp. carota)",
+        "distinction": "Wild carrot has a thin, woody, tough, whitish bitter taproot, not a succulent sweet orange/red root."
+      }
+    ],
+    "season": "Rabi (August-September for Asiatic Desi red types; October-November for European orange types)",
+    "climate": "Cool, dry climate; high temperatures cause pale root color and coarse woody texture",
+    "soil": "Deep, loose, friable, stone-free sandy loam or silt loam; stones or hardpan cause root forking and deformation",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "15°C - 20°C (ideal for carotenoid and sugar synthesis)",
+    "waterRequirements": "Moderate (300 - 400 mm); uniform moisture prevents root splitting and cracking",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Sow seeds mixed with sand directly on ridges at 30cm x 8cm at 1-1.5 cm depth; seed rate 6-8 kg/ha",
+    "harvestingInformation": "Harvest when roots reach marketable diameter (2.5-4 cm) and full color; irrigate lightly before pulling to ease lifting",
+    "growthDuration": "85 - 110 days",
+    "nutrientRequirements": "N: 50-60 kg, P2O5: 40-50 kg, K2O: 80-100 kg/ha (potassium is vital for root thickening)",
+    "commonDiseases": [
+      {
+        "name": "Alternaria Leaf Blight",
+        "scientificPathogen": "Alternaria dauci",
+        "category": "fungal",
+        "symptoms": [
+          "Dark brown to black lesions with yellow halos on leaf margins and petioles; leaves wither and die"
+        ],
+        "prevention": [
+          "Seed treatment with Thiram @ 3g/kg; crop rotation"
+        ],
+        "treatmentGuidance": [
+          "Spray Mancozeb 75% WP @ 2g/L or Difenoconazole 25% EC @ 0.5ml/L at first notice"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Carrot Rust Fly (Psila rosae)",
+      "Aphids",
+      "Root-knot Nematode"
+    ],
+    "symptoms": [
+      "Rusty brown tunnels in taproots; stunted plants with forked galled roots"
+    ],
+    "prevention": [
+      "Deep summer ploughing; avoid fresh un-decomposed animal manure",
+      "Seed treatment with Thiram @ 3g/kg; crop rotation"
+    ],
+    "treatmentGuidance": [
+      "Apply Neem cake @ 250 kg/ha; soil drenching with Chlorpyrifos 20% EC @ 3L/ha if needed"
+    ],
+    "uses": [
+      "Gajar ka halwa, salads, mixed vegetable curries, pickles, kanji (fermented black carrot prebiotic drink), fresh juice",
+      "Rich source of Provitamin A beta-carotene (eyesight health)"
+    ],
+    "regions": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu (Nilgiris)",
+      "Bihar",
+      "West Bengal"
+    ],
+    "searchKeywords": [
+      "carrot",
+      "gajar",
+      "gajjari",
+      "daucus carota",
+      "root vegetable"
+    ],
+    "farmerTips": [
+      "Never apply fresh un-decomposed farmyard manure directly before sowing carrot; it forces roots to fork and branch into unmarketable misshapen tubers."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Feathery fern-like aromatic foliage, swollen sweet crisp conical red or orange taproot, flat compound white umbels with central red floret.",
+    "identificationFeatures": [
+      "Foliage: Alternate, 2-3 pinnately dissected feathery leaves with narrow linear segments, long grooved petioles, and aromatic parsley-like scent when crushed.",
+      "Stem/Shoot: Compressed stem plate at root crown in first year; bolts into a tall erect branched flowering stalk (60-100 cm) in second year.",
+      "Floral: Compound flat-topped terminal umbel composed of hundreds of minute white flowers, often with a solitary dark red or purple sterile flower in the exact center.",
+      "Fruit/Seed: Enlarged, fleshy, conical or cylindrical storage taproot; orange (beta-carotene rich European type) or deep red/black (lycopene/anthocyanin rich Asiatic Desi type); schizocarp seed with stiff hooked bristles.",
+      "Diagnostic: Feathery fern-like aromatic foliage, swollen sweet crisp conical red or orange taproot, flat compound white umbels with central red floret."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu (Nilgiris)",
+      "Bihar",
+      "West Bengal"
+    ],
+    "indianStates": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Karnataka",
+      "Tamil Nadu (Nilgiris)",
+      "Bihar",
+      "West Bengal"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, loose, friable, stone-free sandy loam or silt loam; stones or hardpan cause root forking and deformation",
+    "temperatureRange": "15°C - 20°C (ideal for carotenoid and sugar synthesis)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow seeds mixed with sand directly on ridges at 30cm x 8cm at 1-1.5 cm depth; seed rate 6-8 kg/ha",
+    "cultivationInformation": "Sow seeds mixed with sand directly on ridges at 30cm x 8cm at 1-1.5 cm depth; seed rate 6-8 kg/ha. Harvest when roots reach marketable diameter (2.5-4 cm) and full color; irrigate lightly before pulling to ease lifting. Growth cycle: 85 - 110 days. Fertilizer: N: 50-60 kg, P2O5: 40-50 kg, K2O: 80-100 kg/ha (potassium is vital for root thickening).",
+    "diseaseSymptoms": [
+      "Dark brown to black lesions with yellow halos on leaf margins and petioles; leaves wither and die"
+    ],
+    "treatment": [
+      "Apply Neem cake @ 250 kg/ha; soil drenching with Chlorpyrifos 20% EC @ 3L/ha if needed",
+      "Spray Mancozeb 75% WP @ 2g/L or Difenoconazole 25% EC @ 0.5ml/L at first notice"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Carrot / Gajar",
+      "Daucus carota",
+      "carrot",
+      "gajar",
+      "gajjari",
+      "daucus carota",
+      "root vegetable"
+    ],
+    "identificationKeywords": [
+      "carrot",
+      "gajar",
+      "gajjari",
+      "daucus carota",
+      "root vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Carrot / Gajar",
+        "description": "Alternate, 2-3 pinnately dissected feathery leaves with narrow linear segments, long grooved petioles, and aromatic parsley-like scent when crushed."
+      },
+      "hi": {
+        "commonName": "गाजर (Gajar)",
+        "description": "गाजर (Gajar) - वैज्ञानिक नाम: Daucus carota।"
+      },
+      "kn": {
+        "commonName": "ಗಜ್ಜರಿ (Gajjari)",
+        "description": "ಗಜ್ಜರಿ (Gajjari) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Daucus carota।"
+      },
+      "ta": {
+        "commonName": "கேரட் (Carrot)",
+        "description": "கேரட் (Carrot) - அறிவியல் பெயர்: Daucus carota."
+      },
+      "te": {
+        "commonName": "క్యారెట్ (Carrot)",
+        "description": "క్యారెట్ (Carrot) - శాస్త్రీయ నామం: Daucus carota."
+      },
+      "ml": {
+        "commonName": "കാരറ്റ് (Carrot)",
+        "description": "കാരറ്റ് (Carrot) - ശാസ്ത്രീയ നാമം: Daucus carota."
+      },
+      "mr": {
+        "commonName": "गाजर (Gajar)",
+        "description": "गाजर (Gajar) - शास्त्रीय नाव: Daucus carota।"
+      },
+      "gu": {
+        "commonName": "ગાજર (Gajar)",
+        "description": "ગાજર (Gajar) - વૈજ્ઞાનિક નામ: Daucus carota।"
+      },
+      "bn": {
+        "commonName": "গাজর (Gajor)",
+        "description": "গাজর (Gajor) - বৈজ্ঞানিক নাম: Daucus carota।"
+      },
+      "pa": {
+        "commonName": "ਗਾਜਰ (Gajar)",
+        "description": "ਗਾਜਰ (Gajar) - ਵਿਗਿਆਨਕ ਨਾਮ: Daucus carota।"
+      },
+      "as": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar - বৈজ্ঞানিক নাম: Daucus carota।"
+      },
+      "or": {
+        "commonName": "ଗାଜର (Gajara)",
+        "description": "ଗାଜର (Gajara) - ବୈଜ୍ଞାନିକ ନାମ: Daucus carota।"
+      },
+      "ur": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar - سائنسی نام: Daucus carota۔"
+      },
+      "ks": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "kok": {
+        "commonName": "गाजर (Gajar)",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "ne": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "sa": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "mai": {
+        "commonName": "गाजर (Gajar)",
+        "description": "गाजर (Gajar) (Daucus carota)"
+      },
+      "mni": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "brx": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "doi": {
+        "commonName": "ਗਾਜਰ (Gajar)",
+        "description": "Carrot / Gajar (Daucus carota)"
+      },
+      "sat": {
+        "commonName": "Carrot / Gajar",
+        "description": "Carrot / Gajar (Daucus carota)"
+      }
+    }
+  },
+  {
+    "id": "radish",
+    "commonName": "Radish / Mooli",
+    "scientificName": "Raphanus sativus",
+    "family": "Brassicaceae",
+    "genus": "Raphanus",
+    "species": "sativus",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "मूली (Mooli)",
+      "kannada": "ಮೂಲಂಗಿ (Moolangi)",
+      "tamil": "முள்ளங்கி (Mullangi)",
+      "telugu": "ముల్లంగి (Mullangi)",
+      "marathi": "मुळा (Mula)",
+      "bengali": "মুলা (Mula)",
+      "gujarati": "મૂળો (Mulo)",
+      "punjabi": "ਮੂਲੀ (Mooli)",
+      "malayalam": "മുള്ളങ്കി (Mullanki)",
+      "odia": "ମୂଳା (Mula)"
+    },
+    "leafCharacteristics": "Lyrate-pinnatifid basal leaves in a rosette with a large rounded terminal lobe and smaller lateral lobes; covered in stiff coarse bristly hairs; pungent taste.",
+    "stemCharacteristics": "Extremely short basal plate during vegetative stage; bolts into a tall erect branched flowering stalk with smooth upper leaves.",
+    "flowerCharacteristics": "Cruciform flowers with 4 petals; white, pink, or pale purple with violet veins.",
+    "fruitSeedCharacteristics": "Enlarged, fleshy, crisp, pungent taproot; white, pink, or red; cylindrical, conical, or globose; spongy beakless siliqua pod containing round seeds.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Rosette of rough lyrate bristly leaves, crisp pungent white or pink taproot with sulfur glucosinolate bite, 4-petaled white/pink flowers.",
+    "confusablePlants": [
+      {
+        "name": "Turnip / Shalgam (Brassica rapa subsp. rapa)",
+        "distinction": "Turnip has smooth non-bristly green leaves and produces a flat-round globe root with purple shoulder and white base, not a long cylindrical white taproot."
+      },
+      {
+        "name": "Mustard (Brassica juncea)",
+        "distinction": "Mustard does not produce a swollen fleshy edible taproot."
+      }
+    ],
+    "season": "Rabi (main season Sept-Jan) and Summer/Rainy (heat-tolerant Asiatic varieties April-July)",
+    "climate": "Cool weather crop; high temperatures make roots pithy, pungent, and trigger premature bolting",
+    "soil": "Loose, deep, well-drained sandy loam to friable silt loam",
+    "preferredPh": "6.0 - 7.0",
+    "temperature": "15°C - 22°C (optimum)",
+    "waterRequirements": "Moderate (200 - 300 mm); frequent light irrigations maintain tenderness",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Sow on ridges at 30cm x 8cm at 1.5 cm depth; seed rate 8-10 kg/ha",
+    "harvestingInformation": "Harvest when roots reach edible tender size (30-45 days for Asiatic, 25-30 days for European); delay makes roots pithy and hollow",
+    "growthDuration": "30 - 55 days (fastest maturing root crop)",
+    "nutrientRequirements": "N: 60 kg, P2O5: 40 kg, K2O: 50 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "White Rust",
+        "scientificPathogen": "Albugo candida",
+        "category": "fungal",
+        "symptoms": [
+          "Chalky white blister pustules on leaf underside"
+        ],
+        "prevention": [
+          "Crop rotation and seed treatment with Metalaxyl @ 4g/kg"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Mustard Sawfly",
+      "Aphids",
+      "Flea Beetle"
+    ],
+    "symptoms": [
+      "Shot-holes in leaves and root tunneling"
+    ],
+    "prevention": [
+      "Timely harvesting and clean cultivation",
+      "Crop rotation and seed treatment with Metalaxyl @ 4g/kg"
+    ],
+    "treatmentGuidance": [
+      "Spray Malathion 50% EC @ 1.5 ml/L if pest threshold is crossed"
+    ],
+    "uses": [
+      "Mooli paratha, salads, mooli saag (greens), sambar, mullangi thogayal, radish pickle",
+      "Aids digestion and liver function due to isothiocyanates"
+    ],
+    "regions": [
+      "West Bengal",
+      "Bihar",
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Assam",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat"
+    ],
+    "searchKeywords": [
+      "radish",
+      "mooli",
+      "moolangi",
+      "mullangi",
+      "mula",
+      "raphanus sativus",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Harvest radish promptly at 35-40 days; delaying harvest by even 5 days causes the root interior to become pithy, fibrous, and spongy with loss of market value."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Vegetables & Greens",
+    "description": "Rosette of rough lyrate bristly leaves, crisp pungent white or pink taproot with sulfur glucosinolate bite, 4-petaled white/pink flowers.",
+    "identificationFeatures": [
+      "Foliage: Lyrate-pinnatifid basal leaves in a rosette with a large rounded terminal lobe and smaller lateral lobes; covered in stiff coarse bristly hairs; pungent taste.",
+      "Stem/Shoot: Extremely short basal plate during vegetative stage; bolts into a tall erect branched flowering stalk with smooth upper leaves.",
+      "Floral: Cruciform flowers with 4 petals; white, pink, or pale purple with violet veins.",
+      "Fruit/Seed: Enlarged, fleshy, crisp, pungent taproot; white, pink, or red; cylindrical, conical, or globose; spongy beakless siliqua pod containing round seeds.",
+      "Diagnostic: Rosette of rough lyrate bristly leaves, crisp pungent white or pink taproot with sulfur glucosinolate bite, 4-petaled white/pink flowers."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "West Bengal",
+      "Bihar",
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Assam",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat"
+    ],
+    "indianStates": [
+      "West Bengal",
+      "Bihar",
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Assam",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Loose, deep, well-drained sandy loam to friable silt loam",
+    "temperatureRange": "15°C - 22°C (optimum)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow on ridges at 30cm x 8cm at 1.5 cm depth; seed rate 8-10 kg/ha",
+    "cultivationInformation": "Sow on ridges at 30cm x 8cm at 1.5 cm depth; seed rate 8-10 kg/ha. Harvest when roots reach edible tender size (30-45 days for Asiatic, 25-30 days for European); delay makes roots pithy and hollow. Growth cycle: 30 - 55 days (fastest maturing root crop). Fertilizer: N: 60 kg, P2O5: 40 kg, K2O: 50 kg/ha.",
+    "diseaseSymptoms": [
+      "Chalky white blister pustules on leaf underside"
+    ],
+    "treatment": [
+      "Spray Malathion 50% EC @ 1.5 ml/L if pest threshold is crossed",
+      "Foliar spray with Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Radish / Mooli",
+      "Raphanus sativus",
+      "radish",
+      "mooli",
+      "moolangi",
+      "mullangi",
+      "mula",
+      "raphanus sativus",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "radish",
+      "mooli",
+      "moolangi",
+      "mullangi",
+      "mula",
+      "raphanus sativus",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Radish / Mooli",
+        "description": "Lyrate-pinnatifid basal leaves in a rosette with a large rounded terminal lobe and smaller lateral lobes; covered in stiff coarse bristly hairs; pungent taste."
+      },
+      "hi": {
+        "commonName": "मूली (Mooli)",
+        "description": "मूली (Mooli) - वैज्ञानिक नाम: Raphanus sativus।"
+      },
+      "kn": {
+        "commonName": "ಮೂಲಂಗಿ (Moolangi)",
+        "description": "ಮೂಲಂಗಿ (Moolangi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Raphanus sativus।"
+      },
+      "ta": {
+        "commonName": "முள்ளங்கி (Mullangi)",
+        "description": "முள்ளங்கி (Mullangi) - அறிவியல் பெயர்: Raphanus sativus."
+      },
+      "te": {
+        "commonName": "ముల్లంగి (Mullangi)",
+        "description": "ముల్లంగి (Mullangi) - శాస్త్రీయ నామం: Raphanus sativus."
+      },
+      "ml": {
+        "commonName": "മുള്ളങ്കി (Mullanki)",
+        "description": "മുള്ളങ്കി (Mullanki) - ശാസ്ത്രീയ നാമം: Raphanus sativus."
+      },
+      "mr": {
+        "commonName": "मुळा (Mula)",
+        "description": "मुळा (Mula) - शास्त्रीय नाव: Raphanus sativus।"
+      },
+      "gu": {
+        "commonName": "મૂળો (Mulo)",
+        "description": "મૂળો (Mulo) - વૈજ્ઞાનિક નામ: Raphanus sativus।"
+      },
+      "bn": {
+        "commonName": "মুলা (Mula)",
+        "description": "মুলা (Mula) - বৈজ্ঞানিক নাম: Raphanus sativus।"
+      },
+      "pa": {
+        "commonName": "ਮੂਲੀ (Mooli)",
+        "description": "ਮੂਲੀ (Mooli) - ਵਿਗਿਆਨਕ ਨਾਮ: Raphanus sativus।"
+      },
+      "as": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli - বৈজ্ঞানিক নাম: Raphanus sativus।"
+      },
+      "or": {
+        "commonName": "ମୂଳା (Mula)",
+        "description": "ମୂଳା (Mula) - ବୈଜ୍ଞାନିକ ନାମ: Raphanus sativus।"
+      },
+      "ur": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli - سائنسی نام: Raphanus sativus۔"
+      },
+      "ks": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "kok": {
+        "commonName": "मुळा (Mula)",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "ne": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "sa": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "mai": {
+        "commonName": "मूली (Mooli)",
+        "description": "मूली (Mooli) (Raphanus sativus)"
+      },
+      "mni": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "brx": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "doi": {
+        "commonName": "ਮੂਲੀ (Mooli)",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      },
+      "sat": {
+        "commonName": "Radish / Mooli",
+        "description": "Radish / Mooli (Raphanus sativus)"
+      }
+    }
+  },
+  {
+    "id": "spinach",
+    "commonName": "Spinach / Indian Palak",
+    "scientificName": "Spinacia oleracea",
+    "family": "Amaranthaceae",
+    "genus": "Spinacia",
+    "species": "oleracea",
+    "category": "Vegetable",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "पालक (Palak)",
+      "kannada": "ಪಾಲಕ್ (Palak)",
+      "tamil": "பசலைக்கீரை (Pasalai Keerai)",
+      "telugu": "పాలకూర (Palakura)",
+      "marathi": "पालक (Palak)",
+      "bengali": "পালং শাক (Palong Shak)",
+      "gujarati": "પાલક (Palak)",
+      "punjabi": "ਪਾਲਕ (Palak)",
+      "malayalam": "പാലക്ക് ചീര (Palak Cheera)",
+      "odia": "ପାଳଙ୍ଗ ଶାଗ (Palanga Saga)"
+    },
+    "leafCharacteristics": "Alternate, succulent, broad, ovate to triangular leaves arranged in a basal rosette; smooth or crinkled (savoy), dark glossy green, with succulent petioles.",
+    "stemCharacteristics": "Short basal crown during vegetative phase; elongates into an erect branched flowering stem (50-80 cm) upon bolting.",
+    "flowerCharacteristics": "Dioecious (separate male and female plants); minute greenish flowers borne in axillary clusters.",
+    "fruitSeedCharacteristics": "Small, hard, smooth or spiny round utricle containing a single seed.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Deep glossy green succulent leaves in basal rosette, smooth mild non-mucilaginous taste, high iron content.",
+    "confusablePlants": [
+      {
+        "name": "Beet Greens / Desi Palak (Beta vulgaris var. bengalensis)",
+        "distinction": "Desi palak has fleshy thicker leaves with prominent reddish or white veins, distinct petioles, and tolerates hot summer weather much better than true temperate spinach."
+      },
+      {
+        "name": "Malabar Spinach / Basale (Basella alba)",
+        "distinction": "Basale is a thick fleshy climbing tropical vine with mucilaginous slippery leaves, completely distinct from temperate spinach."
+      }
+    ],
+    "season": "Rabi (September-November sowing); round the year in cool hill zones",
+    "climate": "Cool, humid climate; high temperatures and long days trigger premature flowering and bitter taste",
+    "soil": "Fertile, loose, moisture-retentive sandy loam to clay loam rich in organic matter",
+    "preferredPh": "6.5 - 7.5 (sensitive to acidic soils below pH 6.0)",
+    "temperature": "15°C - 20°C",
+    "waterRequirements": "Moderate (250 - 350 mm); frequent light irrigations maintain succulent tender leaves",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Sow in lines at 20cm x 5cm at 1.5 cm depth; seed rate 25-30 kg/ha",
+    "harvestingInformation": "First cut at 25-30 days after sowing; subsequent 3-4 cuttings at 15-day intervals; cut 2 cm above ground to promote regrowth",
+    "growthDuration": "60 - 75 days (multiple cuts)",
+    "nutrientRequirements": "N: 80-100 kg (apply in split doses after each cutting), P2O5: 40 kg, K2O: 40 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Anthracnose / Leaf Spot",
+        "scientificPathogen": "Colletotrichum spinaciae",
+        "category": "fungal",
+        "symptoms": [
+          "Circular water-soaked brown spots on leaves drying and dropping out leaving shot-holes"
+        ],
+        "prevention": [
+          "Avoid overhead sprinkler irrigation"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 50% WP @ 2g/L or Mancozeb @ 2g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Aphids (Aphis gossypii)",
+      "Caterpillars",
+      "Leaf Miner"
+    ],
+    "symptoms": [
+      "Curled leaves and honeydew mold; serpentine winding trails on foliage"
+    ],
+    "prevention": [
+      "Spray neem oil 1500 ppm @ 3ml/L regularly",
+      "Avoid overhead sprinkler irrigation"
+    ],
+    "treatmentGuidance": [
+      "Safe botanical: Azadirachtin 1% @ 2ml/L; avoid harsh synthetic chemicals on leafy greens"
+    ],
+    "uses": [
+      "Palak paneer, dal palak, aloo palak, palak pakora, green smoothies, purée",
+      "Rich in iron, folate, Vitamin A, Vitamin K, and lutein"
+    ],
+    "regions": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Punjab",
+      "Haryana",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "searchKeywords": [
+      "spinach",
+      "palak",
+      "pasalai keerai",
+      "palakura",
+      "palong shak",
+      "spinacia oleracea",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Top-dress 20 kg Urea per hectare immediately after every cutting followed by light irrigation to trigger explosive succulent leaf regrowth within 10 days."
+    ],
+    "iconType": "leaf",
+    "subCategory": "Vegetables & Greens",
+    "description": "Deep glossy green succulent leaves in basal rosette, smooth mild non-mucilaginous taste, high iron content.",
+    "identificationFeatures": [
+      "Foliage: Alternate, succulent, broad, ovate to triangular leaves arranged in a basal rosette; smooth or crinkled (savoy), dark glossy green, with succulent petioles.",
+      "Stem/Shoot: Short basal crown during vegetative phase; elongates into an erect branched flowering stem (50-80 cm) upon bolting.",
+      "Floral: Dioecious (separate male and female plants); minute greenish flowers borne in axillary clusters.",
+      "Fruit/Seed: Small, hard, smooth or spiny round utricle containing a single seed.",
+      "Diagnostic: Deep glossy green succulent leaves in basal rosette, smooth mild non-mucilaginous taste, high iron content."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Punjab",
+      "Haryana",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Punjab",
+      "Haryana",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, loose, moisture-retentive sandy loam to clay loam rich in organic matter",
+    "temperatureRange": "15°C - 20°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in lines at 20cm x 5cm at 1.5 cm depth; seed rate 25-30 kg/ha",
+    "cultivationInformation": "Sow in lines at 20cm x 5cm at 1.5 cm depth; seed rate 25-30 kg/ha. First cut at 25-30 days after sowing; subsequent 3-4 cuttings at 15-day intervals; cut 2 cm above ground to promote regrowth. Growth cycle: 60 - 75 days (multiple cuts). Fertilizer: N: 80-100 kg (apply in split doses after each cutting), P2O5: 40 kg, K2O: 40 kg/ha.",
+    "diseaseSymptoms": [
+      "Circular water-soaked brown spots on leaves drying and dropping out leaving shot-holes"
+    ],
+    "treatment": [
+      "Safe botanical: Azadirachtin 1% @ 2ml/L; avoid harsh synthetic chemicals on leafy greens",
+      "Foliar spray with Copper Oxychloride 50% WP @ 2g/L or Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Spinach / Indian Palak",
+      "Spinacia oleracea",
+      "spinach",
+      "palak",
+      "pasalai keerai",
+      "palakura",
+      "palong shak",
+      "spinacia oleracea",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "spinach",
+      "palak",
+      "pasalai keerai",
+      "palakura",
+      "palong shak",
+      "spinacia oleracea",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Alternate, succulent, broad, ovate to triangular leaves arranged in a basal rosette; smooth or crinkled (savoy), dark glossy green, with succulent petioles."
+      },
+      "hi": {
+        "commonName": "पालक (Palak)",
+        "description": "पालक (Palak) - वैज्ञानिक नाम: Spinacia oleracea।"
+      },
+      "kn": {
+        "commonName": "ಪಾಲಕ್ (Palak)",
+        "description": "ಪಾಲಕ್ (Palak) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Spinacia oleracea।"
+      },
+      "ta": {
+        "commonName": "பசலைக்கீரை (Pasalai Keerai)",
+        "description": "பசலைக்கீரை (Pasalai Keerai) - அறிவியல் பெயர்: Spinacia oleracea."
+      },
+      "te": {
+        "commonName": "పాలకూర (Palakura)",
+        "description": "పాలకూర (Palakura) - శాస్త్రీయ నామం: Spinacia oleracea."
+      },
+      "ml": {
+        "commonName": "പാലക്ക് ചീര (Palak Cheera)",
+        "description": "പാലക്ക് ചീര (Palak Cheera) - ശാസ്ത്രീയ നാമം: Spinacia oleracea."
+      },
+      "mr": {
+        "commonName": "पालक (Palak)",
+        "description": "पालक (Palak) - शास्त्रीय नाव: Spinacia oleracea।"
+      },
+      "gu": {
+        "commonName": "પાલક (Palak)",
+        "description": "પાલક (Palak) - વૈજ્ઞાનિક નામ: Spinacia oleracea।"
+      },
+      "bn": {
+        "commonName": "পালং শাক (Palong Shak)",
+        "description": "পালং শাক (Palong Shak) - বৈজ্ঞানিক নাম: Spinacia oleracea।"
+      },
+      "pa": {
+        "commonName": "ਪਾਲਕ (Palak)",
+        "description": "ਪਾਲਕ (Palak) - ਵਿਗਿਆਨਕ ਨਾਮ: Spinacia oleracea।"
+      },
+      "as": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak - বৈজ্ঞানিক নাম: Spinacia oleracea।"
+      },
+      "or": {
+        "commonName": "ପାଳଙ୍ଗ ଶାଗ (Palanga Saga)",
+        "description": "ପାଳଙ୍ଗ ଶାଗ (Palanga Saga) - ବୈଜ୍ଞାନିକ ନାମ: Spinacia oleracea।"
+      },
+      "ur": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak - سائنسی نام: Spinacia oleracea۔"
+      },
+      "ks": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "kok": {
+        "commonName": "पालक (Palak)",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "ne": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "sa": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "mai": {
+        "commonName": "पालक (Palak)",
+        "description": "पालक (Palak) (Spinacia oleracea)"
+      },
+      "mni": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "brx": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "doi": {
+        "commonName": "ਪਾਲਕ (Palak)",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      },
+      "sat": {
+        "commonName": "Spinach / Indian Palak",
+        "description": "Spinach / Indian Palak (Spinacia oleracea)"
+      }
+    }
+  },
+  {
+    "id": "moringa",
+    "commonName": "Moringa / Drumstick / Sahjan",
+    "scientificName": "Moringa oleifera",
+    "family": "Moringaceae",
+    "genus": "Moringa",
+    "species": "oleifera",
+    "category": "Vegetable",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "सहजन / मुनगा (Sahjan / Munga)",
+      "kannada": "ನುಗ್ಗೆಕಾಯಿ (Nuggekaayi)",
+      "tamil": "முருங்கைக்காய் (Murungaikkai)",
+      "telugu": "మునగకాయ (Munagakaya)",
+      "marathi": "शेवगा (Shevga)",
+      "bengali": "সজনে ডাঁটা (Sojne Danta)",
+      "gujarati": "સરગવો (Saragvo)",
+      "punjabi": "ਸੁਹਾਂਜਣਾ (Suhanjana)",
+      "malayalam": "മുരിങ്ങക്കായ (Muringakka)",
+      "odia": "ସଜନା ଛୁଇଁ (Sajana Chhui)"
+    },
+    "leafCharacteristics": "Alternate, tripinnately compound leaves (30-60 cm long) with numerous small, opposite, elliptic to obovate leaflets (1-2 cm); soft, bright green; rich in protein (27%), calcium, iron, Vitamin A, and Vitamin C.",
+    "stemCharacteristics": "Fast-growing deciduous tree or shrub (3-10 m) with soft brittle wood, pale corky whitish-grey bark, and drooping branches.",
+    "flowerCharacteristics": "Large, fragrant, yellowish-white flowers (2-2.5 cm across) borne in spreading axillary panicles; 5 unequal petals with yellow stamens; highly attractive to bees.",
+    "fruitSeedCharacteristics": "Long, slender, pendulous, 3-sided ribbed cylindrical capsule pod (30-90 cm long, 'drumstick'); green turning brown when dry; splitting into 3 valves containing 20-30 round, dark brown seeds with 3 distinct papery white wings; ben oil.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Tripinnately compound tiny leaflets, fragrant white flower panicles, long pendulous ribbed drumstick pods, winged seeds in 3-valved capsules.",
+    "confusablePlants": [
+      {
+        "name": "Sesbania / Agathi (Sesbania grandiflora)",
+        "distinction": "Agathi has once-pinnate leaves with larger rectangular leaflets and massive showy white/red crescent flowers, producing flat non-ribbed pods."
+      }
+    ],
+    "season": "Perennial or Annual (PKM-1, PKM-2, ODC-3 varieties); sow in June-July or November-December; yields two heavy harvests per year",
+    "climate": "Warm, sunny, dry tropical and subtropical climate; highly drought resilient; sensitive to severe waterlogging and frost",
+    "soil": "Sandy loam to loamy soils with excellent internal drainage; thrives in marginal semi-arid lands",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "25°C - 38°C",
+    "waterRequirements": "Low to Moderate (350 - 500 mm); drip irrigation ensures year-round pod production",
+    "rainfall": "500 - 900 mm",
+    "sowingInformation": "Direct seed sowing or limb cuttings; plant PKM-1 annual moringa at 2.5m x 2.5m spacing; seed rate 500 g/ha; pinch terminal shoot at 1 m height to induce 8-10 lateral fruiting branches",
+    "harvestingInformation": "Harvest tender, non-fibrous, plump green pods (60-75 days after flowering) before seeds harden and pods become woody; harvest fresh leaves for drying",
+    "growthDuration": "Perennial (annual types like PKM-1 yield in 6 months from seed; ratoon for 3 years)",
+    "nutrientRequirements": "Per tree/year: N: 150 g, P2O5: 100 g, K2O: 100 g, FYM: 15 kg",
+    "commonDiseases": [
+      {
+        "name": "Fruit Rot and Canker",
+        "scientificPathogen": "Drechslera hawaiiensis, Fusarium spp.",
+        "category": "fungal",
+        "symptoms": [
+          "Rotting of tips of developing drumstick pods; gum exudation from cankered branches"
+        ],
+        "prevention": [
+          "Avoid waterlogging; prune dry dead twigs after harvest"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L or Mancozeb @ 2g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Moringa Pod Fly (Gitona distigma)",
+      "Moringa Hairy Caterpillar (Eupterote mollifera)",
+      "Bud Worm"
+    ],
+    "symptoms": [
+      "Internal rotting, oozing brown resin, and drying of tender pods caused by pod fly maggots; massive defoliation by hairy caterpillars clustering on tree trunk in daytime"
+    ],
+    "prevention": [
+      "Apply neem cake to soil; wrap burlap around trunk base to trap clustering caterpillars and destroy them with fire/soapy water",
+      "Avoid waterlogging; prune dry dead twigs after harvest"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray with Spinosad 45% SC @ 0.3ml/L or Chlorantraniliprole @ 0.3ml/L targeting young flower buds and tender pods"
+    ],
+    "uses": [
+      "Premier culinary vegetable: Sambar, drumstick curry, poriyal, moringa leaf dal (superfood)",
+      "Dehydrated moringa leaf powder export (natural multivitamin), ben oil for watch lubrication and cosmetics, crushed seeds purify turbid muddy river water"
+    ],
+    "regions": [
+      "Tamil Nadu (Dindigul, Theni, Karur lead India)",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Gujarat",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "searchKeywords": [
+      "moringa",
+      "drumstick",
+      "sahjan",
+      "nuggekaayi",
+      "murungaikkai",
+      "munagakaya",
+      "moringa oleifera",
+      "vegetable"
+    ],
+    "farmerTips": [
+      "Pinch off the terminal leader shoot when the young sapling reaches 1 meter height; this forces the plant to break into 8 to 10 low spreading lateral branches that keep all drumstick pods within easy hand-plucking reach without ladders."
+    ],
+    "iconType": "tree",
+    "subCategory": "Vegetables & Greens",
+    "description": "Tripinnately compound tiny leaflets, fragrant white flower panicles, long pendulous ribbed drumstick pods, winged seeds in 3-valved capsules.",
+    "identificationFeatures": [
+      "Foliage: Alternate, tripinnately compound leaves (30-60 cm long) with numerous small, opposite, elliptic to obovate leaflets (1-2 cm); soft, bright green; rich in protein (27%), calcium, iron, Vitamin A, and Vitamin C.",
+      "Stem/Shoot: Fast-growing deciduous tree or shrub (3-10 m) with soft brittle wood, pale corky whitish-grey bark, and drooping branches.",
+      "Floral: Large, fragrant, yellowish-white flowers (2-2.5 cm across) borne in spreading axillary panicles; 5 unequal petals with yellow stamens; highly attractive to bees.",
+      "Fruit/Seed: Long, slender, pendulous, 3-sided ribbed cylindrical capsule pod (30-90 cm long, 'drumstick'); green turning brown when dry; splitting into 3 valves containing 20-30 round, dark brown seeds with 3 distinct papery white wings; ben oil.",
+      "Diagnostic: Tripinnately compound tiny leaflets, fragrant white flower panicles, long pendulous ribbed drumstick pods, winged seeds in 3-valved capsules."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Tamil Nadu (Dindigul, Theni, Karur lead India)",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Gujarat",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "indianStates": [
+      "Tamil Nadu (Dindigul, Theni, Karur lead India)",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Maharashtra",
+      "Gujarat",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Sandy loam to loamy soils with excellent internal drainage; thrives in marginal semi-arid lands",
+    "temperatureRange": "25°C - 38°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Direct seed sowing or limb cuttings; plant PKM-1 annual moringa at 2.5m x 2.5m spacing; seed rate 500 g/ha; pinch terminal shoot at 1 m height to induce 8-10 lateral fruiting branches",
+    "cultivationInformation": "Direct seed sowing or limb cuttings; plant PKM-1 annual moringa at 2.5m x 2.5m spacing; seed rate 500 g/ha; pinch terminal shoot at 1 m height to induce 8-10 lateral fruiting branches. Harvest tender, non-fibrous, plump green pods (60-75 days after flowering) before seeds harden and pods become woody; harvest fresh leaves for drying. Growth cycle: Perennial (annual types like PKM-1 yield in 6 months from seed; ratoon for 3 years). Fertilizer: Per tree/year: N: 150 g, P2O5: 100 g, K2O: 100 g, FYM: 15 kg.",
+    "diseaseSymptoms": [
+      "Rotting of tips of developing drumstick pods; gum exudation from cankered branches"
+    ],
+    "treatment": [
+      "Foliar spray with Spinosad 45% SC @ 0.3ml/L or Chlorantraniliprole @ 0.3ml/L targeting young flower buds and tender pods",
+      "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L or Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Fruit",
+      "Leaves",
+      "Tubers"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Moringa / Drumstick / Sahjan",
+      "Moringa oleifera",
+      "moringa",
+      "drumstick",
+      "sahjan",
+      "nuggekaayi",
+      "murungaikkai",
+      "munagakaya",
+      "moringa oleifera",
+      "vegetable"
+    ],
+    "identificationKeywords": [
+      "moringa",
+      "drumstick",
+      "sahjan",
+      "nuggekaayi",
+      "murungaikkai",
+      "munagakaya",
+      "moringa oleifera",
+      "vegetable"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Alternate, tripinnately compound leaves (30-60 cm long) with numerous small, opposite, elliptic to obovate leaflets (1-2 cm); soft, bright green; rich in protein (27%), calcium, iron, Vitamin A, and Vitamin C."
+      },
+      "hi": {
+        "commonName": "सहजन / मुनगा (Sahjan / Munga)",
+        "description": "सहजन / मुनगा (Sahjan / Munga) - वैज्ञानिक नाम: Moringa oleifera।"
+      },
+      "kn": {
+        "commonName": "ನುಗ್ಗೆಕಾಯಿ (Nuggekaayi)",
+        "description": "ನುಗ್ಗೆಕಾಯಿ (Nuggekaayi) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Moringa oleifera।"
+      },
+      "ta": {
+        "commonName": "முருங்கைக்காய் (Murungaikkai)",
+        "description": "முருங்கைக்காய் (Murungaikkai) - அறிவியல் பெயர்: Moringa oleifera."
+      },
+      "te": {
+        "commonName": "మునగకాయ (Munagakaya)",
+        "description": "మునగకాయ (Munagakaya) - శాస్త్రీయ నామం: Moringa oleifera."
+      },
+      "ml": {
+        "commonName": "മുരിങ്ങക്കായ (Muringakka)",
+        "description": "മുരിങ്ങക്കായ (Muringakka) - ശാസ്ത്രീയ നാമം: Moringa oleifera."
+      },
+      "mr": {
+        "commonName": "शेवगा (Shevga)",
+        "description": "शेवगा (Shevga) - शास्त्रीय नाव: Moringa oleifera।"
+      },
+      "gu": {
+        "commonName": "સરગવો (Saragvo)",
+        "description": "સરગવો (Saragvo) - વૈજ્ઞાનિક નામ: Moringa oleifera।"
+      },
+      "bn": {
+        "commonName": "সজনে ডাঁটা (Sojne Danta)",
+        "description": "সজনে ডাঁটা (Sojne Danta) - বৈজ্ঞানিক নাম: Moringa oleifera।"
+      },
+      "pa": {
+        "commonName": "ਸੁਹਾਂਜਣਾ (Suhanjana)",
+        "description": "ਸੁਹਾਂਜਣਾ (Suhanjana) - ਵਿਗਿਆਨਕ ਨਾਮ: Moringa oleifera।"
+      },
+      "as": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan - বৈজ্ঞানিক নাম: Moringa oleifera।"
+      },
+      "or": {
+        "commonName": "ସଜନା ଛୁଇଁ (Sajana Chhui)",
+        "description": "ସଜନା ଛୁଇଁ (Sajana Chhui) - ବୈଜ୍ଞାନିକ ନାମ: Moringa oleifera।"
+      },
+      "ur": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan - سائنسی نام: Moringa oleifera۔"
+      },
+      "ks": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "kok": {
+        "commonName": "शेवगा (Shevga)",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "ne": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "sa": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "mai": {
+        "commonName": "सहजन / मुनगा (Sahjan / Munga)",
+        "description": "सहजन / मुनगा (Sahjan / Munga) (Moringa oleifera)"
+      },
+      "mni": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "brx": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "doi": {
+        "commonName": "ਸੁਹਾਂਜਣਾ (Suhanjana)",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      },
+      "sat": {
+        "commonName": "Moringa / Drumstick / Sahjan",
+        "description": "Moringa / Drumstick / Sahjan (Moringa oleifera)"
+      }
+    }
+  },
+  {
+    "id": "arbi",
+    "commonName": "Arbi (Taro / Colocasia)",
+    "scientificName": "Colocasia esculenta",
+    "family": "Araceae",
+    "genus": "Colocasia",
+    "species": "esculenta",
+    "category": "Vegetable",
+    "subCategory": "Tuber & Leafy Vegetables",
+    "description": "Ancient tuberous perennial cultivated throughout India for its starchy nutrient-dense underground corms and large edible heart-shaped leaves.",
+    "identificationFeatures": [
+      "Foliage: Large, peltate, heart-shaped (elephant ear) leaves with water-repellent waxy surface",
+      "Petiole: Long fleshy green or purplish spongy stalks arising directly from underground corm",
+      "Tuber: Brown fibrous cylindrical corms with distinct horizontal rings and creamy white flesh"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Tropical Indo-Burma",
+      "Moist regions of Eastern and Southern India"
+    ],
+    "indianStates": [
+      "Uttar Pradesh",
+      "Bihar",
+      "West Bengal",
+      "Assam",
+      "Kerala",
+      "Odisha",
+      "Maharashtra",
+      "Punjab"
+    ],
+    "habitat": "Moist alluvial plains, water channel edges, kitchen gardens, and humid commercial fields",
+    "season": "Kharif / Zaid (February-March and June-July sowing)",
+    "growthHabit": "Erect perennial herb (0.5-1.5 m) grown as an annual tuber crop",
+    "soilRequirements": "Rich, moist, friable alluvial loams with plenty of organic humus and good moisture retention",
+    "waterRequirements": "High; continuous moisture needed, avoid drought stress",
+    "temperatureRange": "20°C - 35°C",
+    "sunlightRequirements": "Full sunlight to partial shade",
+    "propagation": "Daughter cormels or cut pieces of mother corm with active buds",
+    "uses": [
+      "Tuber vegetable",
+      "Leaf snacks (Patra)",
+      "Starch processing"
+    ],
+    "cultivationInformation": "Plant corms on ridges and furrows at 45 cm x 30 cm spacing. Earth up soil at 45 and 75 days.",
+    "commonPests": [
+      "Taro caterpillar",
+      "Aphids"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Colocasia Leaf Blight",
+        "scientificPathogen": "Phytophthora colocasiae",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked circular purplish-brown lesions on leaves oozing amber drops, leading to complete leaf collapse in humid weather"
+        ],
+        "prevention": [
+          "Use disease-free seed corms; cultivate tolerant varieties like Muktakeshi or Topi"
+        ],
+        "treatmentGuidance": [
+          "Spray Mancozeb 0.25% or Metalaxyl-Mancozeb 0.2% on foliage at first appearance of lesions"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Expanding water-soaked brown foliar patches",
+      "Corm rot"
+    ],
+    "prevention": [
+      "Pheromone traps for Spodoptera litura",
+      "Hand collection of egg clusters"
+    ],
+    "treatment": [
+      "Preventive bio-fungicide Trichoderma corm treatment"
+    ],
+    "toxicityWarning": "Contains calcium oxalate raphide crystals; MUST be thoroughly cooked or boiled with tamarind/lemon to prevent throat itching.",
+    "edibleParts": [
+      "Underground corms (tubers)",
+      "Young tender leaves",
+      "Petioles"
+    ],
+    "economicImportance": "High commercial demand throughout the year across wholesale vegetable mandis.",
+    "synonyms": [
+      "Taro",
+      "Colocasia",
+      "Kachalu",
+      "Kesavu",
+      "Seppankizhangu",
+      "Alu"
+    ],
+    "identificationKeywords": [
+      "arbi",
+      "taro",
+      "colocasia esculenta",
+      "kachalu",
+      "patra",
+      "alu vadi",
+      "seppankizhangu"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Arbi (Taro / Colocasia)",
+        "description": "Tuberous crop with edible starchy roots and large leaves used for patra and savory curries."
+      },
+      "hi": {
+        "commonName": "अरबी (Arbi / Ghuiyan)",
+        "description": "लोकप्रिय कंद वाली सब्जी, जिसके कंद की सब्जी और पत्तों से स्वादिष्ट पतौड़े/पात्रा बनते हैं।"
+      },
+      "kn": {
+        "commonName": "ಸಾವೆ / ಕೆಸುವಿನ ಗಡ್ಡೆ (Kesu / Seppan)",
+        "description": "ರುಚಿಕರ ಗೆಡ್ಡೆ ಮತ್ತು ಪತ್ರೊಡೆ ತಯಾರಿಸಲು ಬಳಸುವ ಎಲೆಗಳನ್ನು ಹೊಂದಿರುವ ಸಸ್ಯ."
+      },
+      "ta": {
+        "commonName": "சேப்பங்கிழங்கு (Seppankizhangu)",
+        "description": "சுவையான வறுவல் மற்றும் குழம்பு செய்ய பயன்படும் பாரம்பரிய கிழங்கு வகை."
+      },
+      "te": {
+        "commonName": "చామదుంప (Chamadumpa)",
+        "description": "ఆంధ్ర వంటకాల్లో ప్రసిద్ధి చెందిన రుచికరమైన దుంప మరియు ఆకులు."
+      },
+      "ml": {
+        "commonName": "ചേമ്പ് (Chempu)",
+        "description": "കേരളത്തിലെ പരമ്പരാഗത പോഷകസമൃദ്ധമായ കിഴങ്ങും താളും തരുന്ന സസ്യം."
+      },
+      "mr": {
+        "commonName": "अळू / अळूचे कंद (Alu)",
+        "description": "खमंग अळूवड्या करण्यासाठी वापरली जाणारी पाने व कंद देणारी भाजी."
+      },
+      "gu": {
+        "commonName": "અળવી (Alvi / Patra)",
+        "description": "સ્વાદિષ્ટ પાત્રા બનાવવા માટે વપરાતા પાંદડા અને કંદ આપતી વનસ્પતિ."
+      },
+      "bn": {
+        "commonName": "কচু শাক ও কচু (Kochu)",
+        "description": "বাঙালির অত্যন্ত প্রিয় সুস্বাদু কন্দ ও পাতা প্রদানকারী ঐতিহ্যবাহী সবজি।"
+      },
+      "pa": {
+        "commonName": "ਅਰਬੀ (Arbi)",
+        "description": "ਮਸ਼ਹੂਰ ਕੰਦ ਵਾਲੀ ਸਬਜ਼ੀ ਜਿਸਦੀ ਮਸਾਲੇਦਾਰ ਭਾਜੀ ਬਹੁਤ ਪਸੰਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+      },
+      "as": {
+        "commonName": "কচু (Kachu)",
+        "description": "অসমৰ পাৰম্পৰিক খাদ্যত ব্যৱহৃত পুষ্টিকৰ কচু আৰু তাৰ পাত।"
+      },
+      "or": {
+        "commonName": "ସାରୁ (Saru / Taro)",
+        "description": "ଓଡ଼ିଆ ଘରେ ଡାಲ್ମା ଓ ତରକାରିରେ ବହୁଳ ଭାବରେ ବ୍ୟବହୃତ କନ୍ଦ।"
+      },
+      "ur": {
+        "commonName": "اروی (Arvi)",
+        "description": "سالن اور تل کر کھانے کے لیے برصغیر کی معروف جڑ والی لذیذ سبزی۔"
+      }
+    },
+    "cropType": "Kharif",
+    "localNames": {
+      "hindi": "अरबी (Arbi)",
+      "kannada": "ಕೆಸು (Kesu)",
+      "tamil": "சேப்பங்கிழங்கு (Seppankizhangu)",
+      "telugu": "చామదుంప (Chamadumpa)",
+      "marathi": "अळू (Alu)",
+      "bengali": "কচু (Kochu)",
+      "gujarati": "અળવી (Alvi)",
+      "punjabi": "ਅਰਬੀ (Arbi)",
+      "malayalam": "ചേമ്പ് (Chempu)",
+      "odia": "ସାରୁ (Saru)",
+      "assamese": "কচু (Kachu)",
+      "urdu": "اروی (Arvi)"
+    },
+    "climate": "Warm, humid tropical and sub-tropical conditions",
+    "soil": "Deep, rich, friable sandy loam with abundant organic matter and pH 5.5-7.0",
+    "preferredPh": "5.5 - 7.0",
+    "temperature": "20°C - 35°C",
+    "rainfall": "1000 - 2000 mm",
+    "sowingInformation": "Plant seed corms (30-40 g) on ridges at 45x30 cm spacing, 5-7 cm depth",
+    "harvestingInformation": "Harvest tubers 150-180 days after planting when leaves begin to turn yellow and dry",
+    "growthDuration": "5 to 6 months",
+    "nutrientRequirements": "FYM 20 tonnes/ha, NPK 80:60:80 kg/ha with split nitrogen application",
+    "symptoms": [
+      "Chewed leaves and skeletonization by caterpillars"
+    ],
+    "treatmentGuidance": [
+      "Spray NSKE 5% or Bacillus thuringiensis (Bt) @ 2g/L for caterpillars"
+    ],
+    "regions": [
+      "Pan-India",
+      "Eastern India",
+      "South India"
+    ],
+    "farmerTips": [
+      "Dip planting corms in Trichoderma viride suspension (10g/L) to prevent seed-borne rot and enhance germination."
+    ],
+    "iconType": "vegetable"
+  },
+  {
+    "id": "ridgegourd",
+    "commonName": "Ridge Gourd (Turai / Hirekayi)",
+    "scientificName": "Luffa acutangula",
+    "family": "Cucurbitaceae",
+    "genus": "Luffa",
+    "species": "acutangula",
+    "category": "Vegetable",
+    "subCategory": "Gourds & Cucurbits",
+    "description": "Vigorous climbing annual cucurbit with characteristic 10-angled ribbed fruits harvested tender as a highly digestible green vegetable.",
+    "identificationFeatures": [
+      "Fruit: Cylindrical or club-shaped green fruit with 10 prominent longitudinal sharp ridges/ribs",
+      "Flowers: Pale yellow flowers opening in late afternoon and pollinated by crepuscular insects",
+      "Vine: Climbing angled tendril-bearing herbaceous vine with 5-7 angled palmately lobed leaves"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Tropical India and Southern Asia"
+    ],
+    "indianStates": [
+      "Maharashtra",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Madhya Pradesh"
+    ],
+    "habitat": "Vegetable gardens, commercial trellis plantations, and riverbed basins",
+    "season": "Kharif (June-July) and Summer (Jan-Feb)",
+    "growthHabit": "Climbing or prostrate annual vine with branched tendrils",
+    "soilRequirements": "Rich, fertile, well-drained sandy loam with good drainage and organic compost",
+    "waterRequirements": "Moderate; avoid water stagnation at collar root zone",
+    "temperatureRange": "22°C - 38°C",
+    "sunlightRequirements": "Full sunlight",
+    "propagation": "Direct seeding in pits or polybags for trellis transplanting",
+    "uses": [
+      "Tender vegetable",
+      "Dietary nutrition",
+      "Loofah sponge"
+    ],
+    "cultivationInformation": "Sow 2-3 seeds per hill at 1.5m x 1.0m spacing. Trellising on wire bower or bamboo pandal dramatically increases yield and straightens fruits.",
+    "commonPests": [
+      "Fruit fly",
+      "Pumpkin beetle"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Downy Mildew",
+        "scientificPathogen": "Pseudoperonospora cubensis",
+        "category": "fungal",
+        "symptoms": [
+          "Angular chlorotic yellow patches on upper leaf surface bounded by veins, with purplish-grey downy growth on undersides"
+        ],
+        "prevention": [
+          "Bower trellis training ensures air circulation; avoid splashing water on leaves"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 0.25% or Cymoxanil-Mancozeb 0.2%"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Angular yellow leaf mosaic",
+      "Fruit deformities from fly stings"
+    ],
+    "prevention": [
+      "Install cuelure traps at 15 traps/hectare"
+    ],
+    "treatment": [
+      "Neem oil 3% spray during initial growth"
+    ],
+    "toxicityWarning": "Bitter fruits should never be consumed due to toxic cucurbitacins.",
+    "edibleParts": [
+      "Tender immature ribbed fruits"
+    ],
+    "economicImportance": "High daily volume vegetable in urban mandis with fast harvest turnaround (45-50 days).",
+    "synonyms": [
+      "Turai",
+      "Torai",
+      "Hirekayi",
+      "Peerkangai",
+      "Beerakaya",
+      "Jhinge"
+    ],
+    "identificationKeywords": [
+      "ridge gourd",
+      "turai",
+      "luffa acutangula",
+      "hirekayi",
+      "peerkangai",
+      "beerakaya",
+      "jhinge",
+      "gourd"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Ridge Gourd (Turai / Hirekayi)",
+        "description": "Climbing vine with ribbed green fruits harvested tender for nutritious, easily digested curries."
+      },
+      "hi": {
+        "commonName": "तुरई / तोरी (Turai / Tori)",
+        "description": "धारियों वाली हरी बेलदार सब्जी, जो पचने में बहुत हल्की और स्वास्थ्यवर्धक होती है।"
+      },
+      "kn": {
+        "commonName": "ಹೀರೆಕಾಯಿ (Hirekayi)",
+        "description": "ಉದ್ದನೆಯ ಏಣುಗಳನ್ನು ಹೊಂದಿರುವ, ಪಲ್ಯ ಮತ್ತು ಸಾಂಬಾರಿಗೆ ಬಳಸುವ ಪ್ರಸಿದ್ಧ ತರಕಾರಿ."
+      },
+      "ta": {
+        "commonName": "பீர்க்கங்காய் (Peerkangai)",
+        "description": "எளிதில் செரிமானமாகக்கூடிய, மருத்துவ குணம் கொண்ட நார்ப்பொருளடங்கிய காய்."
+      },
+      "te": {
+        "commonName": "బీరకాయ (Beerakaya)",
+        "description": "ఆంధ్ర వంటకాల్లో రోటీ పచ్చడి మరియు కూరలకు విరివిగా వాడే పోషకభరిత కూరగాయ."
+      },
+      "ml": {
+        "commonName": "പീച്ചിങ്ങ (Peechinga)",
+        "description": "നാരുകൾ നിറഞ്ഞതും എളുപ്പം ദഹിക്കുന്നതുമായ നാടൻ പച്ചക്കറി."
+      },
+      "mr": {
+        "commonName": "दोडका / शिराळे (Dodka / Shirale)",
+        "description": "खाचा असणारी व शरीराला थंडावा देणारी चवदार हिरवी भाजी."
+      },
+      "gu": {
+        "commonName": "તુરીયાં (Turiya)",
+        "description": "પાચનમાં હલકી અને પૌષ્ટિક એવી ધારીવાળી જાણીતી શાકભાજી."
+      },
+      "bn": {
+        "commonName": "ঝিঙে (Jhinge)",
+        "description": "সহজে হজমযোগ্য এবং পেট ঠান্ডা রাখার জন্য উপকারী সুস্বাদু সবজি।"
+      },
+      "pa": {
+        "commonName": "ਤੋਰੀ (Tori)",
+        "description": "ਹਲਕੀ ਤੇ ਸਿਹਤਮੰਦ ਹਰੀ ਸਬਜ਼ੀ ਜਿਸਦੀ ਭਾਜੀ ਗਰਮੀਆਂ ਵਿੱਚ ਬਹੁਤ ਬਣਦੀ ਹੈ।"
+      },
+      "as": {
+        "commonName": "ভোল / ঝিঙা (Bhol / Jhinga)",
+        "description": "সহজপাচ্য আৰু পুষ্টিকৰ গুণযুক্ত লতাজাতীয় পাচলি।"
+      },
+      "or": {
+        "commonName": "ଜାହ୍ନି (Jahni / Ridge Gourd)",
+        "description": "ଓଡ଼ିଶାରେ ଘରେ ଘରେ ତରକାରି ଓ ଭଜା ପାଇଁ ବ୍ୟବହୃତ ଧାରଯୁକ୍ତ ପରିବା।"
+      },
+      "ur": {
+        "commonName": "توری (Tori / Turai)",
+        "description": "ہضم میں ہلکی اور گرمیوں کی مرغوب دھاری دار ہری سبزی۔"
+      }
+    },
+    "cropType": "Kharif",
+    "localNames": {
+      "hindi": "तुरई (Turai)",
+      "kannada": "ಹೀರೆಕಾಯಿ (Hirekayi)",
+      "tamil": "பீர்க்கங்காய் (Peerkangai)",
+      "telugu": "బీరకాయ (Beerakaya)",
+      "marathi": "दोडका (Dodka)",
+      "bengali": "ঝিঙে (Jhinge)",
+      "gujarati": "તુરીયાં (Turiya)",
+      "punjabi": "ਤੋਰੀ (Tori)",
+      "malayalam": "പീച്ചിങ്ങ (Peechinga)",
+      "odia": "ଜାହ୍ନି (Jahni)",
+      "assamese": "ভোল (Bhol)",
+      "urdu": "توری (Tori)"
+    },
+    "climate": "Warm, sunny tropical and sub-tropical weather",
+    "soil": "Rich sandy loam to clay loam with high organic matter and good drainage",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "22°C - 38°C",
+    "rainfall": "600 - 1500 mm",
+    "sowingInformation": "Sow 2-3 seeds per hill at 1.5m x 1m on bower or pandal trellis system",
+    "harvestingInformation": "Pick tender medium-sized green fruits every 3-4 days before seeds harden",
+    "growthDuration": "70 to 100 days (harvest begins at 45-50 days)",
+    "nutrientRequirements": "FYM 15 tonnes/ha, NPK 60:40:40 kg/ha",
+    "symptoms": [
+      "Punctures on fruits oozing gum",
+      "Maggots inside"
+    ],
+    "treatmentGuidance": [
+      "Collect and bury fallen fruits; spray neem formulation 3%"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Grow on trellis or bower instead of trailing on ground; yields increase by over 200% and fruits grow straight."
+    ],
+    "iconType": "vegetable"
+  }
+]

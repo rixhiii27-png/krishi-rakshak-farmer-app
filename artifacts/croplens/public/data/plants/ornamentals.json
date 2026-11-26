@@ -1,0 +1,180 @@
+[
+  {
+    "id": "bougainvillea",
+    "commonName": "Bougainvillea (Booganbel / Paper Flower)",
+    "scientificName": "Bougainvillea spectabilis",
+    "family": "Nyctaginaceae",
+    "genus": "Bougainvillea",
+    "species": "spectabilis",
+    "category": "Ornamental",
+    "subCategory": "Ornamental Woody Climbers & Shrubs",
+    "description": "Spectacular, drought-hardy woody climbing shrub adorned with vibrant paper-like bracts in shades of magenta, red, purple, orange, and white.",
+    "identificationFeatures": [
+      "Bracts: Colorful, papery, delicate petal-like modified leaves (bracts) surrounding small creamy-white tubular flowers",
+      "Thorns: Sharp, curved, stout axillary spines on woody stems helping it climb fences and trellises",
+      "Foliage: Alternate, ovate-acuminate dull green leaves"
+    ],
+    "nativeOrIntroduced": "introduced",
+    "nativeRegions": [
+      "Introduced and celebrated across India as premier landscape climber"
+    ],
+    "indianStates": [
+      "Pan-India (all urban and rural landscapes)"
+    ],
+    "habitat": "Compound walls, garden arches, highway dividers, pergolas, and sunny building facades",
+    "season": "Perennial (continuous blooms, peak February to June)",
+    "growthHabit": "Thorny woody evergreen scrambling climber or pruned shrub (3-12 m)",
+    "soilRequirements": "Tolerates all well-drained soils, rocky outcrops, and degraded urban ground",
+    "waterRequirements": "Very low; overwatering reduces flowers and causes excessive leaf growth",
+    "temperatureRange": "10°C - 48°C",
+    "sunlightRequirements": "Full sunlight (intolerant of shade)",
+    "propagation": "Hardwood or semi-hardwood stem cuttings treated with rooting hormone",
+    "uses": [
+      "Landscape screening",
+      "Compound wall ornament",
+      "Living thorny security hedge"
+    ],
+    "cultivationInformation": "Plant cuttings along boundary walls at 2m spacing. Withhold excessive irrigation to stimulate profuse blooming.",
+    "commonPests": [
+      "Aphids on tender shoot tips",
+      "Caterpillars"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Bougainvillea Leaf Spot",
+        "scientificPathogen": "Cercospora bougainvilleae",
+        "category": "fungal",
+        "symptoms": [
+          "Small circular brown to tan lesions with reddish-purple margins on leaves and bracts"
+        ],
+        "prevention": [
+          "Avoid overhead irrigation splashing water onto dense foliage"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray of Copper Oxychloride 0.2% during persistent rainy spells"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Brown spots on papery colorful bracts"
+    ],
+    "prevention": [
+      "Adequate sun exposure and ventilation"
+    ],
+    "treatment": [
+      "Neem oil 3% spray on aphids"
+    ],
+    "toxicityWarning": "Mildly irritating sap; sharp spines require thick gloves during pruning.",
+    "edibleParts": [
+      "None; ornamental landscape asset"
+    ],
+    "economicImportance": "High commercial nursery demand for potted specimens, bonsai, and municipal landscape contracts.",
+    "synonyms": [
+      "Paper Flower",
+      "Booganbel",
+      "Kagithapu Puvvu",
+      "Kagada Poovu"
+    ],
+    "identificationKeywords": [
+      "bougainvillea",
+      "bougainvillea spectabilis",
+      "paper flower",
+      "booganbel",
+      "climber",
+      "ornamental",
+      "bracts"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Bougainvillea (Paper Flower)",
+        "description": "Hardy thorny climber with vibrant papery bracts in magenta, pink, and white."
+      },
+      "hi": {
+        "commonName": "बोगनवेल (Bougainvillea / Paper Flower)",
+        "description": "कागजी फूलों वाली अत्यंत सुंदर और मजबूत बेल, जो चिलचिलाती धूप में भी रंग-बिरंगी खिलती है।"
+      },
+      "kn": {
+        "commonName": "ಕಾಗದದ ಹೂವು (Kagada Hoovu / Bougainvillea)",
+        "description": "ಕಾಗದದಂತಹ ಬಣ್ಣಬಣ್ಣದ ರಕ್ಷಾಪತ್ರೆಗಳನ್ನು ಹೊಂದಿರುವ ಕಠಿಣ ಬರ ನಿರೋಧಕ ಅಲಂಕಾರಿಕ ಬಳ್ಳಿ."
+      },
+      "ta": {
+        "commonName": "காகிதப்பூ (Kagitha Poo)",
+        "description": "வறட்சியைத் தாங்கி பல வண்ணங்களில் காகிதம் போல் பூத்துக் குலுங்கும் அழகுத் தாவரம்."
+      },
+      "te": {
+        "commonName": "కాగితం పూలు (Kagitham Poolu)",
+        "description": "రకరకాల రంగుల్లో కాగితంలా వికసించే బలమైన మరియు అందమైన తీగ మొక్క."
+      },
+      "ml": {
+        "commonName": "കടലാസ് പൂവ് (Kadalas Poovu)",
+        "description": "കടലാസ് പോലെയുള്ള മനോഹరമായ പൂക്കളുള്ള കേരളത്തിലെങ്ങും കാണുന്ന വള്ളിച്ചെടി."
+      },
+      "mr": {
+        "commonName": "बोगनवेल / कागदी फूल (Boganvel)",
+        "description": "उन्हाळ्यातही रंगीबेरंगी कागदी फुलांनी बहरणारी अत्यंत काटक व सुंदर वेल."
+      },
+      "gu": {
+        "commonName": "બોગનવેલ (Boganvel)",
+        "description": "કાગળ જેવા રંગબેરંગી ફૂલો આપતી ઉનાળામાં પણ શોભતી કાંટાળી વેલ."
+      },
+      "bn": {
+        "commonName": "কাগজ ফুল (Kagoj Phul)",
+        "description": "কাগজের মতো রঙিন পাতায় শোভিত অত্যন্ত কষ্টসহিষ্ণু ও মনোরম লতানো গাছ।"
+      },
+      "pa": {
+        "commonName": "ਬੋਗਨਵੇਲ (Bougainvillea)",
+        "description": "ਕਾਗਜ਼ ਵਰਗੇ ਰੰਗ-ਬਿਰੰਗੇ ਫੁੱਲਾਂ ਵਾਲੀ ਬਹੁਤ ਹੀ ਮਜ਼ਬੂਤ ਅਤੇ ਸੁੰਦਰ ਵੇਲ।"
+      },
+      "as": {
+        "commonName": "কাগজ ফুল (Kagoj Phul)",
+        "description": "কাগজৰ দৰে ৰঙীন পাহিৰে সুশোভিত জনপ্ৰিয় লতাজাতীয় ফুলৰ গছ।"
+      },
+      "or": {
+        "commonName": "କାଗଜ ଫୁଲ (Kagaja Phula)",
+        "description": "କାଗଜ ପରି ପାଖୁଡ଼ା ଥିବା ରଙ୍ଗବେରଙ୍ଗର ଚିରହରିତ୍ ସୌନ୍ଦର୍ଯ୍ୟବର୍ଦ୍ଧକ ଲତା।"
+      },
+      "ur": {
+        "commonName": "بوگن ویل (Bougainvillea)",
+        "description": "کاغذ جیسے رنگ برنگے پتوں والی سخت جان اور دیدہ زیب باغبانی بیل۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "बोगनवेल (Boganvel)",
+      "kannada": "ಕಾಗದದ ಹೂವು (Kagada Hoovu)",
+      "tamil": "காகிதப்பூ (Kagitha Poo)",
+      "telugu": "కాగితం పూలు (Kagitham Poolu)",
+      "marathi": "बोगनवेल (Boganvel)",
+      "bengali": "কাগজ ফুল (Kagoj Phul)",
+      "gujarati": "બોગનવેલ (Boganvel)",
+      "punjabi": "ਬੋਗਨਵੇਲ (Boganvel)",
+      "malayalam": "കടലാസ് പൂവ് (Kadalas Poovu)",
+      "odia": "କାଗଜ ଫୁଲ (Kagaja Phula)",
+      "assamese": "কাগজ ফুল (Kagoj Phul)",
+      "urdu": "بوگن ویل (Bougainvillea)"
+    },
+    "climate": "Hot tropical and subtropical plains; thrives in dry sunny weather",
+    "soil": "Tolerant of all soil types from sandy to rocky ground; needs good drainage",
+    "preferredPh": "5.5 - 7.5",
+    "temperature": "10°C - 48°C",
+    "rainfall": "300 - 1500 mm",
+    "sowingInformation": "Hardwood stem cuttings planted during monsoon or spring in 40 cm pits",
+    "harvestingInformation": "Prune annually after major blooming flush in rainy season to shape hedge",
+    "growthDuration": "Long-lived perennial woody shrub",
+    "nutrientRequirements": "Minimal; high nitrogen fertilizer should be avoided as it stops flowering",
+    "symptoms": [
+      "Curled tender shoot tips from aphid sap sucking"
+    ],
+    "treatmentGuidance": [
+      "Foliar neem oil 3% spray manages aphids effectively"
+    ],
+    "regions": [
+      "Pan-India"
+    ],
+    "farmerTips": [
+      "Do not overwater or heavily fertilize bougainvillea; water stress actually triggers profuse bursts of brilliant color."
+    ],
+    "iconType": "flower"
+  }
+]

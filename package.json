@@ -3,6 +3,10 @@
   "version": "0.0.0",
   "license": "MIT",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "workspaces": [
     "artifacts/*",
     "lib/*",
@@ -10,12 +14,19 @@
   ],
   "scripts": {
     "dev": "npm run dev --workspace=@workspace/croplens",
-    "build": "npm run build --workspace=@workspace/croplens",
-    "typecheck": "tsc --build",
-    "lint": "tsc --build"
+    "build": "npm run build --workspace=@workspace/croplens && esbuild server/server-entry.ts --bundle --platform=node --format=cjs --outfile=dist/server.cjs && cp dist/server.cjs dist/server.js && cp dist/server.cjs server.cjs",
+    "start": "node server.ts",
+    "typecheck": "tsc --build && npm run typecheck --workspace=@workspace/croplens",
+    "lint": "tsc --build && npm run typecheck --workspace=@workspace/croplens"
   },
   "dependencies": {
-    "@replit/connectors-sdk": "^0.4.3"
+    "@google/genai": "^2.22.0",
+    "@replit/connectors-sdk": "^0.4.3",
+    "@types/leaflet": "^1.9.22",
+    "esbuild": "^0.28.2",
+    "geotiff": "^3.0.5",
+    "leaflet": "^1.9.4",
+    "tsx": "^4.23.13"
   },
   "devDependencies": {
     "prettier": "^3.9.6",

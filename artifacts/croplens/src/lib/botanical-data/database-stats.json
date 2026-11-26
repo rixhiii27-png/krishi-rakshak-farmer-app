@@ -1,0 +1,16 @@
+{
+  "datasetVersion": "3.0.0-verified",
+  "databaseVersion": "3.0.0",
+  "lastUpdated": "2026-09-27T08:59:31.302Z",
+  "license": "CC-BY 4.0 (Kew POWO / WCVP) & Government Open Data License (ICAR / FAO)",
+  "totalRecords": 34196,
+  "verifiedRecords": 34196,
+  "cropRecords": 174,
+  "botanicalRecords": 34022,
+  "totalAgriculturalCrops": 174,
+  "totalBotanicalSpecies": 34022,
+  "totalFamilies": 27,
+  "totalGenera": 91,
+  "synonymCount": 104,
+  "aliasCount": 867
+}

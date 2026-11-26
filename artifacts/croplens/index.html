@@ -2,10 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>Krishi Rakshak - CropLens</title>
     <meta name="description" content="Smart crop advisory, disease scanning, weather forecasts, and marketplace for farmers." />
     <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#063b2c" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#063b2c" />
     <meta property="og:title" content="Krishi Rakshak - CropLens" />
     <meta property="og:description" content="Smart crop advisory, disease scanning, weather forecasts, and marketplace for farmers." />
     <meta property="og:type" content="website" />
@@ -16,9 +20,146 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      /* Zero-JS / Pre-Hydration Initial Shell: Guarantees zero black screens */
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+        background-color: #F7F5ED;
+        color: #17352D;
+        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root {
+        min-height: 100vh;
+        background-color: #F7F5ED;
+        color: #17352D;
+      }
+      .krishi-boot-shell {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: radial-gradient(circle at center, #0a4f3c 0%, #063b2c 100%);
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        text-align: center;
+        box-sizing: border-box;
+      }
+      .krishi-boot-logo {
+        width: 76px;
+        height: 76px;
+        border-radius: 22px;
+        background: rgba(16, 185, 129, 0.18);
+        border: 1.5px solid rgba(52, 211, 153, 0.45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+        animation: krishiPulse 2s ease-in-out infinite;
+      }
+      .krishi-boot-title {
+        font-size: 24px;
+        font-weight: 900;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #ffffff;
+        margin: 0 0 6px 0;
+      }
+      .krishi-boot-sub {
+        font-size: 13px;
+        font-weight: 600;
+        color: #6ee7b7;
+        margin: 0 0 24px 0;
+        letter-spacing: 0.02em;
+      }
+      .krishi-boot-bar {
+        width: 180px;
+        height: 6px;
+        background: rgba(6, 44, 34, 0.8);
+        border-radius: 999px;
+        overflow: hidden;
+        border: 1px solid rgba(52, 211, 153, 0.25);
+        margin-bottom: 12px;
+      }
+      .krishi-boot-progress {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, #34d399, #2dd4bf, #fbbf24);
+        border-radius: 999px;
+        animation: krishiLoadBar 1.8s infinite ease-in-out;
+      }
+      .krishi-boot-status {
+        font-size: 12px;
+        color: rgba(209, 250, 229, 0.8);
+        font-weight: 500;
+      }
+      .krishi-timeout-box {
+        display: none;
+        margin-top: 20px;
+      }
+      .krishi-reload-btn {
+        background: #10b981;
+        color: #022c22;
+        border: none;
+        border-radius: 12px;
+        padding: 10px 20px;
+        font-weight: 700;
+        font-size: 13px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+      }
+      @keyframes krishiPulse {
+        0%, 100% { transform: scale(1); opacity: 0.9; }
+        50% { transform: scale(1.04); opacity: 1; }
+      }
+      @keyframes krishiLoadBar {
+        0% { transform: translateX(-100%); }
+        50% { transform: translateX(0%); }
+        100% { transform: translateX(100%); }
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- High-resilience inline fallback: replaced immediately upon React mount -->
+      <div class="krishi-boot-shell" id="krishi-initial-loader">
+        <div class="krishi-boot-logo">
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path>
+            <path d="M12 12v6"></path>
+            <path d="M9 15l3-3 3 3"></path>
+          </svg>
+        </div>
+        <div class="krishi-boot-title">KRISHI RAKSHAK</div>
+        <div class="krishi-boot-sub">AI Kisan Companion &bull; Smart Agriculture</div>
+        <div class="krishi-boot-bar">
+          <div class="krishi-boot-progress"></div>
+        </div>
+        <div class="krishi-boot-status">Loading farm tools & crop guides...</div>
+        
+        <div class="krishi-timeout-box" id="krishi-timeout-alert">
+          <p style="font-size: 12px; color: #fef08a; margin-bottom: 8px;">Network seems slow. Tap below to reload:</p>
+          <button class="krishi-reload-btn" onclick="window.location.reload()">Reload Application</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Safety timer: If React hasn't replaced the loader after 6 seconds, show friendly reload button
+      setTimeout(function() {
+        var box = document.getElementById('krishi-timeout-alert');
+        if (box && document.getElementById('krishi-initial-loader')) {
+          box.style.display = 'block';
+        }
+      }, 6000);
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

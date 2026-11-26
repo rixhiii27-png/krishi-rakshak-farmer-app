@@ -1,0 +1,2926 @@
+[
+  {
+    "id": "chilli",
+    "commonName": "Chilli (Hot Pepper)",
+    "scientificName": "Capsicum annuum",
+    "family": "Solanaceae",
+    "genus": "Capsicum",
+    "species": "annuum",
+    "category": "Spice",
+    "cropType": "All-season",
+    "localNames": {
+      "hindi": "मिर्च (Mirch)",
+      "kannada": "ಮೆಣಸಿನಕಾಯಿ (Menasinakai)",
+      "tamil": "மிளகாய் (Milagai)",
+      "telugu": "మిరపకాయ (Mirapakaya)",
+      "marathi": "मिरची (Mirchi)",
+      "bengali": "লঙ্কা / মরিচ (Lanka / Morich)",
+      "gujarati": "મરચાં (Marcha)",
+      "punjabi": "ਮਿਰਚ (Mirch)",
+      "malayalam": "മുളക് (Mulaku)",
+      "odia": "ଲଙ୍କା (Lanka)"
+    },
+    "season": "Kharif (June - Oct), Rabi (Sept - Feb), Summer in irrigated areas",
+    "climate": "Warm and humid tropical climate; sensitive to heavy frost and waterlogged conditions",
+    "soil": "Well-drained black clayey loam or rich fertile sandy loam with high drainage",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "20°C - 30°C",
+    "waterRequirements": "Medium; avoid water stagnation in root zone which rapidly triggers fungal damping off",
+    "rainfall": "600 - 1200 mm",
+    "sowingInformation": "Transplant 30-35 day seedlings in raised beds at 60x45cm or 75x45cm spacing with silver-black mulch",
+    "harvestingInformation": "Pick green chillies periodically every 10-14 days; harvest fully red ripe pods for dry red chilli processing",
+    "growthDuration": "120 - 180 days",
+    "nutrientRequirements": "FYM 20 t/ha + N:P:K 120-150 : 60-80 : 80-100 kg/ha with micronutrient zinc and boron sprays",
+    "commonDiseases": [
+      {
+        "name": "Anthracnose / Dieback / Fruit Rot",
+        "scientificPathogen": "Colletotrichum capsici",
+        "category": "fungal",
+        "symptoms": [
+          "Die-back of tender twigs starting from top downward with straw-colored withered tips",
+          "Sunken circular dark lesions with concentric rings of black acervuli on ripe fruits"
+        ],
+        "prevention": [
+          "Seed treatment with Thiram (3g/kg)",
+          "Collect and destroy dry infected twigs before flowering"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Azoxystrobin (1ml/L) or Tebuconazole (1ml/L) at flowering and fruit formation"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Chilli Leaf Curl Murda Complex",
+        "scientificPathogen": "Chilli leaf curl virus & thrips/mite vector feeding complex",
+        "category": "viral",
+        "symptoms": [
+          "Upward curling of leaves (Thrips feeding)",
+          "Downward inverted boat-shape curling (Yellow mite feeding)",
+          "Severe clustering and stunted bushy plant"
+        ],
+        "prevention": [
+          "Install blue sticky traps (for thrips) and yellow sticky traps (for whitefly) @ 25/acre",
+          "Grow maize or sorghum as border crop (4 rows)"
+        ],
+        "treatmentGuidance": [
+          "Spray Fipronil 5% SC (1.5ml/L) for thrips; Fenazaquin or Spiromesifen (1ml/L) for mites; remove virus infected plants"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Chilli Thrips (Scirtothrips dorsalis)",
+      "Yellow Mite (Polyphagotarsonemus latus)",
+      "Fruit Borer (Spodoptera litura)",
+      "Aphids"
+    ],
+    "symptoms": [
+      "Upward leaf curling",
+      "Brown streaks and scarring on chilli fruit skin",
+      "Holes bored into young green chillies"
+    ],
+    "prevention": [
+      "Use silver reflective mulch film to deter thrips landing; spray neem oil (3ml/L) preventively",
+      "Seed treatment with Thiram (3g/kg)",
+      "Collect and destroy dry infected twigs before flowering",
+      "Install blue sticky traps (for thrips) and yellow sticky traps (for whitefly) @ 25/acre",
+      "Grow maize or sorghum as border crop (4 rows)"
+    ],
+    "treatmentGuidance": [
+      "Spray Spinetoram 11.7% SC (0.9ml/L) or Cyantraniliprole 10.26% OD (1.2ml/L) for severe thrips infestation"
+    ],
+    "uses": [
+      "Essential culinary spice providing pungency (Capsaicin) and color (Capsanthin)",
+      "Oleoresin extraction for industrial food flavorings and pharmaceuticals"
+    ],
+    "regions": [
+      "Andhra Pradesh (Guntur - Asia’s largest chilli yard)",
+      "Telangana (Warangal)",
+      "Karnataka (Byadagi)",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "searchKeywords": [
+      "chilli",
+      "mirch",
+      "menasinakai",
+      "milagai",
+      "mirchi",
+      "capsicum annuum",
+      "byadagi",
+      "guntur chilli",
+      "hot pepper",
+      "spice"
+    ],
+    "farmerTips": [
+      "Byadagi chillies are internationally famous for their intense red oleoresin color with mild pungency, highly prized in global extraction markets"
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Spices & Condiments",
+    "description": "Chilli (Hot Pepper) (Capsicum annuum) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Andhra Pradesh (Guntur - Asia’s largest chilli yard)",
+      "Telangana (Warangal)",
+      "Karnataka (Byadagi)",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "indianStates": [
+      "Andhra Pradesh (Guntur - Asia’s largest chilli yard)",
+      "Telangana (Warangal)",
+      "Karnataka (Byadagi)",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Odisha"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Well-drained black clayey loam or rich fertile sandy loam with high drainage",
+    "temperatureRange": "20°C - 30°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 30-35 day seedlings in raised beds at 60x45cm or 75x45cm spacing with silver-black mulch",
+    "cultivationInformation": "Transplant 30-35 day seedlings in raised beds at 60x45cm or 75x45cm spacing with silver-black mulch. Pick green chillies periodically every 10-14 days; harvest fully red ripe pods for dry red chilli processing. Growth cycle: 120 - 180 days. Fertilizer: FYM 20 t/ha + N:P:K 120-150 : 60-80 : 80-100 kg/ha with micronutrient zinc and boron sprays.",
+    "diseaseSymptoms": [
+      "Die-back of tender twigs starting from top downward with straw-colored withered tips",
+      "Sunken circular dark lesions with concentric rings of black acervuli on ripe fruits",
+      "Upward curling of leaves (Thrips feeding)",
+      "Downward inverted boat-shape curling (Yellow mite feeding)",
+      "Severe clustering and stunted bushy plant"
+    ],
+    "treatment": [
+      "Spray Spinetoram 11.7% SC (0.9ml/L) or Cyantraniliprole 10.26% OD (1.2ml/L) for severe thrips infestation",
+      "Foliar spray with Azoxystrobin (1ml/L) or Tebuconazole (1ml/L) at flowering and fruit formation",
+      "Spray Fipronil 5% SC (1.5ml/L) for thrips; Fenazaquin or Spiromesifen (1ml/L) for mites; remove virus infected plants"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Chilli (Hot Pepper)",
+      "Capsicum annuum",
+      "chilli",
+      "mirch",
+      "menasinakai",
+      "milagai",
+      "mirchi",
+      "capsicum annuum",
+      "byadagi",
+      "guntur chilli",
+      "hot pepper",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "chilli",
+      "mirch",
+      "menasinakai",
+      "milagai",
+      "mirchi",
+      "capsicum annuum",
+      "byadagi",
+      "guntur chilli",
+      "hot pepper",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "hi": {
+        "commonName": "मिर्च (Mirch)",
+        "description": "मिर्च (Mirch) - वैज्ञानिक नाम: Capsicum annuum।"
+      },
+      "kn": {
+        "commonName": "ಮೆಣಸಿನಕಾಯಿ (Menasinakai)",
+        "description": "ಮೆಣಸಿನಕಾಯಿ (Menasinakai) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Capsicum annuum।"
+      },
+      "ta": {
+        "commonName": "மிளகாய் (Milagai)",
+        "description": "மிளகாய் (Milagai) - அறிவியல் பெயர்: Capsicum annuum."
+      },
+      "te": {
+        "commonName": "మిరపకాయ (Mirapakaya)",
+        "description": "మిరపకాయ (Mirapakaya) - శాస్త్రీయ నామం: Capsicum annuum."
+      },
+      "ml": {
+        "commonName": "മുളക് (Mulaku)",
+        "description": "മുളക് (Mulaku) - ശാസ്ത്രീയ നാമം: Capsicum annuum."
+      },
+      "mr": {
+        "commonName": "मिरची (Mirchi)",
+        "description": "मिरची (Mirchi) - शास्त्रीय नाव: Capsicum annuum।"
+      },
+      "gu": {
+        "commonName": "મરચાં (Marcha)",
+        "description": "મરચાં (Marcha) - વૈજ્ઞાનિક નામ: Capsicum annuum।"
+      },
+      "bn": {
+        "commonName": "লঙ্কা / মরিচ (Lanka / Morich)",
+        "description": "লঙ্কা / মরিচ (Lanka / Morich) - বৈজ্ঞানিক নাম: Capsicum annuum।"
+      },
+      "pa": {
+        "commonName": "ਮਿਰਚ (Mirch)",
+        "description": "ਮਿਰਚ (Mirch) - ਵਿਗਿਆਨਕ ਨਾਮ: Capsicum annuum।"
+      },
+      "as": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) - বৈজ্ঞানিক নাম: Capsicum annuum।"
+      },
+      "or": {
+        "commonName": "ଲଙ୍କା (Lanka)",
+        "description": "ଲଙ୍କା (Lanka) - ବୈଜ୍ଞାନିକ ନାମ: Capsicum annuum।"
+      },
+      "ur": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) - سائنسی نام: Capsicum annuum۔"
+      },
+      "ks": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "kok": {
+        "commonName": "मिरची (Mirchi)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "ne": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "sa": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "mai": {
+        "commonName": "मिर्च (Mirch)",
+        "description": "मिर्च (Mirch) (Capsicum annuum)"
+      },
+      "mni": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "brx": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "doi": {
+        "commonName": "ਮਿਰਚ (Mirch)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      },
+      "sat": {
+        "commonName": "Chilli (Hot Pepper)",
+        "description": "Chilli (Hot Pepper) (Capsicum annuum)"
+      }
+    }
+  },
+  {
+    "id": "turmeric",
+    "commonName": "Turmeric",
+    "scientificName": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "genus": "Curcuma",
+    "species": "longa",
+    "category": "Spice",
+    "cropType": "Kharif",
+    "localNames": {
+      "hindi": "हल्दी (Haldi)",
+      "kannada": "ಅರಿಶಿನ (Arishina)",
+      "tamil": "மஞ்சள் (Manjal)",
+      "telugu": "పసుపు (Pasupu)",
+      "marathi": "हळद (Halad)",
+      "bengali": "হলুদ (Holud)",
+      "gujarati": "હળદર (Haldar)",
+      "punjabi": "ਹਲਦੀ (Haldi)",
+      "malayalam": "മഞ്ഞൾ (Manjal)",
+      "odia": "ହଳଦୀ (Haladi)"
+    },
+    "season": "Kharif (Sowing May - June, harvest Jan - March)",
+    "climate": "Warm and humid tropical climate with high rainfall or assured irrigation; thrives in partial shade",
+    "soil": "Well-drained rich loamy or alluvial soil rich in organic humus; loose soil essential for rhizome enlargement",
+    "preferredPh": "5.5 - 7.5",
+    "temperature": "20°C - 35°C",
+    "waterRequirements": "High; requires 15-20 light irrigations; continuous soil moisture without water stagnation; 1500-2000 mm",
+    "rainfall": "1200 - 2000 mm",
+    "sowingInformation": "Plant healthy mother or finger rhizomes (25-35g with 1-2 buds) on raised beds or ridges at 30x20cm or 45x25cm spacing; mulch with green leaves (15 t/ha)",
+    "harvestingInformation": "Harvest when lower leaves turn yellow and completely dry out to the ground (8-9 months after planting)",
+    "growthDuration": "240 - 270 days",
+    "nutrientRequirements": "FYM 30-40 t/ha + N:P:K 120-150 : 60 : 120 kg/ha applied in 3 split doses at 30, 60, and 90 days with heavy organic mulching",
+    "commonDiseases": [
+      {
+        "name": "Rhizome Rot / Soft Rot (Pythium aphanidermatum)",
+        "scientificPathogen": "Pythium aphanidermatum",
+        "category": "fungal",
+        "symptoms": [
+          "Yellowing of lower leaves progressing to pseudostem",
+          "Basal portion of shoot becomes water-soaked and rots; shoots pull out effortlessly with foul decayed rhizome base"
+        ],
+        "prevention": [
+          "Seed rhizome treatment with Metalaxyl + Mancozeb (2.5g/L) for 30 minutes before planting",
+          "Ensure excellent raised bed drainage"
+        ],
+        "treatmentGuidance": [
+          "Soil drenching with Copper Oxychloride (3g/L) or Metalaxyl (2g/L) around affected bed clusters"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Leaf Blotch / Leaf Spot (Taphrina maculans / Colletotrichum capsici)",
+        "scientificPathogen": "Taphrina maculans",
+        "category": "fungal",
+        "symptoms": [
+          "Small rectangular or elliptical brownish-yellow spots on both leaf surfaces coalescing into large dry patches"
+        ],
+        "prevention": [
+          "Spray Mancozeb (2.5g/L) preventively in August during monsoon flush"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Propiconazole (1ml/L) or Carbendazim (1g/L)"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Shoot Borer (Conogethes punctiferalis)",
+      "Rhizome Scale",
+      "Thrips",
+      "Nematodes"
+    ],
+    "symptoms": [
+      "Bore holes in pseudostems with frass; central shoot withers into dead heart"
+    ],
+    "prevention": [
+      "Dip seed rhizomes in Chlorpyrifos (2ml/L) before storage and planting",
+      "Seed rhizome treatment with Metalaxyl + Mancozeb (2.5g/L) for 30 minutes before planting",
+      "Ensure excellent raised bed drainage",
+      "Spray Mancozeb (2.5g/L) preventively in August during monsoon flush"
+    ],
+    "treatmentGuidance": [
+      "Spray Dimethoate (1.7ml/L) or Spinetoram (0.9ml/L) for shoot borer at first sign of pinholes"
+    ],
+    "uses": [
+      "Golden spice for daily Indian cooking and sacred rituals",
+      "Natural therapeutic Curcumin (high antioxidant & anti-inflammatory)",
+      "Natural textile dyes and international pharmaceutical extracts"
+    ],
+    "regions": [
+      "Telangana (Nizamabad - turmeric trading hub)",
+      "Maharashtra (Sangli, Hingoli - high curcumin)",
+      "Tamil Nadu (Erode - Turmeric City)",
+      "Andhra Pradesh (Duggirala)",
+      "Odisha (Kandhamal Haldi - GI Tag)",
+      "Kerala"
+    ],
+    "searchKeywords": [
+      "turmeric",
+      "haldi",
+      "arishina",
+      "manjal",
+      "pasupu",
+      "halad",
+      "holud",
+      "curcuma longa",
+      "curcumin",
+      "spice",
+      "medicinal"
+    ],
+    "farmerTips": [
+      "Heavy organic mulching with green leaves (15 tonnes/ha at planting and 10 tonnes at 45 days) prevents weed growth, retains moisture, and boosts rhizome yield by 40%!"
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Turmeric (Curcuma longa) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Telangana (Nizamabad - turmeric trading hub)",
+      "Maharashtra (Sangli, Hingoli - high curcumin)",
+      "Tamil Nadu (Erode - Turmeric City)",
+      "Andhra Pradesh (Duggirala)",
+      "Odisha (Kandhamal Haldi - GI Tag)",
+      "Kerala"
+    ],
+    "indianStates": [
+      "Telangana (Nizamabad - turmeric trading hub)",
+      "Maharashtra (Sangli, Hingoli - high curcumin)",
+      "Tamil Nadu (Erode - Turmeric City)",
+      "Andhra Pradesh (Duggirala)",
+      "Odisha (Kandhamal Haldi - GI Tag)",
+      "Kerala"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Well-drained rich loamy or alluvial soil rich in organic humus; loose soil essential for rhizome enlargement",
+    "temperatureRange": "20°C - 35°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant healthy mother or finger rhizomes (25-35g with 1-2 buds) on raised beds or ridges at 30x20cm or 45x25cm spacing; mulch with green leaves (15 t/ha)",
+    "cultivationInformation": "Plant healthy mother or finger rhizomes (25-35g with 1-2 buds) on raised beds or ridges at 30x20cm or 45x25cm spacing; mulch with green leaves (15 t/ha). Harvest when lower leaves turn yellow and completely dry out to the ground (8-9 months after planting). Growth cycle: 240 - 270 days. Fertilizer: FYM 30-40 t/ha + N:P:K 120-150 : 60 : 120 kg/ha applied in 3 split doses at 30, 60, and 90 days with heavy organic mulching.",
+    "diseaseSymptoms": [
+      "Yellowing of lower leaves progressing to pseudostem",
+      "Basal portion of shoot becomes water-soaked and rots; shoots pull out effortlessly with foul decayed rhizome base",
+      "Small rectangular or elliptical brownish-yellow spots on both leaf surfaces coalescing into large dry patches"
+    ],
+    "treatment": [
+      "Spray Dimethoate (1.7ml/L) or Spinetoram (0.9ml/L) for shoot borer at first sign of pinholes",
+      "Soil drenching with Copper Oxychloride (3g/L) or Metalaxyl (2g/L) around affected bed clusters",
+      "Foliar spray with Propiconazole (1ml/L) or Carbendazim (1g/L)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Turmeric",
+      "Curcuma longa",
+      "turmeric",
+      "haldi",
+      "arishina",
+      "manjal",
+      "pasupu",
+      "halad",
+      "holud",
+      "curcuma longa",
+      "curcumin",
+      "spice",
+      "medicinal"
+    ],
+    "identificationKeywords": [
+      "turmeric",
+      "haldi",
+      "arishina",
+      "manjal",
+      "pasupu",
+      "halad",
+      "holud",
+      "curcuma longa",
+      "curcumin",
+      "spice",
+      "medicinal"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "hi": {
+        "commonName": "हल्दी (Haldi)",
+        "description": "हल्दी (Haldi) - वैज्ञानिक नाम: Curcuma longa।"
+      },
+      "kn": {
+        "commonName": "ಅರಿಶಿನ (Arishina)",
+        "description": "ಅರಿಶಿನ (Arishina) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Curcuma longa।"
+      },
+      "ta": {
+        "commonName": "மஞ்சள் (Manjal)",
+        "description": "மஞ்சள் (Manjal) - அறிவியல் பெயர்: Curcuma longa."
+      },
+      "te": {
+        "commonName": "పసుపు (Pasupu)",
+        "description": "పసుపు (Pasupu) - శాస్త్రీయ నామం: Curcuma longa."
+      },
+      "ml": {
+        "commonName": "മഞ്ഞൾ (Manjal)",
+        "description": "മഞ്ഞൾ (Manjal) - ശാസ്ത്രീയ നാമം: Curcuma longa."
+      },
+      "mr": {
+        "commonName": "हळद (Halad)",
+        "description": "हळद (Halad) - शास्त्रीय नाव: Curcuma longa।"
+      },
+      "gu": {
+        "commonName": "હળદર (Haldar)",
+        "description": "હળદર (Haldar) - વૈજ્ઞાનિક નામ: Curcuma longa।"
+      },
+      "bn": {
+        "commonName": "হলুদ (Holud)",
+        "description": "হলুদ (Holud) - বৈজ্ঞানিক নাম: Curcuma longa।"
+      },
+      "pa": {
+        "commonName": "ਹਲਦੀ (Haldi)",
+        "description": "ਹਲਦੀ (Haldi) - ਵਿਗਿਆਨਕ ਨਾਮ: Curcuma longa।"
+      },
+      "as": {
+        "commonName": "Turmeric",
+        "description": "Turmeric - বৈজ্ঞানিক নাম: Curcuma longa।"
+      },
+      "or": {
+        "commonName": "ହଳଦୀ (Haladi)",
+        "description": "ହଳଦୀ (Haladi) - ବୈଜ୍ଞାନିକ ନାମ: Curcuma longa।"
+      },
+      "ur": {
+        "commonName": "Turmeric",
+        "description": "Turmeric - سائنسی نام: Curcuma longa۔"
+      },
+      "ks": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "kok": {
+        "commonName": "हळद (Halad)",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "ne": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "sa": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "mai": {
+        "commonName": "हल्दी (Haldi)",
+        "description": "हल्दी (Haldi) (Curcuma longa)"
+      },
+      "mni": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "brx": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "doi": {
+        "commonName": "ਹਲਦੀ (Haldi)",
+        "description": "Turmeric (Curcuma longa)"
+      },
+      "sat": {
+        "commonName": "Turmeric",
+        "description": "Turmeric (Curcuma longa)"
+      }
+    }
+  },
+  {
+    "id": "ginger",
+    "commonName": "Ginger",
+    "scientificName": "Zingiber officinale",
+    "family": "Zingiberaceae",
+    "genus": "Zingiber",
+    "species": "officinale",
+    "category": "Spice",
+    "cropType": "Kharif",
+    "localNames": {
+      "hindi": "अदरक / सोंठ (Adrak / Saunth)",
+      "kannada": "ಶುಂಠಿ (Shunti)",
+      "tamil": "இஞ்சி / சுக்கு (Inji / Sukku)",
+      "telugu": "అల్లం / శొంఠి (Allam / Sonthi)",
+      "marathi": "आले / सुंठ (Aale / Sunth)",
+      "bengali": "আদা (Aada)",
+      "gujarati": "આદુ / સૂંઠ (Aadu / Soonth)",
+      "punjabi": "ਅਦਰਕ / ਸੁੰਢ (Adrak / Sundh)",
+      "malayalam": "ഇഞ്ചി / ചുക്ക് (Inchi / Chukku)",
+      "odia": "ଅଦା (Ada)"
+    },
+    "season": "Kharif (Planting April - May, harvest Dec - Feb)",
+    "climate": "Warm and humid tropical climate with partial shade and rich rainfall; sensitive to water stagnation and extreme direct scorch",
+    "soil": "Deep, rich, well-drained sandy loam or clay loam rich in organic humus with good drainage",
+    "preferredPh": "5.5 - 6.5",
+    "temperature": "20°C - 32°C",
+    "waterRequirements": "High; regular, uniform watering; 1500-2500 mm",
+    "rainfall": "1500 - 3000 mm",
+    "sowingInformation": "Plant selected seed rhizomes (25-30g with 1-2 viable sprouts) in raised beds (15cm high, 1m wide) at 25x25cm spacing; mulch with green leaves",
+    "harvestingInformation": "Harvest at 6-7 months for tender fresh green ginger (culinary/pickling) or at 8-9 months when foliage completely withers for dry ginger (Saunth)",
+    "growthDuration": "210 - 260 days",
+    "nutrientRequirements": "FYM 25-30 t/ha + N:P:K 100-120 : 50-60 : 100-120 kg/ha in 3 split doses along with green leaf mulching at 0, 45, and 90 days",
+    "commonDiseases": [
+      {
+        "name": "Soft Rot / Rhizome Rot",
+        "scientificPathogen": "Pythium myriotylum / P. aphanidermatum",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked collar lesions with yellowing spreading along leaf margins",
+          "Pseudostem rots at soil level and pulls out effortlessly; rhizome decomposes into watery foul-smelling pulp"
+        ],
+        "prevention": [
+          "Solarize nursery beds with clear polythene sheets (40 gauge) for 30 days before planting",
+          "Treat seed rhizomes with Mancozeb (3g/L) for 30 minutes"
+        ],
+        "treatmentGuidance": [
+          "Drench beds with Copper Oxychloride (3g/L) or Metalaxyl-Mancozeb (2.5g/L)"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Bacterial Wilt",
+        "scientificPathogen": "Ralstonia solanacearum",
+        "category": "bacterial",
+        "symptoms": [
+          "Bronze leaf curling followed by rapid wilt of entire shoot",
+          "Milky bacterial stream exudes when stem cross-section is dipped in clear glass water"
+        ],
+        "prevention": [
+          "Strict crop rotation avoiding ginger/solanaceous crops for 3 years; use certified disease-free seed rhizomes"
+        ],
+        "treatmentGuidance": [
+          "Uproot infected clumps, drench pit with Bleaching Powder (15g/L)"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Shoot Borer (Conogethes punctiferalis)",
+      "Rhizome Scale (Aspidiella hartii)",
+      "Root-Knot Nematodes"
+    ],
+    "symptoms": [
+      "Holes in pseudostem with frass and withered central shoots",
+      "Rhizomes shrivel and become warty due to nematode galls"
+    ],
+    "prevention": [
+      "Intercrop with marigold to suppress nematode populations; dip seed rhizomes in Quinalphos (2ml/L) before storage",
+      "Solarize nursery beds with clear polythene sheets (40 gauge) for 30 days before planting",
+      "Treat seed rhizomes with Mancozeb (3g/L) for 30 minutes",
+      "Strict crop rotation avoiding ginger/solanaceous crops for 3 years; use certified disease-free seed rhizomes"
+    ],
+    "treatmentGuidance": [
+      "Spray Chlorantraniliprole 18.5% SC (0.3ml/L) or Flubendiamide (0.5ml/L) at first shoot borer entrance"
+    ],
+    "uses": [
+      "Culinary aromatic spice used fresh or dried in curries, teas, and candies",
+      "Gingerol & Shogaol therapeutic anti-nausea, digestive, and anti-inflammatory remedies",
+      "Dry ginger (Saunth/Chukku) used extensively in Ayurvedic formulations"
+    ],
+    "regions": [
+      "Kerala (Wayanad - Cochin Ginger)",
+      "Karnataka (Shivamogga, Kodagu)",
+      "Assam",
+      "Meghalaya",
+      "Odisha",
+      "West Bengal",
+      "Sikkim (Organic Ginger)"
+    ],
+    "searchKeywords": [
+      "ginger",
+      "adrak",
+      "shunti",
+      "inji",
+      "allam",
+      "aale",
+      "aada",
+      "saunth",
+      "sukku",
+      "zingiber officinale",
+      "spice",
+      "medicinal"
+    ],
+    "farmerTips": [
+      "Dry ginger (Saunth/Chukku) made by scraping outer skin and sun-drying Cochin varieties commands high export price in global spice markets"
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Ginger (Zingiber officinale) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Kerala (Wayanad - Cochin Ginger)",
+      "Karnataka (Shivamogga, Kodagu)",
+      "Assam",
+      "Meghalaya",
+      "Odisha",
+      "West Bengal",
+      "Sikkim (Organic Ginger)"
+    ],
+    "indianStates": [
+      "Kerala (Wayanad - Cochin Ginger)",
+      "Karnataka (Shivamogga, Kodagu)",
+      "Assam",
+      "Meghalaya",
+      "Odisha",
+      "West Bengal",
+      "Sikkim (Organic Ginger)"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Annual / Seasonal Herb",
+    "soilRequirements": "Deep, rich, well-drained sandy loam or clay loam rich in organic humus with good drainage",
+    "temperatureRange": "20°C - 32°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant selected seed rhizomes (25-30g with 1-2 viable sprouts) in raised beds (15cm high, 1m wide) at 25x25cm spacing; mulch with green leaves",
+    "cultivationInformation": "Plant selected seed rhizomes (25-30g with 1-2 viable sprouts) in raised beds (15cm high, 1m wide) at 25x25cm spacing; mulch with green leaves. Harvest at 6-7 months for tender fresh green ginger (culinary/pickling) or at 8-9 months when foliage completely withers for dry ginger (Saunth). Growth cycle: 210 - 260 days. Fertilizer: FYM 25-30 t/ha + N:P:K 100-120 : 50-60 : 100-120 kg/ha in 3 split doses along with green leaf mulching at 0, 45, and 90 days.",
+    "diseaseSymptoms": [
+      "Water-soaked collar lesions with yellowing spreading along leaf margins",
+      "Pseudostem rots at soil level and pulls out effortlessly; rhizome decomposes into watery foul-smelling pulp",
+      "Bronze leaf curling followed by rapid wilt of entire shoot",
+      "Milky bacterial stream exudes when stem cross-section is dipped in clear glass water"
+    ],
+    "treatment": [
+      "Spray Chlorantraniliprole 18.5% SC (0.3ml/L) or Flubendiamide (0.5ml/L) at first shoot borer entrance",
+      "Drench beds with Copper Oxychloride (3g/L) or Metalaxyl-Mancozeb (2.5g/L)",
+      "Uproot infected clumps, drench pit with Bleaching Powder (15g/L)"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Ginger",
+      "Zingiber officinale",
+      "ginger",
+      "adrak",
+      "shunti",
+      "inji",
+      "allam",
+      "aale",
+      "aada",
+      "saunth",
+      "sukku",
+      "zingiber officinale",
+      "spice",
+      "medicinal"
+    ],
+    "identificationKeywords": [
+      "ginger",
+      "adrak",
+      "shunti",
+      "inji",
+      "allam",
+      "aale",
+      "aada",
+      "saunth",
+      "sukku",
+      "zingiber officinale",
+      "spice",
+      "medicinal"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "hi": {
+        "commonName": "अदरक / सोंठ (Adrak / Saunth)",
+        "description": "अदरक / सोंठ (Adrak / Saunth) - वैज्ञानिक नाम: Zingiber officinale।"
+      },
+      "kn": {
+        "commonName": "ಶುಂಠಿ (Shunti)",
+        "description": "ಶುಂಠಿ (Shunti) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Zingiber officinale।"
+      },
+      "ta": {
+        "commonName": "இஞ்சி / சுக்கு (Inji / Sukku)",
+        "description": "இஞ்சி / சுக்கு (Inji / Sukku) - அறிவியல் பெயர்: Zingiber officinale."
+      },
+      "te": {
+        "commonName": "అల్లం / శొంఠి (Allam / Sonthi)",
+        "description": "అల్లం / శొంఠి (Allam / Sonthi) - శాస్త్రీయ నామం: Zingiber officinale."
+      },
+      "ml": {
+        "commonName": "ഇഞ്ചി / ചുക്ക് (Inchi / Chukku)",
+        "description": "ഇഞ്ചി / ചുക്ക് (Inchi / Chukku) - ശാസ്ത്രീയ നാമം: Zingiber officinale."
+      },
+      "mr": {
+        "commonName": "आले / सुंठ (Aale / Sunth)",
+        "description": "आले / सुंठ (Aale / Sunth) - शास्त्रीय नाव: Zingiber officinale।"
+      },
+      "gu": {
+        "commonName": "આદુ / સૂંઠ (Aadu / Soonth)",
+        "description": "આદુ / સૂંઠ (Aadu / Soonth) - વૈજ્ઞાનિક નામ: Zingiber officinale।"
+      },
+      "bn": {
+        "commonName": "আদা (Aada)",
+        "description": "আদা (Aada) - বৈজ্ঞানিক নাম: Zingiber officinale।"
+      },
+      "pa": {
+        "commonName": "ਅਦਰਕ / ਸੁੰਢ (Adrak / Sundh)",
+        "description": "ਅਦਰਕ / ਸੁੰਢ (Adrak / Sundh) - ਵਿਗਿਆਨਕ ਨਾਮ: Zingiber officinale।"
+      },
+      "as": {
+        "commonName": "Ginger",
+        "description": "Ginger - বৈজ্ঞানিক নাম: Zingiber officinale।"
+      },
+      "or": {
+        "commonName": "ଅଦା (Ada)",
+        "description": "ଅଦା (Ada) - ବୈଜ୍ଞାନିକ ନାମ: Zingiber officinale।"
+      },
+      "ur": {
+        "commonName": "Ginger",
+        "description": "Ginger - سائنسی نام: Zingiber officinale۔"
+      },
+      "ks": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "kok": {
+        "commonName": "आले / सुंठ (Aale / Sunth)",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "ne": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "sa": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "mai": {
+        "commonName": "अदरक / सोंठ (Adrak / Saunth)",
+        "description": "अदरक / सोंठ (Adrak / Saunth) (Zingiber officinale)"
+      },
+      "mni": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "brx": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "doi": {
+        "commonName": "ਅਦਰਕ / ਸੁੰਢ (Adrak / Sundh)",
+        "description": "Ginger (Zingiber officinale)"
+      },
+      "sat": {
+        "commonName": "Ginger",
+        "description": "Ginger (Zingiber officinale)"
+      }
+    }
+  },
+  {
+    "id": "garlic",
+    "commonName": "Garlic / Lahsun",
+    "scientificName": "Allium sativum",
+    "family": "Amaryllidaceae",
+    "genus": "Allium",
+    "species": "sativum",
+    "category": "Spice",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "लहसुन (Lahsun)",
+      "kannada": "ಬೆಳ್ಳುಳ್ಳಿ (Belliulli)",
+      "tamil": "பூண்டு (Poondu)",
+      "telugu": "వెల్లుల్లి (Vellulli)",
+      "marathi": "लसूण (Lasun)",
+      "bengali": "রসুন (Roshun)",
+      "gujarati": "લસણ (Lasan)",
+      "punjabi": "ਲਸਣ (Lasan)",
+      "malayalam": "വെളുത്തുള്ളി (Veluthulli)",
+      "odia": "ରସୁଣ (Rasuna)"
+    },
+    "leafCharacteristics": "Flat, solid, narrow, linear ribbon-like leaves with prominent keel/groove on underside; arranged in two ranks; bluish-green waxy surface; strong allicin odor.",
+    "stemCharacteristics": "Flat basal stem plate underground with fibrous adventitious roots; false stem formed by concentric overlapping leaf sheaths.",
+    "flowerCharacteristics": "Rarely flowers; terminal umbel atop solid scape bearing bulbils and sterile flowers.",
+    "fruitSeedCharacteristics": "Compound underground bulb consisting of 6-30 individual curved fleshy segment cloves (bulblets) enclosed in a white or purplish papery tunic.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Solid flat ribbon leaves (not hollow like onion), compound bulb made of individual cloves wrapped in papery skin, pungent sulfur aroma.",
+    "confusablePlants": [
+      {
+        "name": "Onion (Allium cepa)",
+        "distinction": "Onion has hollow cylindrical tubular leaves and a single concentric round bulb, unlike flat leaves and compound cloves of garlic."
+      },
+      {
+        "name": "Elephant Garlic (Allium ampeloprasum)",
+        "distinction": "Elephant garlic is a leek variant that forms massive mild-tasting cloves (3-4 per head), much larger and less pungent than true garlic."
+      }
+    ],
+    "season": "Rabi (October-November planting, March-April harvest)",
+    "climate": "Cool, moist winter during vegetative stage and dry warm sunny weather during bulb maturation",
+    "soil": "Rich, well-drained, loose, fertile sandy loam to silt loam with high organic humus",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "12°C - 20°C (vegetative), 25°C - 30°C (bulb development)",
+    "waterRequirements": "Moderate (350 - 450 mm); requires frequent light irrigations; stop watering 15 days before harvest",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Plant individual healthy cloves pointing upright at 15cm x 10cm at 2-3 cm depth; seed rate 500-600 kg/ha cloves",
+    "harvestingInformation": "Harvest when top foliage turns yellow, dries, and falls over (75% tops down); lift bulbs and cure in shade for 7-10 days",
+    "growthDuration": "120 - 150 days",
+    "nutrientRequirements": "N: 100 kg, P2O5: 50 kg, K2O: 50 kg, Sulfur: 30-40 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Purple Blotch",
+        "scientificPathogen": "Alternaria porri",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked lesions on leaves turning purple with concentric rings and yellow halo; leaves collapse"
+        ],
+        "prevention": [
+          "Seed clove treatment with Mancozeb @ 3g/kg",
+          "Crop rotation with non-allium crops"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb 75% WP @ 2g/L or Tebuconazole 25.9% EC @ 1ml/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Thrips (Thrips tabaci)",
+      "Mites",
+      "Stem Nematode"
+    ],
+    "symptoms": [
+      "Silvery white streaks and curling of leaves from thrips feeding; distorted growth"
+    ],
+    "prevention": [
+      "Install blue and yellow sticky traps",
+      "Seed clove treatment with Mancozeb @ 3g/kg",
+      "Crop rotation with non-allium crops"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray with Fipronil 5% SC @ 1.5 ml/L or Imidacloprid 17.8% SL @ 0.3 ml/L"
+    ],
+    "uses": [
+      "Essential culinary flavoring across Indian cuisines: Tadka, paste, curries, rasam, pickles",
+      "Powerful herbal medicinal properties: Allicin for heart health, cholesterol lowering, and antimicrobial action"
+    ],
+    "regions": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab",
+      "Karnataka"
+    ],
+    "searchKeywords": [
+      "garlic",
+      "lahsun",
+      "belliulli",
+      "poondu",
+      "vellulli",
+      "allium sativum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Always plant the cloves with the pointed tip facing upwards and the flat root plate facing down; upside-down cloves expend 30% energy just twisting to emerge."
+    ],
+    "iconType": "vegetable",
+    "subCategory": "Spices & Condiments",
+    "description": "Solid flat ribbon leaves (not hollow like onion), compound bulb made of individual cloves wrapped in papery skin, pungent sulfur aroma.",
+    "identificationFeatures": [
+      "Foliage: Flat, solid, narrow, linear ribbon-like leaves with prominent keel/groove on underside; arranged in two ranks; bluish-green waxy surface; strong allicin odor.",
+      "Stem/Shoot: Flat basal stem plate underground with fibrous adventitious roots; false stem formed by concentric overlapping leaf sheaths.",
+      "Floral: Rarely flowers; terminal umbel atop solid scape bearing bulbils and sterile flowers.",
+      "Fruit/Seed: Compound underground bulb consisting of 6-30 individual curved fleshy segment cloves (bulblets) enclosed in a white or purplish papery tunic.",
+      "Diagnostic: Solid flat ribbon leaves (not hollow like onion), compound bulb made of individual cloves wrapped in papery skin, pungent sulfur aroma."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab",
+      "Karnataka"
+    ],
+    "indianStates": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab",
+      "Karnataka"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Rich, well-drained, loose, fertile sandy loam to silt loam with high organic humus",
+    "temperatureRange": "12°C - 20°C (vegetative), 25°C - 30°C (bulb development)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant individual healthy cloves pointing upright at 15cm x 10cm at 2-3 cm depth; seed rate 500-600 kg/ha cloves",
+    "cultivationInformation": "Plant individual healthy cloves pointing upright at 15cm x 10cm at 2-3 cm depth; seed rate 500-600 kg/ha cloves. Harvest when top foliage turns yellow, dries, and falls over (75% tops down); lift bulbs and cure in shade for 7-10 days. Growth cycle: 120 - 150 days. Fertilizer: N: 100 kg, P2O5: 50 kg, K2O: 50 kg, Sulfur: 30-40 kg/ha.",
+    "diseaseSymptoms": [
+      "Water-soaked lesions on leaves turning purple with concentric rings and yellow halo; leaves collapse"
+    ],
+    "treatment": [
+      "Foliar spray with Fipronil 5% SC @ 1.5 ml/L or Imidacloprid 17.8% SL @ 0.3 ml/L",
+      "Foliar spray with Mancozeb 75% WP @ 2g/L or Tebuconazole 25.9% EC @ 1ml/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Garlic / Lahsun",
+      "Allium sativum",
+      "garlic",
+      "lahsun",
+      "belliulli",
+      "poondu",
+      "vellulli",
+      "allium sativum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "garlic",
+      "lahsun",
+      "belliulli",
+      "poondu",
+      "vellulli",
+      "allium sativum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Flat, solid, narrow, linear ribbon-like leaves with prominent keel/groove on underside; arranged in two ranks; bluish-green waxy surface; strong allicin odor."
+      },
+      "hi": {
+        "commonName": "लहसुन (Lahsun)",
+        "description": "लहसुन (Lahsun) - वैज्ञानिक नाम: Allium sativum।"
+      },
+      "kn": {
+        "commonName": "ಬೆಳ್ಳುಳ್ಳಿ (Belliulli)",
+        "description": "ಬೆಳ್ಳುಳ್ಳಿ (Belliulli) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Allium sativum।"
+      },
+      "ta": {
+        "commonName": "பூண்டு (Poondu)",
+        "description": "பூண்டு (Poondu) - அறிவியல் பெயர்: Allium sativum."
+      },
+      "te": {
+        "commonName": "వెల్లుల్లి (Vellulli)",
+        "description": "వెల్లుల్లి (Vellulli) - శాస్త్రీయ నామం: Allium sativum."
+      },
+      "ml": {
+        "commonName": "വെളുത്തുള്ളി (Veluthulli)",
+        "description": "വെളുത്തുള്ളി (Veluthulli) - ശാസ്ത്രീയ നാമം: Allium sativum."
+      },
+      "mr": {
+        "commonName": "लसूण (Lasun)",
+        "description": "लसूण (Lasun) - शास्त्रीय नाव: Allium sativum।"
+      },
+      "gu": {
+        "commonName": "લસણ (Lasan)",
+        "description": "લસણ (Lasan) - વૈજ્ઞાનિક નામ: Allium sativum।"
+      },
+      "bn": {
+        "commonName": "রসুন (Roshun)",
+        "description": "রসুন (Roshun) - বৈজ্ঞানিক নাম: Allium sativum।"
+      },
+      "pa": {
+        "commonName": "ਲਸਣ (Lasan)",
+        "description": "ਲਸਣ (Lasan) - ਵਿਗਿਆਨਕ ਨਾਮ: Allium sativum।"
+      },
+      "as": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun - বৈজ্ঞানিক নাম: Allium sativum।"
+      },
+      "or": {
+        "commonName": "ରସୁଣ (Rasuna)",
+        "description": "ରସୁଣ (Rasuna) - ବୈଜ୍ଞାନିକ ନାମ: Allium sativum।"
+      },
+      "ur": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun - سائنسی نام: Allium sativum۔"
+      },
+      "ks": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "kok": {
+        "commonName": "लसूण (Lasun)",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "ne": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "sa": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "mai": {
+        "commonName": "लहसुन (Lahsun)",
+        "description": "लहसुन (Lahsun) (Allium sativum)"
+      },
+      "mni": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "brx": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "doi": {
+        "commonName": "ਲਸਣ (Lasan)",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      },
+      "sat": {
+        "commonName": "Garlic / Lahsun",
+        "description": "Garlic / Lahsun (Allium sativum)"
+      }
+    }
+  },
+  {
+    "id": "blackpepper",
+    "commonName": "Black Pepper / Kali Mirch",
+    "scientificName": "Piper nigrum",
+    "family": "Piperaceae",
+    "genus": "Piper",
+    "species": "nigrum",
+    "category": "Spice",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "काली मिर्च (Kali Mirch)",
+      "kannada": "ಕಾಳುಮೆಣಸು (Kalu Menasu)",
+      "tamil": "கருமிளகு (Karumilagu)",
+      "telugu": "మిరియాలు (Miriyalu)",
+      "marathi": "काळी मिरी (Kali Miri)",
+      "bengali": "গোলমরিচ (Golmorich)",
+      "gujarati": "કાળા મરી (Kala Mari)",
+      "punjabi": "ਕਾਲੀ ਮਿਰਚ (Kali Mirch)",
+      "malayalam": "കുരുമുളക് (Kurumulaku)",
+      "odia": "ଗୋଲମରିଚ (Golmaricha)"
+    },
+    "leafCharacteristics": "Alternate, simple, broadly ovate to lanceolate, glossy dark green, leathery leaves (8-15 cm) with acute tip, rounded base, and 5-7 prominent curved arcuate veins from base; aromatic peppery scent when crushed.",
+    "stemCharacteristics": "Woody, climbing, perennial evergreen vine with swollen nodes bearing clinging adventitious roots (haptera) that firmly grasp supporting standard trees (Silver oak, Arecanut); 8 - 12 m long.",
+    "flowerCharacteristics": "Pendent, slender, catkin-like spikes (5-15 cm long) borne opposite leaves; tiny, sessile, whitish-green flowers; mostly dioecious or hermaphroditic in cultivated clones (Panniyur-1).",
+    "fruitSeedCharacteristics": "Dense, pendulous spikes bearing 30-50 small, round, sessile drupes (4-6 mm); dark green ripening to bright scarlet red; sun-dried whole green/red drupe wrinkles into black pepper; peeled white seed is white pepper; high in piperine alkaloid.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Climbing vine with glossy leathery leaves with curved veins, clinging roots at nodes, hanging spikes of spherical berries turning scarlet red, piperine bite.",
+    "confusablePlants": [
+      {
+        "name": "Betel Leaf Vine (Piper betle)",
+        "distinction": "Betel vine leaves are softer, more cordate/heart-shaped with prominent scent, and it is grown purely for edible chewing leaves without producing commercial pepper spikes."
+      },
+      {
+        "name": "Long Pepper / Pippali (Piper longum)",
+        "distinction": "Long pepper has erect cylindrical spikes that fuse together into a finger-like composite fruit spike, unlike loose spherical drupe spikes."
+      }
+    ],
+    "season": "Perennial; flowering with South-West monsoon (June-July), harvesting from December to March",
+    "climate": "Warm, humid tropical rainforest climate; requires dappled shade and high atmospheric humidity",
+    "soil": "Deep, fertile, well-drained, humus-rich virgin forest loams and red laterites on hill slopes",
+    "preferredPh": "5.5 - 6.5",
+    "temperature": "20°C - 32°C",
+    "waterRequirements": "High (2000 - 3000 mm); well-distributed rainfall with 2 dry months for flower initiation",
+    "rainfall": "2000 - 3500 mm",
+    "sowingInformation": "Propagation via rooted runner cuttings; plant 2-3 cuttings per standard tree at 3m x 3m spacing",
+    "harvestingInformation": "Harvest when 1-2 berries on each spike turn bright orange-red; harvest whole spikes with bamboo ladders and thresh/sun-dry for 5-7 days",
+    "growthDuration": "Perennial (productive life 20-30 years; first harvest at 3rd-4th year)",
+    "nutrientRequirements": "Per vine/year: N: 100 g, P2O5: 40 g, K2O: 140 g, Magnesium sulfate: 15 g",
+    "commonDiseases": [
+      {
+        "name": "Quick Wilt / Foot Rot",
+        "scientificPathogen": "Phytophthora capsici",
+        "category": "fungal",
+        "symptoms": [
+          "Black water-soaked lesions on collar region of vine at ground level; sudden yellowing, complete foliage wilting, and vine death within 2 weeks"
+        ],
+        "prevention": [
+          "Provide excellent hill-slope drainage; paint vine base up to 50 cm with 1% Bordeaux mixture before monsoon"
+        ],
+        "treatmentGuidance": [
+          "Drench collar and root zone with Potassium Phosphonate (Akomin) 0.3% or Metalaxyl-Mancozeb @ 2g/L in May-June and August"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Pollu Disease / Anthracnose",
+        "scientificPathogen": "Colletotrichum gloeosporioides",
+        "category": "fungal",
+        "symptoms": [
+          "Dark brown circular spots on leaves; brownish lesions on spikes causing spike shed and hollow sterile berries (pollu)"
+        ],
+        "prevention": [
+          "Prune excess shade on standard trees before monsoon"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with 1% Bordeaux mixture or Carbendazim 50% WP @ 1g/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Pollu Beetle (Longitarsus nigripennis)",
+      "Top Shoot Borer",
+      "Root-knot Nematode"
+    ],
+    "symptoms": [
+      "Circular holes in leaves; bored drying spikes and decaying berries with hollow shell"
+    ],
+    "prevention": [
+      "Regulation of shade in plantation; conserve weaver ants",
+      "Provide excellent hill-slope drainage; paint vine base up to 50 cm with 1% Bordeaux mixture before monsoon",
+      "Prune excess shade on standard trees before monsoon"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray with Quinalphos 25% EC @ 2ml/L in July and October"
+    ],
+    "uses": [
+      "'King of Spices': Essential global seasoning, black pepper powder, white pepper, oleoresin, perfumery",
+      "Ayurvedic Trikatu formulation, piperine bioavailability enhancer for curcumin"
+    ],
+    "regions": [
+      "Kerala (Idukki, Wayanad lead India)",
+      "Karnataka (Kodagu, Hassan, Shimoga)",
+      "Tamil Nadu",
+      "Goa",
+      "Assam",
+      "Andaman & Nicobar"
+    ],
+    "searchKeywords": [
+      "blackpepper",
+      "kali mirch",
+      "kalu menasu",
+      "karumilagu",
+      "kurumulaku",
+      "piper nigrum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Pre-monsoon application of Potassium Phosphonate (Akomin @ 3ml/L) drenched around the base of the vine eliminates over 90% of deadly Quick Wilt foot rot losses."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Climbing vine with glossy leathery leaves with curved veins, clinging roots at nodes, hanging spikes of spherical berries turning scarlet red, piperine bite.",
+    "identificationFeatures": [
+      "Foliage: Alternate, simple, broadly ovate to lanceolate, glossy dark green, leathery leaves (8-15 cm) with acute tip, rounded base, and 5-7 prominent curved arcuate veins from base; aromatic peppery scent when crushed.",
+      "Stem/Shoot: Woody, climbing, perennial evergreen vine with swollen nodes bearing clinging adventitious roots (haptera) that firmly grasp supporting standard trees (Silver oak, Arecanut); 8 - 12 m long.",
+      "Floral: Pendent, slender, catkin-like spikes (5-15 cm long) borne opposite leaves; tiny, sessile, whitish-green flowers; mostly dioecious or hermaphroditic in cultivated clones (Panniyur-1).",
+      "Fruit/Seed: Dense, pendulous spikes bearing 30-50 small, round, sessile drupes (4-6 mm); dark green ripening to bright scarlet red; sun-dried whole green/red drupe wrinkles into black pepper; peeled white seed is white pepper; high in piperine alkaloid.",
+      "Diagnostic: Climbing vine with glossy leathery leaves with curved veins, clinging roots at nodes, hanging spikes of spherical berries turning scarlet red, piperine bite."
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Kerala (Idukki, Wayanad lead India)",
+      "Karnataka (Kodagu, Hassan, Shimoga)",
+      "Tamil Nadu",
+      "Goa",
+      "Assam",
+      "Andaman & Nicobar"
+    ],
+    "indianStates": [
+      "Kerala (Idukki, Wayanad lead India)",
+      "Karnataka (Kodagu, Hassan, Shimoga)",
+      "Tamil Nadu",
+      "Goa",
+      "Assam",
+      "Andaman & Nicobar"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, fertile, well-drained, humus-rich virgin forest loams and red laterites on hill slopes",
+    "temperatureRange": "20°C - 32°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Propagation via rooted runner cuttings; plant 2-3 cuttings per standard tree at 3m x 3m spacing",
+    "cultivationInformation": "Propagation via rooted runner cuttings; plant 2-3 cuttings per standard tree at 3m x 3m spacing. Harvest when 1-2 berries on each spike turn bright orange-red; harvest whole spikes with bamboo ladders and thresh/sun-dry for 5-7 days. Growth cycle: Perennial (productive life 20-30 years; first harvest at 3rd-4th year). Fertilizer: Per vine/year: N: 100 g, P2O5: 40 g, K2O: 140 g, Magnesium sulfate: 15 g.",
+    "diseaseSymptoms": [
+      "Black water-soaked lesions on collar region of vine at ground level; sudden yellowing, complete foliage wilting, and vine death within 2 weeks",
+      "Dark brown circular spots on leaves; brownish lesions on spikes causing spike shed and hollow sterile berries (pollu)"
+    ],
+    "treatment": [
+      "Foliar spray with Quinalphos 25% EC @ 2ml/L in July and October",
+      "Drench collar and root zone with Potassium Phosphonate (Akomin) 0.3% or Metalaxyl-Mancozeb @ 2g/L in May-June and August",
+      "Foliar spray with 1% Bordeaux mixture or Carbendazim 50% WP @ 1g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Black Pepper / Kali Mirch",
+      "Piper nigrum",
+      "blackpepper",
+      "kali mirch",
+      "kalu menasu",
+      "karumilagu",
+      "kurumulaku",
+      "piper nigrum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "blackpepper",
+      "kali mirch",
+      "kalu menasu",
+      "karumilagu",
+      "kurumulaku",
+      "piper nigrum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Alternate, simple, broadly ovate to lanceolate, glossy dark green, leathery leaves (8-15 cm) with acute tip, rounded base, and 5-7 prominent curved arcuate veins from base; aromatic peppery scent when crushed."
+      },
+      "hi": {
+        "commonName": "काली मिर्च (Kali Mirch)",
+        "description": "काली मिर्च (Kali Mirch) - वैज्ञानिक नाम: Piper nigrum।"
+      },
+      "kn": {
+        "commonName": "ಕಾಳುಮೆಣಸು (Kalu Menasu)",
+        "description": "ಕಾಳುಮೆಣಸು (Kalu Menasu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Piper nigrum।"
+      },
+      "ta": {
+        "commonName": "கருமிளகு (Karumilagu)",
+        "description": "கருமிளகு (Karumilagu) - அறிவியல் பெயர்: Piper nigrum."
+      },
+      "te": {
+        "commonName": "మిరియాలు (Miriyalu)",
+        "description": "మిరియాలు (Miriyalu) - శాస్త్రీయ నామం: Piper nigrum."
+      },
+      "ml": {
+        "commonName": "കുരുമുളക് (Kurumulaku)",
+        "description": "കുരുമുളക് (Kurumulaku) - ശാസ്ത്രീയ നാമം: Piper nigrum."
+      },
+      "mr": {
+        "commonName": "काळी मिरी (Kali Miri)",
+        "description": "काळी मिरी (Kali Miri) - शास्त्रीय नाव: Piper nigrum।"
+      },
+      "gu": {
+        "commonName": "કાળા મરી (Kala Mari)",
+        "description": "કાળા મરી (Kala Mari) - વૈજ્ઞાનિક નામ: Piper nigrum।"
+      },
+      "bn": {
+        "commonName": "গোলমরিচ (Golmorich)",
+        "description": "গোলমরিচ (Golmorich) - বৈজ্ঞানিক নাম: Piper nigrum।"
+      },
+      "pa": {
+        "commonName": "ਕਾਲੀ ਮਿਰਚ (Kali Mirch)",
+        "description": "ਕਾਲੀ ਮਿਰਚ (Kali Mirch) - ਵਿਗਿਆਨਕ ਨਾਮ: Piper nigrum।"
+      },
+      "as": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch - বৈজ্ঞানিক নাম: Piper nigrum।"
+      },
+      "or": {
+        "commonName": "ଗୋଲମରିଚ (Golmaricha)",
+        "description": "ଗୋଲମରିଚ (Golmaricha) - ବୈଜ୍ଞାନିକ ନାମ: Piper nigrum।"
+      },
+      "ur": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch - سائنسی نام: Piper nigrum۔"
+      },
+      "ks": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "kok": {
+        "commonName": "काळी मिरी (Kali Miri)",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "ne": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "sa": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "mai": {
+        "commonName": "काली मिर्च (Kali Mirch)",
+        "description": "काली मिर्च (Kali Mirch) (Piper nigrum)"
+      },
+      "mni": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "brx": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "doi": {
+        "commonName": "ਕਾਲੀ ਮਿਰਚ (Kali Mirch)",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      },
+      "sat": {
+        "commonName": "Black Pepper / Kali Mirch",
+        "description": "Black Pepper / Kali Mirch (Piper nigrum)"
+      }
+    }
+  },
+  {
+    "id": "cardamom",
+    "commonName": "Small Cardamom / Choti Elaichi",
+    "scientificName": "Elettaria cardamomum",
+    "family": "Zingiberaceae",
+    "genus": "Elettaria",
+    "species": "cardamomum",
+    "category": "Spice",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "छोटी इलायची (Chhoti Elaichi)",
+      "kannada": "ಏಲಕ್ಕಿ (Yelakki)",
+      "tamil": "ஏலக்காய் (Yelakkai)",
+      "telugu": "ఏలకులు (Yelakulu)",
+      "marathi": "वेलચી (Velchi)",
+      "bengali": "ছোট এলাচ (Chhoto Elach)",
+      "gujarati": "એલચી (Elchi)",
+      "punjabi": "ਇਲਾਇਚੀ (Elaichi)",
+      "malayalam": "ഏലം (Elam)",
+      "odia": "ଗୁଜୁରାତି (Gujarati)"
+    },
+    "leafCharacteristics": "Alternate, distichous, lanceolate to linear-lanceolate leaves (30-80 cm long) with smooth dark green upper surface, pale velvety underside, prominent parallel veins, and strong camphoraceous sweet aroma.",
+    "stemCharacteristics": "Underground branched rhizome producing a clump of 15-30 erect aerial pseudo-stems (leaf sheaths) reaching 2 - 4 m height.",
+    "flowerCharacteristics": "Borne on horizontal prostrate panicles (runners) creeping along the ground surface; flowers white or pale green with lip (labellum) striped with violet or pink veins; highly fragrant.",
+    "fruitSeedCharacteristics": "Small, 3-locular, ovoid or oblong, three-sided green capsule (1-2 cm) with smooth or ribbed surface; containing 15-20 highly aromatic, pungent, dark brown or black seeds; cineole and terpinyl acetate aroma.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Tall leafy pseudo-stems emerging from rhizome, flowering panicles trailing flat on ground mulch, green 3-angled aromatic capsules.",
+    "confusablePlants": [
+      {
+        "name": "Large Cardamom / Badi Elaichi (Amomum subulatum)",
+        "distinction": "Large cardamom is a much bigger Sikkim/Himalayan plant producing dark brown/black ribbed rough capsules with smoky camphoraceous aroma, completely different from delicate sweet green small cardamom."
+      },
+      {
+        "name": "Ginger (Zingiber officinale)",
+        "distinction": "Ginger has much narrower leaves, does not trail flowering panicles on ground, and is grown for underground pungent rhizomes, not capsules."
+      }
+    ],
+    "season": "Perennial; flowering continuous from April to August, harvesting from August to February in 5-6 rounds",
+    "climate": "Evergreen tropical rainforest understory climate in the Western Ghats (Cardamom Hills) at 600-1500 m elevation; 50-60% canopy shade required",
+    "soil": "Rich, deep, loose, loamy forest soils with thick carpet of decomposing organic humus and leaf mulch",
+    "preferredPh": "5.0 - 6.0",
+    "temperature": "15°C - 25°C",
+    "waterRequirements": "High (2000 - 3500 mm); continuous moisture required; micro-sprinklers used in dry months",
+    "rainfall": "2500 - 4000 mm",
+    "sowingInformation": "Propagation via rhizome splits (suckers) or micro-propagated clones; plant at 2m x 2m or 2.5m x 2.5m spacing in shade",
+    "harvestingInformation": "Harvest just before full maturity when capsules are plump, green, and seeds turn dark brown; curing in specialized closed cardamom dryers at 45-50°C for 24-30 hours",
+    "growthDuration": "Perennial (productive life 10-15 years; first crop at 3rd year)",
+    "nutrientRequirements": "Per hectare/year: N: 75-100 kg, P2O5: 50-75 kg, K2O: 100-150 kg, Magnesium: 25 kg",
+    "commonDiseases": [
+      {
+        "name": "Katte Disease / Mosaic Virus",
+        "scientificPathogen": "Cardamom mosaic virus (vectored by Banana Aphid Pentalonia nigronervosa)",
+        "category": "viral",
+        "symptoms": [
+          "Interrupted pale green to yellow stripes parallel to leaf veins",
+          "Stunting of tillers, smaller capsules, and gradual death of clump"
+        ],
+        "prevention": [
+          "Rogue out and destroy infected clumps immediately; plant virus-free tissue-cultured clones"
+        ],
+        "treatmentGuidance": [
+          "Spray Dimethoate 30% EC @ 1.5ml/L to control banana aphid vectors in base"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Azhukal / Capsule Rot",
+        "scientificPathogen": "Phytophthora meadii",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked dark lesions on developing capsules and panicles causing rotting and foul smell"
+        ],
+        "prevention": [
+          "Clear dead mulch away from panicles before heavy monsoon"
+        ],
+        "treatmentGuidance": [
+          "Prophylactic spray of 1% Bordeaux mixture on panicles in May-June and August"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Cardamom Thrips (Sciothrips cardamomi)",
+      "Shoot Borer (Conogethes punctiferalis)"
+    ],
+    "symptoms": [
+      "Rough scabby corky encrustations on capsule skin reducing market grade (thrips); yellowing tillers"
+    ],
+    "prevention": [
+      "Remove dried leaf sheaths; install sticky traps",
+      "Rogue out and destroy infected clumps immediately; plant virus-free tissue-cultured clones",
+      "Clear dead mulch away from panicles before heavy monsoon"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray with Fipronil 5% SC @ 1.5ml/L or Spinosad 45% SC @ 0.3ml/L targeting panicles"
+    ],
+    "uses": [
+      "'Queen of Spices': Essential premium flavoring in sweets, chai, biryani, garam masala, mouth freshener",
+      "Essential oil in high-end perfumery and pharmaceuticals"
+    ],
+    "regions": [
+      "Kerala (Idukki - Cardamom Hills produces over 70% of India's output)",
+      "Karnataka (Kodagu, Hassan, Chikmagalur)",
+      "Tamil Nadu"
+    ],
+    "searchKeywords": [
+      "cardamom",
+      "chhoti elaichi",
+      "yelakki",
+      "yelakkai",
+      "elettaria cardamomum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Cardamom flowers open in early morning and are pollinated almost exclusively by Indian honeybees (Apis cerana); keeping 4-5 bee hives per hectare boosts capsule yield by 35%."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Tall leafy pseudo-stems emerging from rhizome, flowering panicles trailing flat on ground mulch, green 3-angled aromatic capsules.",
+    "identificationFeatures": [
+      "Foliage: Alternate, distichous, lanceolate to linear-lanceolate leaves (30-80 cm long) with smooth dark green upper surface, pale velvety underside, prominent parallel veins, and strong camphoraceous sweet aroma.",
+      "Stem/Shoot: Underground branched rhizome producing a clump of 15-30 erect aerial pseudo-stems (leaf sheaths) reaching 2 - 4 m height.",
+      "Floral: Borne on horizontal prostrate panicles (runners) creeping along the ground surface; flowers white or pale green with lip (labellum) striped with violet or pink veins; highly fragrant.",
+      "Fruit/Seed: Small, 3-locular, ovoid or oblong, three-sided green capsule (1-2 cm) with smooth or ribbed surface; containing 15-20 highly aromatic, pungent, dark brown or black seeds; cineole and terpinyl acetate aroma.",
+      "Diagnostic: Tall leafy pseudo-stems emerging from rhizome, flowering panicles trailing flat on ground mulch, green 3-angled aromatic capsules."
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Kerala (Idukki - Cardamom Hills produces over 70% of India's output)",
+      "Karnataka (Kodagu, Hassan, Chikmagalur)",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Kerala (Idukki - Cardamom Hills produces over 70% of India's output)",
+      "Karnataka (Kodagu, Hassan, Chikmagalur)",
+      "Tamil Nadu"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Rich, deep, loose, loamy forest soils with thick carpet of decomposing organic humus and leaf mulch",
+    "temperatureRange": "15°C - 25°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Propagation via rhizome splits (suckers) or micro-propagated clones; plant at 2m x 2m or 2.5m x 2.5m spacing in shade",
+    "cultivationInformation": "Propagation via rhizome splits (suckers) or micro-propagated clones; plant at 2m x 2m or 2.5m x 2.5m spacing in shade. Harvest just before full maturity when capsules are plump, green, and seeds turn dark brown; curing in specialized closed cardamom dryers at 45-50°C for 24-30 hours. Growth cycle: Perennial (productive life 10-15 years; first crop at 3rd year). Fertilizer: Per hectare/year: N: 75-100 kg, P2O5: 50-75 kg, K2O: 100-150 kg, Magnesium: 25 kg.",
+    "diseaseSymptoms": [
+      "Interrupted pale green to yellow stripes parallel to leaf veins",
+      "Stunting of tillers, smaller capsules, and gradual death of clump",
+      "Water-soaked dark lesions on developing capsules and panicles causing rotting and foul smell"
+    ],
+    "treatment": [
+      "Foliar spray with Fipronil 5% SC @ 1.5ml/L or Spinosad 45% SC @ 0.3ml/L targeting panicles",
+      "Spray Dimethoate 30% EC @ 1.5ml/L to control banana aphid vectors in base",
+      "Prophylactic spray of 1% Bordeaux mixture on panicles in May-June and August"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Small Cardamom / Choti Elaichi",
+      "Elettaria cardamomum",
+      "cardamom",
+      "chhoti elaichi",
+      "yelakki",
+      "yelakkai",
+      "elettaria cardamomum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "cardamom",
+      "chhoti elaichi",
+      "yelakki",
+      "yelakkai",
+      "elettaria cardamomum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Alternate, distichous, lanceolate to linear-lanceolate leaves (30-80 cm long) with smooth dark green upper surface, pale velvety underside, prominent parallel veins, and strong camphoraceous sweet aroma."
+      },
+      "hi": {
+        "commonName": "छोटी इलायची (Chhoti Elaichi)",
+        "description": "छोटी इलायची (Chhoti Elaichi) - वैज्ञानिक नाम: Elettaria cardamomum।"
+      },
+      "kn": {
+        "commonName": "ಏಲಕ್ಕಿ (Yelakki)",
+        "description": "ಏಲಕ್ಕಿ (Yelakki) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Elettaria cardamomum।"
+      },
+      "ta": {
+        "commonName": "ஏலக்காய் (Yelakkai)",
+        "description": "ஏலக்காய் (Yelakkai) - அறிவியல் பெயர்: Elettaria cardamomum."
+      },
+      "te": {
+        "commonName": "ఏలకులు (Yelakulu)",
+        "description": "ఏలకులు (Yelakulu) - శాస్త్రీయ నామం: Elettaria cardamomum."
+      },
+      "ml": {
+        "commonName": "ഏലം (Elam)",
+        "description": "ഏലം (Elam) - ശാസ്ത്രീയ നാമം: Elettaria cardamomum."
+      },
+      "mr": {
+        "commonName": "वेलચી (Velchi)",
+        "description": "वेलચી (Velchi) - शास्त्रीय नाव: Elettaria cardamomum।"
+      },
+      "gu": {
+        "commonName": "એલચી (Elchi)",
+        "description": "એલચી (Elchi) - વૈજ્ઞાનિક નામ: Elettaria cardamomum।"
+      },
+      "bn": {
+        "commonName": "ছোট এলাচ (Chhoto Elach)",
+        "description": "ছোট এলাচ (Chhoto Elach) - বৈজ্ঞানিক নাম: Elettaria cardamomum।"
+      },
+      "pa": {
+        "commonName": "ਇਲਾਇਚੀ (Elaichi)",
+        "description": "ਇਲਾਇਚੀ (Elaichi) - ਵਿਗਿਆਨਕ ਨਾਮ: Elettaria cardamomum।"
+      },
+      "as": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi - বৈজ্ঞানিক নাম: Elettaria cardamomum।"
+      },
+      "or": {
+        "commonName": "ଗୁଜୁରାତି (Gujarati)",
+        "description": "ଗୁଜୁରାତି (Gujarati) - ବୈଜ୍ଞାନିକ ନାମ: Elettaria cardamomum।"
+      },
+      "ur": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi - سائنسی نام: Elettaria cardamomum۔"
+      },
+      "ks": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "kok": {
+        "commonName": "वेलચી (Velchi)",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "ne": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "sa": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "mai": {
+        "commonName": "छोटी इलायची (Chhoti Elaichi)",
+        "description": "छोटी इलायची (Chhoti Elaichi) (Elettaria cardamomum)"
+      },
+      "mni": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "brx": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "doi": {
+        "commonName": "ਇਲਾਇਚੀ (Elaichi)",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      },
+      "sat": {
+        "commonName": "Small Cardamom / Choti Elaichi",
+        "description": "Small Cardamom / Choti Elaichi (Elettaria cardamomum)"
+      }
+    }
+  },
+  {
+    "id": "coriander",
+    "commonName": "Coriander / Dhaniya",
+    "scientificName": "Coriandrum sativum",
+    "family": "Apiaceae",
+    "genus": "Coriandrum",
+    "species": "sativum",
+    "category": "Spice",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "धनिया (Dhaniya)",
+      "kannada": "ಕೊತ್ತಂಬರಿ (Kothambari)",
+      "tamil": "கொத்தமல்லி (Kothamalli)",
+      "telugu": "కొత్తిమీర / ధనియాలు (Kothimeera / Dhaniyalu)",
+      "marathi": "धने / कोथिंबीर (Dhane / Kothimbir)",
+      "bengali": "ধনে (Dhone)",
+      "gujarati": "ધાણા / કોથમીર (Dhana / Kothmir)",
+      "punjabi": "ਧਨੀਆ (Dhaniya)",
+      "malayalam": "മല്ലി (Malli)",
+      "odia": "ଧନିଆ (Dhania)"
+    },
+    "leafCharacteristics": "Dimorphic leaves: basal leaves broad, pinnately lobed with fan-shaped crenate margins; upper stem leaves finely dissected into narrow feathery thread-like linear segments; rich in linalool essential oil.",
+    "stemCharacteristics": "Slender, erect, hollow, glabrous, much-branched annual herb, 30 - 70 cm tall.",
+    "flowerCharacteristics": "Small white or pale pinkish flowers borne in compound terminal umbels; outer flowers of umbellet have enlarged asymmetric petals (radiate flowers) to attract bees.",
+    "fruitSeedCharacteristics": "Globose to oval schizocarp (cremocarp) splitting into two curved ribbed mericarps (seeds); straw-yellow to golden brown; highly aromatic and citrusy when crushed.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Feathery dimorphic foliage with refreshing linalool aroma, compound white/pink umbels, spherical grooved golden seeds.",
+    "confusablePlants": [
+      {
+        "name": "Italian Parsley (Petroselinum crispum)",
+        "distinction": "Parsley leaves look similar to basal coriander leaves but lack coriander's unique scent and taste, having a milder grassier flavor and flat seeds."
+      }
+    ],
+    "season": "Rabi (October-November sowing for grain crop); year-round for green leaves under shade nets",
+    "climate": "Cool, dry, frost-free climate; high temperatures during flowering induce early seed formation and reduce leaf yield",
+    "soil": "Fertile, well-drained loam to heavy clay soils with good moisture retention",
+    "preferredPh": "6.5 - 7.5",
+    "temperature": "15°C - 25°C",
+    "waterRequirements": "Low to Moderate (250 - 350 mm); 3-4 light irrigations for seed crop",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Split fruits into 2 halves (mericarps) by gentle rubbing before sowing; sow at 30cm x 10cm at 2-3 cm depth; seed rate 12-15 kg/ha (grain) or 25-30 kg/ha (leaf)",
+    "harvestingInformation": "Harvest green leaves at 30-40 days; for seed crop, harvest when 50% umbels turn straw yellow/brown; dry in shade to retain green seed color",
+    "growthDuration": "90 - 110 days (grain), 35 - 45 days (green leaf)",
+    "nutrientRequirements": "N: 40-50 kg, P2O5: 30 kg, K2O: 20 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Powdery Mildew",
+        "scientificPathogen": "Erysiphe polygoni",
+        "category": "fungal",
+        "symptoms": [
+          "White powdery patches on leaves, stems, and developing umbels causing small shrivelled discolored seeds"
+        ],
+        "prevention": [
+          "Sow tolerant varieties (RCr-435, GC-2, Pant Haritima)"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Hexaconazole 5% EC @ 1ml/L at flowering"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Stem Gall / Tumour",
+        "scientificPathogen": "Protomyces macrosporus",
+        "category": "fungal",
+        "symptoms": [
+          "Tumour-like swollen blister galls on stems, flower pedicels, and fruits resulting in deformed sterile seeds"
+        ],
+        "prevention": [
+          "Seed treatment with Thiram @ 3g/kg; crop rotation"
+        ],
+        "treatmentGuidance": [
+          "Spray Copper Oxychloride 50% WP @ 2.5g/L or Carbendazim @ 1g/L"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Aphids (Hyadaphis coriandri)",
+      "Thrips",
+      "Cutworms"
+    ],
+    "symptoms": [
+      "Colonies of yellow-green aphids clustering on umbels sucking sap and covering flowers with sticky honeydew"
+    ],
+    "prevention": [
+      "Early sowing in October escape peak aphid build-up",
+      "Sow tolerant varieties (RCr-435, GC-2, Pant Haritima)",
+      "Seed treatment with Thiram @ 3g/kg; crop rotation"
+    ],
+    "treatmentGuidance": [
+      "Spray Thiamethoxam 25% WG @ 0.2g/L or Dimethoate 30% EC @ 1.5ml/L on seed crop (avoid spraying close to leaf harvest)"
+    ],
+    "uses": [
+      "Essential green culinary garnish (kothimbir/dhaniya patta), powdered coriander spice (dhana jeera powder), curry powder base",
+      "Carminative digestive aid and diuretic"
+    ],
+    "regions": [
+      "Rajasthan (Kota, Baran, Jhalawar lead India)",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Bihar"
+    ],
+    "searchKeywords": [
+      "coriander",
+      "dhaniya",
+      "kothambari",
+      "kothamalli",
+      "kothimbir",
+      "coriandrum sativum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Always gently crush whole coriander seeds between palms or with a wooden roller to split the round fruit into its two halves before sowing; this doubles germination speed."
+    ],
+    "iconType": "leaf",
+    "subCategory": "Spices & Condiments",
+    "description": "Feathery dimorphic foliage with refreshing linalool aroma, compound white/pink umbels, spherical grooved golden seeds.",
+    "identificationFeatures": [
+      "Foliage: Dimorphic leaves: basal leaves broad, pinnately lobed with fan-shaped crenate margins; upper stem leaves finely dissected into narrow feathery thread-like linear segments; rich in linalool essential oil.",
+      "Stem/Shoot: Slender, erect, hollow, glabrous, much-branched annual herb, 30 - 70 cm tall.",
+      "Floral: Small white or pale pinkish flowers borne in compound terminal umbels; outer flowers of umbellet have enlarged asymmetric petals (radiate flowers) to attract bees.",
+      "Fruit/Seed: Globose to oval schizocarp (cremocarp) splitting into two curved ribbed mericarps (seeds); straw-yellow to golden brown; highly aromatic and citrusy when crushed.",
+      "Diagnostic: Feathery dimorphic foliage with refreshing linalool aroma, compound white/pink umbels, spherical grooved golden seeds."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Rajasthan (Kota, Baran, Jhalawar lead India)",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Bihar"
+    ],
+    "indianStates": [
+      "Rajasthan (Kota, Baran, Jhalawar lead India)",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Bihar"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, well-drained loam to heavy clay soils with good moisture retention",
+    "temperatureRange": "15°C - 25°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Split fruits into 2 halves (mericarps) by gentle rubbing before sowing; sow at 30cm x 10cm at 2-3 cm depth; seed rate 12-15 kg/ha (grain) or 25-30 kg/ha (leaf)",
+    "cultivationInformation": "Split fruits into 2 halves (mericarps) by gentle rubbing before sowing; sow at 30cm x 10cm at 2-3 cm depth; seed rate 12-15 kg/ha (grain) or 25-30 kg/ha (leaf). Harvest green leaves at 30-40 days; for seed crop, harvest when 50% umbels turn straw yellow/brown; dry in shade to retain green seed color. Growth cycle: 90 - 110 days (grain), 35 - 45 days (green leaf). Fertilizer: N: 40-50 kg, P2O5: 30 kg, K2O: 20 kg/ha.",
+    "diseaseSymptoms": [
+      "White powdery patches on leaves, stems, and developing umbels causing small shrivelled discolored seeds",
+      "Tumour-like swollen blister galls on stems, flower pedicels, and fruits resulting in deformed sterile seeds"
+    ],
+    "treatment": [
+      "Spray Thiamethoxam 25% WG @ 0.2g/L or Dimethoate 30% EC @ 1.5ml/L on seed crop (avoid spraying close to leaf harvest)",
+      "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Hexaconazole 5% EC @ 1ml/L at flowering",
+      "Spray Copper Oxychloride 50% WP @ 2.5g/L or Carbendazim @ 1g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Coriander / Dhaniya",
+      "Coriandrum sativum",
+      "coriander",
+      "dhaniya",
+      "kothambari",
+      "kothamalli",
+      "kothimbir",
+      "coriandrum sativum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "coriander",
+      "dhaniya",
+      "kothambari",
+      "kothamalli",
+      "kothimbir",
+      "coriandrum sativum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Dimorphic leaves: basal leaves broad, pinnately lobed with fan-shaped crenate margins; upper stem leaves finely dissected into narrow feathery thread-like linear segments; rich in linalool essential oil."
+      },
+      "hi": {
+        "commonName": "धनिया (Dhaniya)",
+        "description": "धनिया (Dhaniya) - वैज्ञानिक नाम: Coriandrum sativum।"
+      },
+      "kn": {
+        "commonName": "ಕೊತ್ತಂಬರಿ (Kothambari)",
+        "description": "ಕೊತ್ತಂಬರಿ (Kothambari) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Coriandrum sativum।"
+      },
+      "ta": {
+        "commonName": "கொத்தமல்லி (Kothamalli)",
+        "description": "கொத்தமல்லி (Kothamalli) - அறிவியல் பெயர்: Coriandrum sativum."
+      },
+      "te": {
+        "commonName": "కొత్తిమీర / ధనియాలు (Kothimeera / Dhaniyalu)",
+        "description": "కొత్తిమీర / ధనియాలు (Kothimeera / Dhaniyalu) - శాస్త్రీయ నామం: Coriandrum sativum."
+      },
+      "ml": {
+        "commonName": "മല്ലി (Malli)",
+        "description": "മല്ലി (Malli) - ശാസ്ത്രീയ നാമം: Coriandrum sativum."
+      },
+      "mr": {
+        "commonName": "धने / कोथिंबीर (Dhane / Kothimbir)",
+        "description": "धने / कोथिंबीर (Dhane / Kothimbir) - शास्त्रीय नाव: Coriandrum sativum।"
+      },
+      "gu": {
+        "commonName": "ધાણા / કોથમીર (Dhana / Kothmir)",
+        "description": "ધાણા / કોથમીર (Dhana / Kothmir) - વૈજ્ઞાનિક નામ: Coriandrum sativum।"
+      },
+      "bn": {
+        "commonName": "ধনে (Dhone)",
+        "description": "ধনে (Dhone) - বৈজ্ঞানিক নাম: Coriandrum sativum।"
+      },
+      "pa": {
+        "commonName": "ਧਨੀਆ (Dhaniya)",
+        "description": "ਧਨੀਆ (Dhaniya) - ਵਿਗਿਆਨਕ ਨਾਮ: Coriandrum sativum।"
+      },
+      "as": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya - বৈজ্ঞানিক নাম: Coriandrum sativum।"
+      },
+      "or": {
+        "commonName": "ଧନିଆ (Dhania)",
+        "description": "ଧନିଆ (Dhania) - ବୈଜ୍ଞାନିକ ନାମ: Coriandrum sativum।"
+      },
+      "ur": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya - سائنسی نام: Coriandrum sativum۔"
+      },
+      "ks": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "kok": {
+        "commonName": "धने / कोथिंबीर (Dhane / Kothimbir)",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "ne": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "sa": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "mai": {
+        "commonName": "धनिया (Dhaniya)",
+        "description": "धनिया (Dhaniya) (Coriandrum sativum)"
+      },
+      "mni": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "brx": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "doi": {
+        "commonName": "ਧਨੀਆ (Dhaniya)",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      },
+      "sat": {
+        "commonName": "Coriander / Dhaniya",
+        "description": "Coriander / Dhaniya (Coriandrum sativum)"
+      }
+    }
+  },
+  {
+    "id": "cumin",
+    "commonName": "Cumin / Jeera",
+    "scientificName": "Cuminum cyminum",
+    "family": "Apiaceae",
+    "genus": "Cuminum",
+    "species": "cyminum",
+    "category": "Spice",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "जीरा (Jeera)",
+      "kannada": "ಜೀರಿಗೆ (Jeerige)",
+      "tamil": "சீரகம் (Seeragam)",
+      "telugu": "జీలకర్ర (Jeelakarra)",
+      "marathi": "जिरे (Jire)",
+      "bengali": "জিরা (Jira)",
+      "gujarati": "જીરું (Jiru)",
+      "punjabi": "ਜੀਰਾ (Jeera)",
+      "malayalam": "ജീരകം (Jeerakam)",
+      "odia": "ଜିରା (Jeera)"
+    },
+    "leafCharacteristics": "Alternate, finely dissected into narrow thread-like (filiform) bluish-green leaflets (2-5 cm); delicate feathery texture.",
+    "stemCharacteristics": "Slender, erect, delicate, much-branched annual herb, 20 - 35 cm tall; stems grooved and glabrous.",
+    "flowerCharacteristics": "Small, white or rose-colored flowers borne in small compound umbels with 3-5 rays; delicate petals.",
+    "fruitSeedCharacteristics": "Elongated, oval, laterally compressed schizocarp (5-6 mm long) with 9 prominent longitudinal ridges and bristly hairs; greyish-brown to yellow-brown; distinctive warm, earthy, pungent cuminic aldehyde aroma.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Low feathery delicate foliage, tiny white/pink umbels, elongated ridged grey-brown aromatic seeds with warm cuminic flavor.",
+    "confusablePlants": [
+      {
+        "name": "Caraway / Shahi Jeera (Carum carvi)",
+        "distinction": "Caraway seeds are darker, more curved, distinctly crescent-shaped with a sharper aniseed-mint aroma, completely different from straight warm cumin."
+      },
+      {
+        "name": "Fennel (Foeniculum vulgare)",
+        "distinction": "Fennel is a giant tall robust plant (1-2 m) with sweet licorice aroma, unlike tiny cumin herb."
+      }
+    ],
+    "season": "Rabi (November sowing, February-March harvest)",
+    "climate": "Strictly cool, dry, sunny desert/semi-arid climate; highly susceptible to cloudy weather and humid conditions which trigger fatal blight and powdery mildew",
+    "soil": "Well-drained sandy loam to loamy desert soils rich in organic matter",
+    "preferredPh": "6.8 - 7.8",
+    "temperature": "12°C - 22°C",
+    "waterRequirements": "Very Low (150 - 200 mm); 3-4 light irrigations; light watering essential",
+    "rainfall": "200 - 400 mm",
+    "sowingInformation": "Sow in lines at 25cm x 5cm at 1-1.5 cm depth; seed rate 10-12 kg/ha; seed treatment with Trichoderma viride @ 5g/kg",
+    "harvestingInformation": "Harvest when plants turn golden brown and seeds dry; pull plants in morning and sun-dry on clean tarpaulins",
+    "growthDuration": "100 - 120 days",
+    "nutrientRequirements": "N: 30 kg, P2O5: 20 kg, K2O: 15 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Cumin Blight",
+        "scientificPathogen": "Alternaria burnsii",
+        "category": "fungal",
+        "symptoms": [
+          "Dark brown necrotic spots on leaves, stems, and developing umbels; tips bend down and crop turns black overnight in cloudy humid weather"
+        ],
+        "prevention": [
+          "Avoid irrigation during cloudy overcast weather",
+          "Sow early in November"
+        ],
+        "treatmentGuidance": [
+          "Prophylactic spray of Mancozeb 75% WP @ 2g/L or Difenoconazole 25% EC @ 0.5ml/L at first sign of cloudiness"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Cumin Wilt",
+        "scientificPathogen": "Fusarium oxysporum f. sp. cumini",
+        "category": "fungal",
+        "symptoms": [
+          "Drooping and yellowing of foliage starting from lower leaves progressing upwards; sudden wilting and vascular browning"
+        ],
+        "prevention": [
+          "Crop rotation with mustard or wheat for 3 years; seed treatment with Trichoderma @ 5g/kg"
+        ],
+        "treatmentGuidance": [
+          "Soil drenching with Carbendazim 0.1% in focal spots"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Aphids (Myzus persicae)",
+      "Thrips"
+    ],
+    "symptoms": [
+      "Aphid colonies curling tender shoots and leaves, reducing seed development"
+    ],
+    "prevention": [
+      "Yellow sticky traps @ 25/ha",
+      "Avoid irrigation during cloudy overcast weather",
+      "Sow early in November",
+      "Crop rotation with mustard or wheat for 3 years; seed treatment with Trichoderma @ 5g/kg"
+    ],
+    "treatmentGuidance": [
+      "Spray Thiamethoxam 25% WG @ 0.2g/L or Imidacloprid 17.8% SL @ 0.3ml/L"
+    ],
+    "uses": [
+      "Premier Indian tempering spice (tadka/chhonk), roasted jeera powder, jaljeera, garam masala, cumin oil",
+      "Proven digestive stimulant, carminative, and metabolic booster"
+    ],
+    "regions": [
+      "Gujarat (Unjha is the world cumin trading hub)",
+      "Rajasthan (Barmer, Jodhpur, Nagaur)",
+      "Madhya Pradesh"
+    ],
+    "searchKeywords": [
+      "cumin",
+      "jeera",
+      "jeerige",
+      "seeragam",
+      "jeelakarra",
+      "jiru",
+      "cuminum cyminum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Cloudy weather is the greatest enemy of cumin; if overcast skies appear during flowering, immediately spray Mancozeb @ 2g/L before rain to prevent overnight Alternaria blight wipeout."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Low feathery delicate foliage, tiny white/pink umbels, elongated ridged grey-brown aromatic seeds with warm cuminic flavor.",
+    "identificationFeatures": [
+      "Foliage: Alternate, finely dissected into narrow thread-like (filiform) bluish-green leaflets (2-5 cm); delicate feathery texture.",
+      "Stem/Shoot: Slender, erect, delicate, much-branched annual herb, 20 - 35 cm tall; stems grooved and glabrous.",
+      "Floral: Small, white or rose-colored flowers borne in small compound umbels with 3-5 rays; delicate petals.",
+      "Fruit/Seed: Elongated, oval, laterally compressed schizocarp (5-6 mm long) with 9 prominent longitudinal ridges and bristly hairs; greyish-brown to yellow-brown; distinctive warm, earthy, pungent cuminic aldehyde aroma.",
+      "Diagnostic: Low feathery delicate foliage, tiny white/pink umbels, elongated ridged grey-brown aromatic seeds with warm cuminic flavor."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Gujarat (Unjha is the world cumin trading hub)",
+      "Rajasthan (Barmer, Jodhpur, Nagaur)",
+      "Madhya Pradesh"
+    ],
+    "indianStates": [
+      "Gujarat (Unjha is the world cumin trading hub)",
+      "Rajasthan (Barmer, Jodhpur, Nagaur)",
+      "Madhya Pradesh"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Well-drained sandy loam to loamy desert soils rich in organic matter",
+    "temperatureRange": "12°C - 22°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in lines at 25cm x 5cm at 1-1.5 cm depth; seed rate 10-12 kg/ha; seed treatment with Trichoderma viride @ 5g/kg",
+    "cultivationInformation": "Sow in lines at 25cm x 5cm at 1-1.5 cm depth; seed rate 10-12 kg/ha; seed treatment with Trichoderma viride @ 5g/kg. Harvest when plants turn golden brown and seeds dry; pull plants in morning and sun-dry on clean tarpaulins. Growth cycle: 100 - 120 days. Fertilizer: N: 30 kg, P2O5: 20 kg, K2O: 15 kg/ha.",
+    "diseaseSymptoms": [
+      "Dark brown necrotic spots on leaves, stems, and developing umbels; tips bend down and crop turns black overnight in cloudy humid weather",
+      "Drooping and yellowing of foliage starting from lower leaves progressing upwards; sudden wilting and vascular browning"
+    ],
+    "treatment": [
+      "Spray Thiamethoxam 25% WG @ 0.2g/L or Imidacloprid 17.8% SL @ 0.3ml/L",
+      "Prophylactic spray of Mancozeb 75% WP @ 2g/L or Difenoconazole 25% EC @ 0.5ml/L at first sign of cloudiness",
+      "Soil drenching with Carbendazim 0.1% in focal spots"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Cumin / Jeera",
+      "Cuminum cyminum",
+      "cumin",
+      "jeera",
+      "jeerige",
+      "seeragam",
+      "jeelakarra",
+      "jiru",
+      "cuminum cyminum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "cumin",
+      "jeera",
+      "jeerige",
+      "seeragam",
+      "jeelakarra",
+      "jiru",
+      "cuminum cyminum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Cumin / Jeera",
+        "description": "Alternate, finely dissected into narrow thread-like (filiform) bluish-green leaflets (2-5 cm); delicate feathery texture."
+      },
+      "hi": {
+        "commonName": "जीरा (Jeera)",
+        "description": "जीरा (Jeera) - वैज्ञानिक नाम: Cuminum cyminum।"
+      },
+      "kn": {
+        "commonName": "ಜೀರಿಗೆ (Jeerige)",
+        "description": "ಜೀರಿಗೆ (Jeerige) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Cuminum cyminum।"
+      },
+      "ta": {
+        "commonName": "சீரகம் (Seeragam)",
+        "description": "சீரகம் (Seeragam) - அறிவியல் பெயர்: Cuminum cyminum."
+      },
+      "te": {
+        "commonName": "జీలకర్ర (Jeelakarra)",
+        "description": "జీలకర్ర (Jeelakarra) - శాస్త్రీయ నామం: Cuminum cyminum."
+      },
+      "ml": {
+        "commonName": "ജീരകം (Jeerakam)",
+        "description": "ജീരകം (Jeerakam) - ശാസ്ത്രീയ നാമം: Cuminum cyminum."
+      },
+      "mr": {
+        "commonName": "जिरे (Jire)",
+        "description": "जिरे (Jire) - शास्त्रीय नाव: Cuminum cyminum।"
+      },
+      "gu": {
+        "commonName": "જીરું (Jiru)",
+        "description": "જીરું (Jiru) - વૈજ્ઞાનિક નામ: Cuminum cyminum।"
+      },
+      "bn": {
+        "commonName": "জিরা (Jira)",
+        "description": "জিরা (Jira) - বৈজ্ঞানিক নাম: Cuminum cyminum।"
+      },
+      "pa": {
+        "commonName": "ਜੀਰਾ (Jeera)",
+        "description": "ਜੀਰਾ (Jeera) - ਵਿਗਿਆਨਕ ਨਾਮ: Cuminum cyminum।"
+      },
+      "as": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera - বৈজ্ঞানিক নাম: Cuminum cyminum।"
+      },
+      "or": {
+        "commonName": "ଜିରା (Jeera)",
+        "description": "ଜିରା (Jeera) - ବୈଜ୍ଞାନିକ ନାମ: Cuminum cyminum।"
+      },
+      "ur": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera - سائنسی نام: Cuminum cyminum۔"
+      },
+      "ks": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "kok": {
+        "commonName": "जिरे (Jire)",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "ne": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "sa": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "mai": {
+        "commonName": "जीरा (Jeera)",
+        "description": "जीरा (Jeera) (Cuminum cyminum)"
+      },
+      "mni": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "brx": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "doi": {
+        "commonName": "ਜੀਰਾ (Jeera)",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      },
+      "sat": {
+        "commonName": "Cumin / Jeera",
+        "description": "Cumin / Jeera (Cuminum cyminum)"
+      }
+    }
+  },
+  {
+    "id": "fenugreek",
+    "commonName": "Fenugreek / Methi",
+    "scientificName": "Trigonella foenum-graecum",
+    "family": "Fabaceae",
+    "genus": "Trigonella",
+    "species": "foenum-graecum",
+    "category": "Spice",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "मेथी (Methi)",
+      "kannada": "ಮೆಂತ್ಯ (Menthya)",
+      "tamil": "வெந்தயம் (Vendhayam)",
+      "telugu": "మెంతులు (Menthulu)",
+      "marathi": "मेथी (Methi)",
+      "bengali": "মেথি (Methi)",
+      "gujarati": "મેથી (Methi)",
+      "punjabi": "ਮੇਥੀ (Methi)",
+      "malayalam": "ഉലുവ (Uluva)",
+      "odia": "ମେଥି (Methi)"
+    },
+    "leafCharacteristics": "Alternate, pinnately trifoliolate leaves with 3 obovate to oblong-toothed leaflets (1.5-4 cm); pale green; characteristic maple-like sotolon aroma when dried.",
+    "stemCharacteristics": "Erect, slender, hollow, circular, branched herbaceous annual legume, 30 - 60 cm tall.",
+    "flowerCharacteristics": "Sessile, solitary or paired papilionaceous flowers in leaf axils; pale yellow or whitish with violet base.",
+    "fruitSeedCharacteristics": "Slender, curved, beaked, sickle-shaped cylindrical pod (5-10 cm long) containing 10-20 hard, rhombic, yellowish-brown seeds with a deep angular furrow dividing them into unequal lobes; bitter mucilaginous taste.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Trifoliolate toothed leaves, beaked slender sickle pods, hard rhombic golden seeds with angular furrow, pungent sotolon aroma.",
+    "confusablePlants": [
+      {
+        "name": "Kasuri Methi (Trigonella corniculata)",
+        "distinction": "Kasuri methi is a smaller, slow-growing prostrate plant with bright yellow flowers in umbels and smaller, intensely fragrant leaves, harvested purely as dried herb (Kasoori methi)."
+      },
+      {
+        "name": "Sweet Clover / Senji (Melilotus indica - Weed)",
+        "distinction": "Senji has smaller trifoliolate leaves and produces tiny round pods in long racemes, unpalatable and non-edible seeds."
+      }
+    ],
+    "season": "Rabi (October-November sowing for seed crop); round the year for quick green leaves",
+    "climate": "Cool, dry winter climate; tolerant to mild frost",
+    "soil": "Fertile, well-drained loamy to clay loam soils with good calcium content",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "15°C - 25°C",
+    "waterRequirements": "Low to Moderate (250 - 350 mm); 3-4 irrigations",
+    "rainfall": "400 - 600 mm",
+    "sowingInformation": "Sow in lines at 25cm x 10cm at 2 cm depth; seed rate 20-25 kg/ha (seed crop) or 35-40 kg/ha (leaf crop)",
+    "harvestingInformation": "Harvest green leaves at 25-30 days; for seed crop, harvest when lower leaves drop and pods turn yellowish-brown",
+    "growthDuration": "90 - 110 days (grain), 25 - 35 days (green leaf)",
+    "nutrientRequirements": "N: 25-30 kg, P2O5: 40-50 kg, K2O: 20 kg/ha (Rhizobium inoculated)",
+    "commonDiseases": [
+      {
+        "name": "Powdery Mildew",
+        "scientificPathogen": "Erysiphe polygoni",
+        "category": "fungal",
+        "symptoms": [
+          "White powdery growth on leaves and stems causing defoliation and poor pod set"
+        ],
+        "prevention": [
+          "Sow tolerant varieties (RMT-1, RMT-305, Pusa Early Bunching)"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Dinocap @ 1ml/L"
+        ],
+        "severity": "moderate"
+      },
+      {
+        "name": "Downy Mildew",
+        "scientificPathogen": "Peronospora trigonellae",
+        "category": "fungal",
+        "symptoms": [
+          "Yellow patches on upper leaf surface with grey-purple downy mold below"
+        ],
+        "prevention": [
+          "Crop rotation; avoid excessive irrigation"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Aphids (Acyrthosiphon pisum)",
+      "Caterpillars"
+    ],
+    "symptoms": [
+      "Aphid colonies curling leaves and stunting plant growth"
+    ],
+    "prevention": [
+      "Spray neem seed kernel extract (NSKE) 5%",
+      "Sow tolerant varieties (RMT-1, RMT-305, Pusa Early Bunching)",
+      "Crop rotation; avoid excessive irrigation"
+    ],
+    "treatmentGuidance": [
+      "Spray Dimethoate 30% EC @ 1.5ml/L on seed crop only"
+    ],
+    "uses": [
+      "Methi paratha, methi saag, sambar tempering (seeds), dried Kasuri methi herb, pickles, curry powder",
+      "Medicinal seed: Galactagogue for nursing mothers, lowers blood glucose (galactomannan fiber and 4-hydroxyisoleucine)"
+    ],
+    "regions": [
+      "Rajasthan (leads over 80% of India's fenugreek production)",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab"
+    ],
+    "searchKeywords": [
+      "fenugreek",
+      "methi",
+      "menthya",
+      "vendhayam",
+      "menthulu",
+      "trigonella foenum-graecum",
+      "spice"
+    ],
+    "farmerTips": [
+      "Inoculate seeds with Rhizobium meliloti culture before sowing; fenugreek fixes over 40 kg atmospheric nitrogen per hectare and enriches soil for following Kharif crops."
+    ],
+    "iconType": "leaf",
+    "subCategory": "Spices & Condiments",
+    "description": "Trifoliolate toothed leaves, beaked slender sickle pods, hard rhombic golden seeds with angular furrow, pungent sotolon aroma.",
+    "identificationFeatures": [
+      "Foliage: Alternate, pinnately trifoliolate leaves with 3 obovate to oblong-toothed leaflets (1.5-4 cm); pale green; characteristic maple-like sotolon aroma when dried.",
+      "Stem/Shoot: Erect, slender, hollow, circular, branched herbaceous annual legume, 30 - 60 cm tall.",
+      "Floral: Sessile, solitary or paired papilionaceous flowers in leaf axils; pale yellow or whitish with violet base.",
+      "Fruit/Seed: Slender, curved, beaked, sickle-shaped cylindrical pod (5-10 cm long) containing 10-20 hard, rhombic, yellowish-brown seeds with a deep angular furrow dividing them into unequal lobes; bitter mucilaginous taste.",
+      "Diagnostic: Trifoliolate toothed leaves, beaked slender sickle pods, hard rhombic golden seeds with angular furrow, pungent sotolon aroma."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Rajasthan (leads over 80% of India's fenugreek production)",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab"
+    ],
+    "indianStates": [
+      "Rajasthan (leads over 80% of India's fenugreek production)",
+      "Gujarat",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Punjab"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, well-drained loamy to clay loam soils with good calcium content",
+    "temperatureRange": "15°C - 25°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Sow in lines at 25cm x 10cm at 2 cm depth; seed rate 20-25 kg/ha (seed crop) or 35-40 kg/ha (leaf crop)",
+    "cultivationInformation": "Sow in lines at 25cm x 10cm at 2 cm depth; seed rate 20-25 kg/ha (seed crop) or 35-40 kg/ha (leaf crop). Harvest green leaves at 25-30 days; for seed crop, harvest when lower leaves drop and pods turn yellowish-brown. Growth cycle: 90 - 110 days (grain), 25 - 35 days (green leaf). Fertilizer: N: 25-30 kg, P2O5: 40-50 kg, K2O: 20 kg/ha (Rhizobium inoculated).",
+    "diseaseSymptoms": [
+      "White powdery growth on leaves and stems causing defoliation and poor pod set",
+      "Yellow patches on upper leaf surface with grey-purple downy mold below"
+    ],
+    "treatment": [
+      "Spray Dimethoate 30% EC @ 1.5ml/L on seed crop only",
+      "Foliar spray with Wettable Sulfur 80% WP @ 2.5g/L or Dinocap @ 1ml/L",
+      "Foliar spray with Mancozeb @ 2g/L or Metalaxyl + Mancozeb @ 2g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Fenugreek / Methi",
+      "Trigonella foenum-graecum",
+      "fenugreek",
+      "methi",
+      "menthya",
+      "vendhayam",
+      "menthulu",
+      "trigonella foenum-graecum",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "fenugreek",
+      "methi",
+      "menthya",
+      "vendhayam",
+      "menthulu",
+      "trigonella foenum-graecum",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Alternate, pinnately trifoliolate leaves with 3 obovate to oblong-toothed leaflets (1.5-4 cm); pale green; characteristic maple-like sotolon aroma when dried."
+      },
+      "hi": {
+        "commonName": "मेथी (Methi)",
+        "description": "मेथी (Methi) - वैज्ञानिक नाम: Trigonella foenum-graecum।"
+      },
+      "kn": {
+        "commonName": "ಮೆಂತ್ಯ (Menthya)",
+        "description": "ಮೆಂತ್ಯ (Menthya) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Trigonella foenum-graecum।"
+      },
+      "ta": {
+        "commonName": "வெந்தயம் (Vendhayam)",
+        "description": "வெந்தயம் (Vendhayam) - அறிவியல் பெயர்: Trigonella foenum-graecum."
+      },
+      "te": {
+        "commonName": "మెంతులు (Menthulu)",
+        "description": "మెంతులు (Menthulu) - శాస్త్రీయ నామం: Trigonella foenum-graecum."
+      },
+      "ml": {
+        "commonName": "ഉലുവ (Uluva)",
+        "description": "ഉലുവ (Uluva) - ശാസ്ത്രീയ നാമം: Trigonella foenum-graecum."
+      },
+      "mr": {
+        "commonName": "मेथी (Methi)",
+        "description": "मेथी (Methi) - शास्त्रीय नाव: Trigonella foenum-graecum।"
+      },
+      "gu": {
+        "commonName": "મેથી (Methi)",
+        "description": "મેથી (Methi) - વૈજ્ઞાનિક નામ: Trigonella foenum-graecum।"
+      },
+      "bn": {
+        "commonName": "মেথি (Methi)",
+        "description": "মেথি (Methi) - বৈজ্ঞানিক নাম: Trigonella foenum-graecum।"
+      },
+      "pa": {
+        "commonName": "ਮੇਥੀ (Methi)",
+        "description": "ਮੇਥੀ (Methi) - ਵਿਗਿਆਨਕ ਨਾਮ: Trigonella foenum-graecum।"
+      },
+      "as": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi - বৈজ্ঞানিক নাম: Trigonella foenum-graecum।"
+      },
+      "or": {
+        "commonName": "ମେଥି (Methi)",
+        "description": "ମେଥି (Methi) - ବୈଜ୍ଞାନିକ ନାମ: Trigonella foenum-graecum।"
+      },
+      "ur": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi - سائنسی نام: Trigonella foenum-graecum۔"
+      },
+      "ks": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "kok": {
+        "commonName": "मेथी (Methi)",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "ne": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "sa": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "mai": {
+        "commonName": "मेथी (Methi)",
+        "description": "मेथी (Methi) (Trigonella foenum-graecum)"
+      },
+      "mni": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "brx": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "doi": {
+        "commonName": "ਮੇਥੀ (Methi)",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      },
+      "sat": {
+        "commonName": "Fenugreek / Methi",
+        "description": "Fenugreek / Methi (Trigonella foenum-graecum)"
+      }
+    }
+  },
+  {
+    "id": "fennel",
+    "commonName": "Fennel / Saunf",
+    "scientificName": "Foeniculum vulgare",
+    "family": "Apiaceae",
+    "genus": "Foeniculum",
+    "species": "vulgare",
+    "category": "Spice",
+    "cropType": "Rabi",
+    "localNames": {
+      "hindi": "सौंफ (Saunf)",
+      "kannada": "ಬಡೇಶೋಪು (Badesopu)",
+      "tamil": "சோம்பு (Sombu)",
+      "telugu": "సోంపు (Sompu)",
+      "marathi": "बडीशेप (Badishep)",
+      "bengali": "মৌরি (Mouri)",
+      "gujarati": "વરિયાળી (Variyali)",
+      "punjabi": "ਸੌਂਫ (Saunf)",
+      "malayalam": "പെരുംജീരകം (Perumjeerakam)",
+      "odia": "ପାନମଧୁରୀ (Panamadhuri)"
+    },
+    "leafCharacteristics": "Alternate, 3-4 pinnately dissected leaves into very fine, thread-like (filiform) soft green segments; hollow sheathing petioles; intense sweet licorice (anethole) aroma.",
+    "stemCharacteristics": "Stout, erect, hollow, glaucous green, finely striated, profusely branched stem, reaching 1.2 - 2 m height.",
+    "flowerCharacteristics": "Large, flat compound terminal umbels (10-20 cm across) with 20-50 rays bearing numerous tiny bright golden-yellow flowers; no involucre bracts.",
+    "fruitSeedCharacteristics": "Oblong to cylindrical, slightly curved schizocarp (4-8 mm long) with 5 prominent prominent ridges; greenish-yellow turning pale brown; sweet, aromatic, pleasant anise-like licorice flavor.",
+    "growthHabit": "Annual / Seasonal Herb",
+    "distinguishingFeatures": "Tall robust plant (up to 2 m), thread-like filiform foliage, massive bright golden-yellow flat umbels, sweet licorice-scented ridged seeds.",
+    "confusablePlants": [
+      {
+        "name": "Aniseed (Pimpinella anisum)",
+        "distinction": "Aniseed is a much smaller plant (30-50 cm) with broad basal leaves and white flowers, producing smaller greyish-brown seeds."
+      },
+      {
+        "name": "Dill / Sowa (Anethum graveolens)",
+        "distinction": "Dill has flatter darker brown seeds with prominent winged lateral ribs and a pungent caraway-like taste, not sweet licorice flavor."
+      }
+    ],
+    "season": "Rabi (Nursery in July-August, transplanting in August-September; or direct sowing in October)",
+    "climate": "Cool, dry sunny climate; dry bright weather during seed development is crucial for high essential oil (anethole)",
+    "soil": "Fertile, deep, well-drained loamy to sandy loam soils with high organic matter",
+    "preferredPh": "6.5 - 8.0",
+    "temperature": "15°C - 25°C",
+    "waterRequirements": "Moderate (400 - 500 mm); 5-7 light irrigations",
+    "rainfall": "500 - 700 mm",
+    "sowingInformation": "Transplant 40-45 day seedlings at 60cm x 45cm or 90cm x 45cm spacing; seed rate 3-4 kg/ha (transplanting) or 8-10 kg/ha (direct)",
+    "harvestingInformation": "For chewing saunf (Lucknowi saunf), harvest umbels at half-ripe green stage (30-40 days after flowering) and dry in shade; for spice grain, harvest when fully mature",
+    "growthDuration": "150 - 180 days",
+    "nutrientRequirements": "N: 90 kg, P2O5: 40 kg, K2O: 30 kg/ha",
+    "commonDiseases": [
+      {
+        "name": "Ramularia Blight",
+        "scientificPathogen": "Ramularia foeniculi",
+        "category": "fungal",
+        "symptoms": [
+          "Minute brown angular spots on leaves, stems, and umbels coalescing into extensive blight"
+        ],
+        "prevention": [
+          "Sow tolerant varieties (Gujarat Fennel-11, RF-101)"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb 75% WP @ 2g/L or Carbendazim @ 1g/L at first notice"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Fennel Aphid (Hyadaphis foeniculi)",
+      "Thrips",
+      "Swallowtail Butterfly Caterpillar"
+    ],
+    "symptoms": [
+      "Massive colonies of green aphids infesting umbels and sucking sap"
+    ],
+    "prevention": [
+      "Conserve coccinellid ladybird predators",
+      "Sow tolerant varieties (Gujarat Fennel-11, RF-101)"
+    ],
+    "treatmentGuidance": [
+      "Spray Dimethoate 30% EC @ 1.5ml/L or Imidacloprid @ 0.3ml/L"
+    ],
+    "uses": [
+      "Mouth freshener (mukhwas), candied saunf, biryani seasoning, paan masala, pickles, baking, herbal tea",
+      "Digestive carminative, antispasmodic for infant colic griping water"
+    ],
+    "regions": [
+      "Gujarat (leads India in quality and production)",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Bihar"
+    ],
+    "searchKeywords": [
+      "fennel",
+      "saunf",
+      "badesopu",
+      "sombu",
+      "sompu",
+      "badishep",
+      "variyali",
+      "foeniculum vulgare",
+      "spice"
+    ],
+    "farmerTips": [
+      "To produce high-value premium green chewing saunf (Lucknowi quality), harvest umbels when seeds are fully developed but still bright emerald green, and dry them exclusively under cool indoor shade."
+    ],
+    "iconType": "sprout",
+    "subCategory": "Spices & Condiments",
+    "description": "Tall robust plant (up to 2 m), thread-like filiform foliage, massive bright golden-yellow flat umbels, sweet licorice-scented ridged seeds.",
+    "identificationFeatures": [
+      "Foliage: Alternate, 3-4 pinnately dissected leaves into very fine, thread-like (filiform) soft green segments; hollow sheathing petioles; intense sweet licorice (anethole) aroma.",
+      "Stem/Shoot: Stout, erect, hollow, glaucous green, finely striated, profusely branched stem, reaching 1.2 - 2 m height.",
+      "Floral: Large, flat compound terminal umbels (10-20 cm across) with 20-50 rays bearing numerous tiny bright golden-yellow flowers; no involucre bracts.",
+      "Fruit/Seed: Oblong to cylindrical, slightly curved schizocarp (4-8 mm long) with 5 prominent prominent ridges; greenish-yellow turning pale brown; sweet, aromatic, pleasant anise-like licorice flavor.",
+      "Diagnostic: Tall robust plant (up to 2 m), thread-like filiform foliage, massive bright golden-yellow flat umbels, sweet licorice-scented ridged seeds."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Gujarat (leads India in quality and production)",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Bihar"
+    ],
+    "indianStates": [
+      "Gujarat (leads India in quality and production)",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Bihar"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Fertile, deep, well-drained loamy to sandy loam soils with high organic matter",
+    "temperatureRange": "15°C - 25°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 40-45 day seedlings at 60cm x 45cm or 90cm x 45cm spacing; seed rate 3-4 kg/ha (transplanting) or 8-10 kg/ha (direct)",
+    "cultivationInformation": "Transplant 40-45 day seedlings at 60cm x 45cm or 90cm x 45cm spacing; seed rate 3-4 kg/ha (transplanting) or 8-10 kg/ha (direct). For chewing saunf (Lucknowi saunf), harvest umbels at half-ripe green stage (30-40 days after flowering) and dry in shade; for spice grain, harvest when fully mature. Growth cycle: 150 - 180 days. Fertilizer: N: 90 kg, P2O5: 40 kg, K2O: 30 kg/ha.",
+    "diseaseSymptoms": [
+      "Minute brown angular spots on leaves, stems, and umbels coalescing into extensive blight"
+    ],
+    "treatment": [
+      "Spray Dimethoate 30% EC @ 1.5ml/L or Imidacloprid @ 0.3ml/L",
+      "Foliar spray with Mancozeb 75% WP @ 2g/L or Carbendazim @ 1g/L at first notice"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [
+      "Rhizome / Seed / Fruit"
+    ],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Fennel / Saunf",
+      "Foeniculum vulgare",
+      "fennel",
+      "saunf",
+      "badesopu",
+      "sombu",
+      "sompu",
+      "badishep",
+      "variyali",
+      "foeniculum vulgare",
+      "spice"
+    ],
+    "identificationKeywords": [
+      "fennel",
+      "saunf",
+      "badesopu",
+      "sombu",
+      "sompu",
+      "badishep",
+      "variyali",
+      "foeniculum vulgare",
+      "spice"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Fennel / Saunf",
+        "description": "Alternate, 3-4 pinnately dissected leaves into very fine, thread-like (filiform) soft green segments; hollow sheathing petioles; intense sweet licorice (anethole) aroma."
+      },
+      "hi": {
+        "commonName": "सौंफ (Saunf)",
+        "description": "सौंफ (Saunf) - वैज्ञानिक नाम: Foeniculum vulgare।"
+      },
+      "kn": {
+        "commonName": "ಬಡೇಶೋಪು (Badesopu)",
+        "description": "ಬಡೇಶೋಪು (Badesopu) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Foeniculum vulgare।"
+      },
+      "ta": {
+        "commonName": "சோம்பு (Sombu)",
+        "description": "சோம்பு (Sombu) - அறிவியல் பெயர்: Foeniculum vulgare."
+      },
+      "te": {
+        "commonName": "సోంపు (Sompu)",
+        "description": "సోంపు (Sompu) - శాస్త్రీయ నామం: Foeniculum vulgare."
+      },
+      "ml": {
+        "commonName": "പെരുംജീരകം (Perumjeerakam)",
+        "description": "പെരുംജീരകം (Perumjeerakam) - ശാസ്ത്രീയ നാമം: Foeniculum vulgare."
+      },
+      "mr": {
+        "commonName": "बडीशेप (Badishep)",
+        "description": "बडीशेप (Badishep) - शास्त्रीय नाव: Foeniculum vulgare।"
+      },
+      "gu": {
+        "commonName": "વરિયાળી (Variyali)",
+        "description": "વરિયાળી (Variyali) - વૈજ્ઞાનિક નામ: Foeniculum vulgare।"
+      },
+      "bn": {
+        "commonName": "মৌরি (Mouri)",
+        "description": "মৌরি (Mouri) - বৈজ্ঞানিক নাম: Foeniculum vulgare।"
+      },
+      "pa": {
+        "commonName": "ਸੌਂਫ (Saunf)",
+        "description": "ਸੌਂਫ (Saunf) - ਵਿਗਿਆਨਕ ਨਾਮ: Foeniculum vulgare।"
+      },
+      "as": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf - বৈজ্ঞানিক নাম: Foeniculum vulgare।"
+      },
+      "or": {
+        "commonName": "ପାନମଧୁରୀ (Panamadhuri)",
+        "description": "ପାନମଧୁରୀ (Panamadhuri) - ବୈଜ୍ଞାନିକ ନାମ: Foeniculum vulgare।"
+      },
+      "ur": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf - سائنسی نام: Foeniculum vulgare۔"
+      },
+      "ks": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "kok": {
+        "commonName": "बडीशेप (Badishep)",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "ne": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "sa": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "mai": {
+        "commonName": "सौंफ (Saunf)",
+        "description": "सौंफ (Saunf) (Foeniculum vulgare)"
+      },
+      "mni": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "brx": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "doi": {
+        "commonName": "ਸੌਂਫ (Saunf)",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      },
+      "sat": {
+        "commonName": "Fennel / Saunf",
+        "description": "Fennel / Saunf (Foeniculum vulgare)"
+      }
+    }
+  },
+  {
+    "id": "curryleaf",
+    "commonName": "Curry Leaf (Kadi Patta / Karivepaku)",
+    "scientificName": "Murraya koenigii",
+    "family": "Rutaceae",
+    "genus": "Murraya",
+    "species": "koenigii",
+    "category": "Spice",
+    "subCategory": "Spices & Aromatic Herbs",
+    "description": "Highly aromatic small tree native to India, indispensable in Indian culinary tempering (tadka) and Ayurvedic hair tonics.",
+    "identificationFeatures": [
+      "Foliage: Strongly aromatic pinnate leaves with 11-25 alternately arranged ovate-lanceolate asymmetrical leaflets with gland-dotted margins",
+      "Flowers: Small, white, fragrant funnel-shaped flowers in terminal cymes",
+      "Fruit: Small ovoid berries turning from green to shiny purplish-black when ripe"
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Indian Subcontinent",
+      "Foothills of Himalayas to South India"
+    ],
+    "indianStates": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Telangana",
+      "Kerala",
+      "Maharashtra",
+      "Assam",
+      "West Bengal"
+    ],
+    "habitat": "Homestead kitchen gardens, forest understories, and commercial dryland plantations",
+    "season": "Perennial (harvested continuously year-round)",
+    "growthHabit": "Small aromatic evergreen tree or large shrub (2.5-5 m tall)",
+    "soilRequirements": "Rich, well-drained red sandy loam with good organic matter",
+    "waterRequirements": "Low to moderate",
+    "temperatureRange": "12°C - 42°C",
+    "sunlightRequirements": "Full sunlight to partial shade",
+    "propagation": "Seeds or root suckers (basal offshoots)",
+    "uses": [
+      "Culinary seasoning",
+      "Hair tonics",
+      "Digestive formulations"
+    ],
+    "cultivationInformation": "Plant seedlings at 1.5m x 1.5m spacing. Prune terminal shoots to induce bushy lateral branching.",
+    "commonPests": [
+      "Citrus caterpillar",
+      "Psyllid"
+    ],
+    "commonDiseases": [
+      {
+        "name": "Curry Leaf Spot",
+        "scientificPathogen": "Colletotrichum sp.",
+        "category": "fungal",
+        "symptoms": [
+          "Brown circular spots with grey centers on leaflets during monsoons"
+        ],
+        "prevention": [
+          "Avoid overhead irrigation wetting the canopy"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray of neem seed kernel extract (NSKE 5%) or copper oxychloride 0.2%"
+        ],
+        "severity": "mild"
+      }
+    ],
+    "diseaseSymptoms": [
+      "Foliar brown spots",
+      "Leaf caterpillar chewing"
+    ],
+    "prevention": [
+      "Hand-picking caterpillars in early morning"
+    ],
+    "treatment": [
+      "Neem oil 3% spray"
+    ],
+    "toxicityWarning": "Seeds contain poisonous alkaloids and should not be eaten; leaves are completely safe and edible.",
+    "edibleParts": [
+      "Fresh aromatic leaves"
+    ],
+    "economicImportance": "High daily trade volume in all vegetable mandis across India and substantial air-freight export.",
+    "synonyms": [
+      "Kadi Patta",
+      "Karivepaku",
+      "Kariveppila",
+      "Meetha Neem",
+      "Gorbari"
+    ],
+    "identificationKeywords": [
+      "curry leaf",
+      "kadi patta",
+      "murraya koenigii",
+      "karivepaku",
+      "kariveppila",
+      "tadka",
+      "meetha neem"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Curry Leaf (Kadi Patta)",
+        "description": "Essential Indian aromatic culinary leaf tree used in tadka and Ayurvedic hair oils."
+      },
+      "hi": {
+        "commonName": "कढ़ी पत्ता / मीठा नीम (Kadi Patta / Meetha Neem)",
+        "description": "भारतीय भोजन में तड़के के लिए अनिवार्य सुगंधित पत्तियां, जो बालों और पाचन के लिए उत्तम हैं।"
+      },
+      "kn": {
+        "commonName": "ಕರಿಬೇವು (Karibevu)",
+        "description": "ದಕ್ಷಿಣ ಭಾರತದ ಅಡುಗೆಗಳಲ್ಲಿ ಒಗ್ಗರಣೆಗೆ ಬಳಸುವ ಅತಿ ಮುಖ್ಯ ಪರಿಮಳಯುಕ್ತ ಎಲೆಗಳ ಗಿಡ."
+      },
+      "ta": {
+        "commonName": "கறிவேப்பிலை (Kariveppilai)",
+        "description": "தாளிப்பிற்கு பயன்படும் அத்தியாவசிய நறுமண மற்றும் மருத்துவ குணமுள்ள இலை."
+      },
+      "te": {
+        "commonName": "కరివేపాకు (Karivepaku)",
+        "description": "ప్రతి పోపులో తప్పనిసరిగా వాడే సుగంధ మరియు ఆరోగ్యకరమైన ఆకులను ఇచ్చే మొక్క."
+      },
+      "ml": {
+        "commonName": "കറിവേപ്പില (Kariveppila)",
+        "description": "കേരളീയ പാചകത്തിൽ താളിക്കാൻ ഉപയോഗിക്കുന്ന പ്രധാന ഔഷധ ഇല."
+      },
+      "mr": {
+        "commonName": "कढीपत्ता (Kadhipatta)",
+        "description": "फोडणीसाठी आवश्यक व आरोग्यास हितकारक असणारी सुवासिक पाने देणारे झाड."
+      },
+      "gu": {
+        "commonName": "મીઠો લીમડો (Mitho Limdo / Kadhilimbdo)",
+        "description": "દાળ-શાકમાં વઘાર માટે વપરાતો સુગંધિત મીઠો લીમડો."
+      },
+      "bn": {
+        "commonName": "কারিপাতা (Kari Pata)",
+        "description": "রান্নার সুবাস বাড়াতে এবং চুলের যত্নে ব্যবহৃত ঔষধি পাতার গাছ।"
+      },
+      "pa": {
+        "commonName": "ਕੜੀ ਪੱਤਾ (Kadi Patta)",
+        "description": "ਸਬਜ਼ੀਆਂ ਤੇ ਦਾਲਾਂ ਦੇ ਤੜਕੇ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਸੁਗੰਧਿਤ ਪੱਤਾ।"
+      },
+      "as": {
+        "commonName": "নৰসিংহ পাত (Norosingho Pat)",
+        "description": "অসমৰ খাদ্য আৰু ঔষধি ব্যৱহাৰত জনপ্ৰিয় সুগন্ধি পাত।"
+      },
+      "or": {
+        "commonName": "ଭୃସଙ୍ଗ ପତ୍ର (Bhrusanga Patra / Kadipatta)",
+        "description": "ଓଡ଼ିଆ ଘରେ ଛୁଙ୍କ ପାଇଁ ବ୍ୟବହୃତ ଅତ୍ୟନ୍ତ ସୁଗନ୍ଧିତ ଔଷଧୀୟ ପତ୍ର।"
+      },
+      "ur": {
+        "commonName": "کڑھی پتا (Kadi Patta)",
+        "description": "کھانوں کو خوشبودار بگھار دینے اور ہاضمے کے لیے مشہور سدا بہار پتا۔"
+      }
+    },
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "कढ़ी पत्ता (Kadi Patta)",
+      "kannada": "ಕರಿಬೇವು (Karibevu)",
+      "tamil": "கறிவேப்பிலை (Kariveppilai)",
+      "telugu": "కరివేపాకు (Karivepaku)",
+      "marathi": "कढीपत्ता (Kadhipatta)",
+      "bengali": "কারিপাতা (Kari Pata)",
+      "gujarati": "મીઠો લીમડો (Mitho Limdo)",
+      "punjabi": "ਕੜੀ ਪੱਤਾ (Kadi Patta)",
+      "malayalam": "കറിവേപ്പില (Kariveppila)",
+      "odia": "ଭୃସଙ୍ଗ ପତ୍ର (Bhrusanga)",
+      "assamese": "নৰসিংহ পাত (Norosingho)",
+      "urdu": "کڑھی پتا (Kadi Patta)"
+    },
+    "climate": "Warm tropical to subtropical plains and coastal belts",
+    "soil": "Rich red sandy loam to medium black soil with proper drainage",
+    "preferredPh": "6.0 - 7.5",
+    "temperature": "12°C - 42°C",
+    "rainfall": "600 - 2000 mm",
+    "sowingInformation": "Seedlings planted at 1.5x1.5m spacing with FYM",
+    "harvestingInformation": "Prune leafy branchlets every 60-75 days to promote lush regrowth",
+    "growthDuration": "Perennial plantation (productive for 15-20 years)",
+    "nutrientRequirements": "FYM 10 kg and NPK 60:40:40 g per bush annually",
+    "symptoms": [
+      "Defoliation by Papilio caterpillars"
+    ],
+    "treatmentGuidance": [
+      "Spray NSKE 5% or neem oil 3% on leaf undersides"
+    ],
+    "regions": [
+      "Pan-India",
+      "South India",
+      "Western Ghats"
+    ],
+    "farmerTips": [
+      "Regular tip pruning prevents flowering and forces dense lateral leaf shoots, doubling commercial foliage yield."
+    ],
+    "iconType": "leaf"
+  }
+]

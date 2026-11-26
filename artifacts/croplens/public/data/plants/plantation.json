@@ -1,0 +1,1369 @@
+[
+  {
+    "id": "coconut",
+    "commonName": "Coconut",
+    "scientificName": "Cocos nucifera",
+    "family": "Arecaceae",
+    "genus": "Cocos",
+    "species": "nucifera",
+    "category": "Plantation / Beverage",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "नारियल (Nariyal)",
+      "kannada": "ತೆಂಗಿನಕಾಯಿ (Tengu / Thenginakai)",
+      "tamil": "தென்னை / தேங்காய் (Thennai / Thengai)",
+      "telugu": "కొబ్బరి (Kobbari)",
+      "marathi": "नारळ (Naral)",
+      "bengali": "নারকেল (Narkel)",
+      "gujarati": "નાળિયેર (Naliyer)",
+      "punjabi": "ਨਾਰੀਅਲ (Nariyal)",
+      "malayalam": "തേങ്ങ (Thenga)",
+      "odia": "ନଡିଆ (Nadia)"
+    },
+    "season": "Perennial palm yielding nuts every 30-45 days year-round",
+    "climate": "Warm tropical coastal climate with high humidity and abundant sunlight",
+    "soil": "Coastal alluvium, red sandy loam, laterite, or alluvial soil with high drainage",
+    "preferredPh": "5.2 - 8.0",
+    "temperature": "20°C - 34°C",
+    "waterRequirements": "High; 40-50 liters/palm/day through basin drip system",
+    "rainfall": "1000 - 2500 mm evenly distributed",
+    "sowingInformation": "Plant selected 9-12 month old seed-nut seedlings in 1x1x1m pits at 7.5x7.5m or 8x8m spacing in June-July",
+    "harvestingInformation": "Harvest 11-12 month fully mature nuts for copra/oil or 7-8 month tender green nuts for sweet water",
+    "growthDuration": "Tree lives 80-100 years; begins bearing nuts at year 4-6 (Dwarf/Hybrids) or year 6-8 (Tall varieties)",
+    "nutrientRequirements": "500g N, 320g P2O5, 1200g K2O + 1kg Magnesium Sulphate per adult palm per year applied in 2 splits",
+    "commonDiseases": [
+      {
+        "name": "Bud Rot (Phytophthora palmivora)",
+        "scientificPathogen": "Phytophthora palmivora",
+        "category": "fungal",
+        "symptoms": [
+          "Yellowing and wilting of the central spindle leaf",
+          "Heart rot and foul-smelling soft decay of the central growing palm bud",
+          "Spindle leaf pulls out effortlessly upon slight tug"
+        ],
+        "prevention": [
+          "Clean palm crown before monsoon and place perforated sachets of Mancozeb (5g) around bud"
+        ],
+        "treatmentGuidance": [
+          "Cut and remove affected tissues and apply Bordeaux paste (10%) or drench crown with Copper Oxychloride (0.3%)"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Root (Wilt) Disease",
+        "scientificPathogen": "Phytoplasma (transmitted by lace bug and planthopper)",
+        "category": "viral",
+        "symptoms": [
+          "Flaccidity and ribbing of leaflets resembling canoe shape",
+          "General chlorosis, marginal necrosis, and slow yield decline"
+        ],
+        "prevention": [
+          "Apply balanced potassium and magnesium, grow green manure crops in basin"
+        ],
+        "treatmentGuidance": [
+          "Integrated nutrient management + Root feeding with Oxytetracycline (3g in 100ml water) under expert guidance"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Rhinoceros Beetle (Oryctes rhinoceros)",
+      "Red Palm Weevil (Rhynchophorus ferrugineus)",
+      "Coconut Black Headed Caterpillar",
+      "Eriophyid Mite"
+    ],
+    "symptoms": [
+      "Geometric V-shaped cuts on fronds",
+      "Chewed fibrous wood pushing out from trunk holes with fermented smell",
+      "Warty triangular patches on nut surface"
+    ],
+    "prevention": [
+      "Hook out rhinoceros beetles with wire hooks from crown and fill leaf axils with sand + neem cake mixture",
+      "Install pheromone traps (Ferrolure+) for red palm weevil",
+      "Clean palm crown before monsoon and place perforated sachets of Mancozeb (5g) around bud",
+      "Apply balanced potassium and magnesium, grow green manure crops in basin"
+    ],
+    "treatmentGuidance": [
+      "Stem injection or root feeding with Azadirachtin 1% (10ml in 10ml water) for eriophyid mite"
+    ],
+    "uses": [
+      "Tender coconut water, fresh kernel, dry copra, and coconut oil",
+      "Coir fiber for geotextiles and ropes",
+      "Palm fronds for eco-thatching and wood for construction"
+    ],
+    "regions": [
+      "Kerala (God’s Own Country)",
+      "Tamil Nadu (Pollachi)",
+      "Karnataka (Tumkur, Mandya, Hassan)",
+      "Andhra Pradesh (Konaseema)",
+      "Goa",
+      "Maharashtra (Konkan)",
+      "Odisha"
+    ],
+    "searchKeywords": [
+      "coconut",
+      "nariyal",
+      "tengu",
+      "thengai",
+      "kobbari",
+      "thenga",
+      "cocos nucifera",
+      "copra",
+      "tender coconut",
+      "palm",
+      "plantation"
+    ],
+    "farmerTips": [
+      "Intercropping coconut gardens with cocoa, pepper, banana, and nutmeg (multi-tier cropping) increases net farm income by over 250%"
+    ],
+    "iconType": "tree",
+    "subCategory": "Plantation & Beverages",
+    "description": "Coconut (Cocos nucifera) is an important agricultural plant cultivated in India.",
+    "identificationFeatures": [],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Kerala (God’s Own Country)",
+      "Tamil Nadu (Pollachi)",
+      "Karnataka (Tumkur, Mandya, Hassan)",
+      "Andhra Pradesh (Konaseema)",
+      "Goa",
+      "Maharashtra (Konkan)",
+      "Odisha"
+    ],
+    "indianStates": [
+      "Kerala (God’s Own Country)",
+      "Tamil Nadu (Pollachi)",
+      "Karnataka (Tumkur, Mandya, Hassan)",
+      "Andhra Pradesh (Konaseema)",
+      "Goa",
+      "Maharashtra (Konkan)",
+      "Odisha"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "growthHabit": "Perennial Tree / Shrub",
+    "soilRequirements": "Coastal alluvium, red sandy loam, laterite, or alluvial soil with high drainage",
+    "temperatureRange": "20°C - 34°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Plant selected 9-12 month old seed-nut seedlings in 1x1x1m pits at 7.5x7.5m or 8x8m spacing in June-July",
+    "cultivationInformation": "Plant selected 9-12 month old seed-nut seedlings in 1x1x1m pits at 7.5x7.5m or 8x8m spacing in June-July. Harvest 11-12 month fully mature nuts for copra/oil or 7-8 month tender green nuts for sweet water. Growth cycle: Tree lives 80-100 years; begins bearing nuts at year 4-6 (Dwarf/Hybrids) or year 6-8 (Tall varieties). Fertilizer: 500g N, 320g P2O5, 1200g K2O + 1kg Magnesium Sulphate per adult palm per year applied in 2 splits.",
+    "diseaseSymptoms": [
+      "Yellowing and wilting of the central spindle leaf",
+      "Heart rot and foul-smelling soft decay of the central growing palm bud",
+      "Spindle leaf pulls out effortlessly upon slight tug",
+      "Flaccidity and ribbing of leaflets resembling canoe shape",
+      "General chlorosis, marginal necrosis, and slow yield decline"
+    ],
+    "treatment": [
+      "Stem injection or root feeding with Azadirachtin 1% (10ml in 10ml water) for eriophyid mite",
+      "Cut and remove affected tissues and apply Bordeaux paste (10%) or drench crown with Copper Oxychloride (0.3%)",
+      "Integrated nutrient management + Root feeding with Oxytetracycline (3g in 100ml water) under expert guidance"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Coconut",
+      "Cocos nucifera",
+      "coconut",
+      "nariyal",
+      "tengu",
+      "thengai",
+      "kobbari",
+      "thenga",
+      "cocos nucifera",
+      "copra",
+      "tender coconut",
+      "palm",
+      "plantation"
+    ],
+    "identificationKeywords": [
+      "coconut",
+      "nariyal",
+      "tengu",
+      "thengai",
+      "kobbari",
+      "thenga",
+      "cocos nucifera",
+      "copra",
+      "tender coconut",
+      "palm",
+      "plantation"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "hi": {
+        "commonName": "नारियल (Nariyal)",
+        "description": "नारियल (Nariyal) - वैज्ञानिक नाम: Cocos nucifera।"
+      },
+      "kn": {
+        "commonName": "ತೆಂಗಿನಕಾಯಿ (Tengu / Thenginakai)",
+        "description": "ತೆಂಗಿನಕಾಯಿ (Tengu / Thenginakai) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Cocos nucifera।"
+      },
+      "ta": {
+        "commonName": "தென்னை / தேங்காய் (Thennai / Thengai)",
+        "description": "தென்னை / தேங்காய் (Thennai / Thengai) - அறிவியல் பெயர்: Cocos nucifera."
+      },
+      "te": {
+        "commonName": "కొబ్బరి (Kobbari)",
+        "description": "కొబ్బరి (Kobbari) - శాస్త్రీయ నామం: Cocos nucifera."
+      },
+      "ml": {
+        "commonName": "തേങ്ങ (Thenga)",
+        "description": "തേങ്ങ (Thenga) - ശാസ്ത്രീയ നാമം: Cocos nucifera."
+      },
+      "mr": {
+        "commonName": "नारळ (Naral)",
+        "description": "नारळ (Naral) - शास्त्रीय नाव: Cocos nucifera।"
+      },
+      "gu": {
+        "commonName": "નાળિયેર (Naliyer)",
+        "description": "નાળિયેર (Naliyer) - વૈજ્ઞાનિક નામ: Cocos nucifera।"
+      },
+      "bn": {
+        "commonName": "নারকেল (Narkel)",
+        "description": "নারকেল (Narkel) - বৈজ্ঞানিক নাম: Cocos nucifera।"
+      },
+      "pa": {
+        "commonName": "ਨਾਰੀਅਲ (Nariyal)",
+        "description": "ਨਾਰੀਅਲ (Nariyal) - ਵਿਗਿਆਨਕ ਨਾਮ: Cocos nucifera।"
+      },
+      "as": {
+        "commonName": "Coconut",
+        "description": "Coconut - বৈজ্ঞানিক নাম: Cocos nucifera।"
+      },
+      "or": {
+        "commonName": "ନଡିଆ (Nadia)",
+        "description": "ନଡିଆ (Nadia) - ବୈଜ୍ଞାନିକ ନାମ: Cocos nucifera।"
+      },
+      "ur": {
+        "commonName": "Coconut",
+        "description": "Coconut - سائنسی نام: Cocos nucifera۔"
+      },
+      "ks": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "kok": {
+        "commonName": "नारळ (Naral)",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "ne": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "sa": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "mai": {
+        "commonName": "नारियल (Nariyal)",
+        "description": "नारियल (Nariyal) (Cocos nucifera)"
+      },
+      "mni": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "brx": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "doi": {
+        "commonName": "ਨਾਰੀਅਲ (Nariyal)",
+        "description": "Coconut (Cocos nucifera)"
+      },
+      "sat": {
+        "commonName": "Coconut",
+        "description": "Coconut (Cocos nucifera)"
+      }
+    }
+  },
+  {
+    "id": "arecanut",
+    "commonName": "Areca Nut / Betel Nut / Supari",
+    "scientificName": "Areca catechu",
+    "family": "Arecaceae",
+    "genus": "Areca",
+    "species": "catechu",
+    "category": "Plantation / Beverage",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "सुपारी (Supari)",
+      "kannada": "ಅಡಿಕೆ (Adike)",
+      "tamil": "பாக்கு (Paakku)",
+      "telugu": "పోక చెక్క (Poka Chekka)",
+      "marathi": "सुपारी (Supari)",
+      "bengali": "সুপারি (Shupari)",
+      "gujarati": "સોપારી (Sopari)",
+      "punjabi": "ਸੁਪਾਰੀ (Supari)",
+      "malayalam": "അടയ്ക്ക (Adakka)",
+      "odia": "ଗୁଆ (Gua)"
+    },
+    "leafCharacteristics": "Gracefully arching, pinnately compound fronds (1.5 - 2 m long) with numerous crowded linear-lanceolate leaflets; clustered in a compact crown at the trunk apex.",
+    "stemCharacteristics": "Slender, smooth, perfectly erect columnar green trunk (12-15 cm diameter) ringed with prominent grey leaf scars; reaches 15 - 25 m height.",
+    "flowerCharacteristics": "Branched spadix inflorescence enclosed in a smooth double spathe in leaf axils; male flowers numerous and fragrant at branchlet tips; female flowers larger at base.",
+    "fruitSeedCharacteristics": "Ovoid to globose fibrous drupe (4-6 cm long); green ripening to bright orange or red; containing a single hard, spherical or conical seed (endosperm) marbled with reddish-brown veins; contains arecoline alkaloid.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Very slender green ringed trunk, compact upright crown of fronds, hanging bunches of bright orange-red egg-sized fibrous nuts.",
+    "confusablePlants": [
+      {
+        "name": "Coconut Palm (Cocos nucifera)",
+        "distinction": "Coconut has a much thicker trunk (30-40cm), massive 4-6m drooping fronds, and produces giant fibrous coconuts (1-2kg), unlike tiny arecanuts."
+      },
+      {
+        "name": "Foxtail Palm (Wodyetia bifurcata)",
+        "distinction": "Foxtail palm has bushy plumose fronds resembling a bottle-brush and is grown purely as an ornamental garden palm."
+      }
+    ],
+    "season": "Perennial; flowering throughout year, major fruit harvesting from October to February",
+    "climate": "Warm, humid tropical coastal and Western Ghats foothill climate; sensitive to drought and dry winds",
+    "soil": "Deep, well-drained gravelly laterite, red loams, and alluvial soils with good moisture retention",
+    "preferredPh": "5.5 - 6.5",
+    "temperature": "22°C - 32°C",
+    "waterRequirements": "High (1500 - 2000 mm); requires regular irrigation during dry summer months (drip or basin)",
+    "rainfall": "1500 - 3000 mm",
+    "sowingInformation": "Transplant selected 12-18 month old nursery seedlings at 2.7m x 2.7m spacing in 90cm3 pits; intercrop with Banana and Pepper",
+    "harvestingInformation": "Harvest tender green nuts for boiled/cured 'chali' or ripe orange nuts for ripe supari; skilled climbers scale palm trunks",
+    "growthDuration": "Perennial (productive life 35-50 years; commercial yield begins at 5-6 years)",
+    "nutrientRequirements": "Per palm/year: N: 100 g, P2O5: 40 g, K2O: 140 g, Green leaf manure: 12 kg",
+    "commonDiseases": [
+      {
+        "name": "Koleroga / Mahali / Fruit Rot",
+        "scientificPathogen": "Phytophthora meadii",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked dark lesions on developing nuts followed by dark rot and massive premature nut dropping",
+          "White felty fungal growth on fallen nuts"
+        ],
+        "prevention": [
+          "Tie polythene covers over bunches (kotte) before heavy monsoon rains; drain excess water"
+        ],
+        "treatmentGuidance": [
+          "Prophylactic spray with 1% Bordeaux mixture on bunches just before South-West monsoon and a second spray 40 days later"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Yellow Leaf Disease (YLD)",
+        "scientificPathogen": "Phytoplasma",
+        "category": "bacterial",
+        "symptoms": [
+          "Yellowing of inner whorl leaflets starting from tips, root necrosis, dark brown kernels, and gradual yield decline"
+        ],
+        "prevention": [
+          "Provide balanced nutrition, organic manuring, and good drainage"
+        ],
+        "treatmentGuidance": [
+          "Application of micronutrients (Zn, B) and regular organic mulch to maintain tree vigor"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Spindle Bug (Carvalhoia arecae)",
+      "White Mite / Red Mite",
+      "Root Grub (Leucopholis burmeisteri)"
+    ],
+    "symptoms": [
+      "Feeding marks and black necrosis on emerging tender spindle leaf; yellowing leaves"
+    ],
+    "prevention": [
+      "Apply phorate or chlorpyrifos around root zone for root grubs",
+      "Tie polythene covers over bunches (kotte) before heavy monsoon rains; drain excess water",
+      "Provide balanced nutrition, organic manuring, and good drainage"
+    ],
+    "treatmentGuidance": [
+      "Foliar spray with Dimethoate 30% EC @ 1.7 ml/L or Thiamethoxam @ 0.3 g/L into the spindle whorl"
+    ],
+    "uses": [
+      "Masticatory betel quid (paan), boiled processed supari, traditional ceremonies, tannin dye extraction",
+      "Areca leaf sheaths molded into eco-friendly biodegradable plates, bowls, and cutlery"
+    ],
+    "regions": [
+      "Karnataka (Shimoga, Uttara Kannada, Dakshina Kannada, Chikmagalur lead India)",
+      "Kerala",
+      "Assam",
+      "West Bengal",
+      "Meghalaya",
+      "Tamil Nadu"
+    ],
+    "searchKeywords": [
+      "arecanut",
+      "betel nut",
+      "supari",
+      "adike",
+      "paakku",
+      "adakka",
+      "areca catechu",
+      "plantation"
+    ],
+    "farmerTips": [
+      "Covering the developing nut bunches with polythene sheets (Kotte tying) before the arrival of the South-West monsoon completely prevents devastating Koleroga fruit rot without chemical sprays."
+    ],
+    "iconType": "tree",
+    "subCategory": "Plantation & Beverages",
+    "description": "Very slender green ringed trunk, compact upright crown of fronds, hanging bunches of bright orange-red egg-sized fibrous nuts.",
+    "identificationFeatures": [
+      "Foliage: Gracefully arching, pinnately compound fronds (1.5 - 2 m long) with numerous crowded linear-lanceolate leaflets; clustered in a compact crown at the trunk apex.",
+      "Stem/Shoot: Slender, smooth, perfectly erect columnar green trunk (12-15 cm diameter) ringed with prominent grey leaf scars; reaches 15 - 25 m height.",
+      "Floral: Branched spadix inflorescence enclosed in a smooth double spathe in leaf axils; male flowers numerous and fragrant at branchlet tips; female flowers larger at base.",
+      "Fruit/Seed: Ovoid to globose fibrous drupe (4-6 cm long); green ripening to bright orange or red; containing a single hard, spherical or conical seed (endosperm) marbled with reddish-brown veins; contains arecoline alkaloid.",
+      "Diagnostic: Very slender green ringed trunk, compact upright crown of fronds, hanging bunches of bright orange-red egg-sized fibrous nuts."
+    ],
+    "nativeOrIntroduced": "native",
+    "nativeRegions": [
+      "Karnataka (Shimoga, Uttara Kannada, Dakshina Kannada, Chikmagalur lead India)",
+      "Kerala",
+      "Assam",
+      "West Bengal",
+      "Meghalaya",
+      "Tamil Nadu"
+    ],
+    "indianStates": [
+      "Karnataka (Shimoga, Uttara Kannada, Dakshina Kannada, Chikmagalur lead India)",
+      "Kerala",
+      "Assam",
+      "West Bengal",
+      "Meghalaya",
+      "Tamil Nadu"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, well-drained gravelly laterite, red loams, and alluvial soils with good moisture retention",
+    "temperatureRange": "22°C - 32°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant selected 12-18 month old nursery seedlings at 2.7m x 2.7m spacing in 90cm3 pits; intercrop with Banana and Pepper",
+    "cultivationInformation": "Transplant selected 12-18 month old nursery seedlings at 2.7m x 2.7m spacing in 90cm3 pits; intercrop with Banana and Pepper. Harvest tender green nuts for boiled/cured 'chali' or ripe orange nuts for ripe supari; skilled climbers scale palm trunks. Growth cycle: Perennial (productive life 35-50 years; commercial yield begins at 5-6 years). Fertilizer: Per palm/year: N: 100 g, P2O5: 40 g, K2O: 140 g, Green leaf manure: 12 kg.",
+    "diseaseSymptoms": [
+      "Water-soaked dark lesions on developing nuts followed by dark rot and massive premature nut dropping",
+      "White felty fungal growth on fallen nuts",
+      "Yellowing of inner whorl leaflets starting from tips, root necrosis, dark brown kernels, and gradual yield decline"
+    ],
+    "treatment": [
+      "Foliar spray with Dimethoate 30% EC @ 1.7 ml/L or Thiamethoxam @ 0.3 g/L into the spindle whorl",
+      "Prophylactic spray with 1% Bordeaux mixture on bunches just before South-West monsoon and a second spray 40 days later",
+      "Application of micronutrients (Zn, B) and regular organic mulch to maintain tree vigor"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Areca Nut / Betel Nut / Supari",
+      "Areca catechu",
+      "arecanut",
+      "betel nut",
+      "supari",
+      "adike",
+      "paakku",
+      "adakka",
+      "areca catechu",
+      "plantation"
+    ],
+    "identificationKeywords": [
+      "arecanut",
+      "betel nut",
+      "supari",
+      "adike",
+      "paakku",
+      "adakka",
+      "areca catechu",
+      "plantation"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Gracefully arching, pinnately compound fronds (1.5 - 2 m long) with numerous crowded linear-lanceolate leaflets; clustered in a compact crown at the trunk apex."
+      },
+      "hi": {
+        "commonName": "सुपारी (Supari)",
+        "description": "सुपारी (Supari) - वैज्ञानिक नाम: Areca catechu।"
+      },
+      "kn": {
+        "commonName": "ಅಡಿಕೆ (Adike)",
+        "description": "ಅಡಿಕೆ (Adike) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Areca catechu।"
+      },
+      "ta": {
+        "commonName": "பாக்கு (Paakku)",
+        "description": "பாக்கு (Paakku) - அறிவியல் பெயர்: Areca catechu."
+      },
+      "te": {
+        "commonName": "పోక చెక్క (Poka Chekka)",
+        "description": "పోక చెక్క (Poka Chekka) - శాస్త్రీయ నామం: Areca catechu."
+      },
+      "ml": {
+        "commonName": "അടയ്ക്ക (Adakka)",
+        "description": "അടയ്ക്ക (Adakka) - ശാസ്ത്രീയ നാമം: Areca catechu."
+      },
+      "mr": {
+        "commonName": "सुपारी (Supari)",
+        "description": "सुपारी (Supari) - शास्त्रीय नाव: Areca catechu।"
+      },
+      "gu": {
+        "commonName": "સોપારી (Sopari)",
+        "description": "સોપારી (Sopari) - વૈજ્ઞાનિક નામ: Areca catechu।"
+      },
+      "bn": {
+        "commonName": "সুপারি (Shupari)",
+        "description": "সুপারি (Shupari) - বৈজ্ঞানিক নাম: Areca catechu।"
+      },
+      "pa": {
+        "commonName": "ਸੁਪਾਰੀ (Supari)",
+        "description": "ਸੁਪਾਰੀ (Supari) - ਵਿਗਿਆਨਕ ਨਾਮ: Areca catechu।"
+      },
+      "as": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari - বৈজ্ঞানিক নাম: Areca catechu।"
+      },
+      "or": {
+        "commonName": "ଗୁଆ (Gua)",
+        "description": "ଗୁଆ (Gua) - ବୈଜ୍ଞାନିକ ନାମ: Areca catechu।"
+      },
+      "ur": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari - سائنسی نام: Areca catechu۔"
+      },
+      "ks": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "kok": {
+        "commonName": "सुपारी (Supari)",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "ne": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "sa": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "mai": {
+        "commonName": "सुपारी (Supari)",
+        "description": "सुपारी (Supari) (Areca catechu)"
+      },
+      "mni": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "brx": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "doi": {
+        "commonName": "ਸੁਪਾਰੀ (Supari)",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      },
+      "sat": {
+        "commonName": "Areca Nut / Betel Nut / Supari",
+        "description": "Areca Nut / Betel Nut / Supari (Areca catechu)"
+      }
+    }
+  },
+  {
+    "id": "tea",
+    "commonName": "Tea / Chai",
+    "scientificName": "Camellia sinensis",
+    "family": "Theaceae",
+    "genus": "Camellia",
+    "species": "sinensis",
+    "category": "Plantation / Beverage",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "चाय (Chai)",
+      "kannada": "ಚಹಾ (Chaha)",
+      "tamil": "தேயிலை (Theeyilai)",
+      "telugu": "తేయాకు (Theyaaku)",
+      "marathi": "चहा (Chaha)",
+      "bengali": "চা (Cha)",
+      "gujarati": "ચા (Cha)",
+      "punjabi": "ਚਾਹ (Chah)",
+      "malayalam": "തേയില (Theyila)",
+      "odia": "ଚା' (Cha)"
+    },
+    "leafCharacteristics": "Alternate, elliptic to lanceolate, leathery, dark glossy green leaves (5-15 cm) with serrated margins, acute tip, and short petiole; young emerging tender leaves covered in silky white downy hairs (pubescence); rich in caffeine and catechins.",
+    "stemCharacteristics": "Heavily branched evergreen woody shrub maintained as a flat-topped plucking table/bush at 1 - 1.2 m height through periodic pruning; grows up to 10-15 m if left unpruned.",
+    "flowerCharacteristics": "Solitary or 2-4 clustered white or cream-colored flowers (2.5-4 cm across) in leaf axils; 7-8 rounded petals with numerous bright yellow stamens; fragrant.",
+    "fruitSeedCharacteristics": "Thick, woody, 3-lobed capsule splitting to reveal 1-3 hard, globose, brown seeds.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Flat-topped evergreen manicured bushes covering mountain slopes, serrated glossy leaves, plucking standard of 'two leaves and a bud', white Camellia flowers.",
+    "confusablePlants": [
+      {
+        "name": "Camellia sasanqua / japonica (Ornamental Camellia)",
+        "distinction": "Ornamental Camellia varieties have large showy red/pink flowers and thicker non-edible leathery leaves."
+      }
+    ],
+    "season": "Perennial; continuous plucking from March to December (Assam/Darjeeling flushes: First flush in spring, Second flush in summer, Autumn flush); year-round in South India",
+    "climate": "Warm, humid subtropical or tropical montane climate; high humidity, mist, and well-distributed heavy rainfall; sensitive to frost and drought",
+    "soil": "Deep, well-drained, porous, friable, acidic loam or forest soils with high organic humus; strictly requires acidic pH (cannot grow in alkaline or lime soils)",
+    "preferredPh": "4.5 - 5.5 (strictly acidic)",
+    "temperature": "18°C - 30°C",
+    "waterRequirements": "Very High (1500 - 2500 mm); well distributed; requires sprinkler irrigation in dry winter months",
+    "rainfall": "1800 - 3500 mm",
+    "sowingInformation": "Propagation through single-node cuttings of high-yielding clones (TV-1, B/5/63); plant at 105cm x 75cm or 120cm x 75cm spacing with shade trees (Albizia lebbeck)",
+    "harvestingInformation": "Fine plucking of 'two leaves and a bud' at 7-10 day intervals; plucked leaves rushed to tea factories for withering, rolling, fermenting (black tea), and drying (CTC or Orthodox)",
+    "growthDuration": "Perennial (productive life 50-80+ years; first commercial plucking at 4th-5th year)",
+    "nutrientRequirements": "Per hectare/year: N: 120-150 kg, P2O5: 30-40 kg, K2O: 90-120 kg, Zinc sulfate foliar spray",
+    "commonDiseases": [
+      {
+        "name": "Blister Blight",
+        "scientificPathogen": "Exobasidium vexans",
+        "category": "fungal",
+        "symptoms": [
+          "Translucent yellowish circular spots on young tender leaves turning into white blister-like depressions above and velvety white blisters below; leaves curl and wither"
+        ],
+        "prevention": [
+          "Prune shade tree canopy to allow sunlight penetration in monsoon"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L + Propiconazole @ 0.5ml/L at 7-10 day intervals during monsoon"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Black Rot",
+        "scientificPathogen": "Corticium theae / Corticium invisum",
+        "category": "fungal",
+        "symptoms": [
+          "Small dark brown water-soaked spots coalescing into dark black rotting leaves that remain dangling from branches attached by fungal cords"
+        ],
+        "prevention": [
+          "Improve air circulation and drainage"
+        ],
+        "treatmentGuidance": [
+          "Spray Copper Oxychloride @ 2.5g/L or Carbendazim @ 1g/L"
+        ],
+        "severity": "moderate"
+      }
+    ],
+    "commonPests": [
+      "Tea Mosquito Bug (Helopeltis theivora)",
+      "Red Spider Mite (Oligonychus coffeae)",
+      "Thrips"
+    ],
+    "symptoms": [
+      "Circular water-soaked necrotic brown feeding punctures on tender flush leaves causing curled crinkled leaves; bronze-tinted leaves covered in fine spider mite webbing"
+    ],
+    "prevention": [
+      "Maintain weed-free plucking tables; regular shade lopping",
+      "Prune shade tree canopy to allow sunlight penetration in monsoon",
+      "Improve air circulation and drainage"
+    ],
+    "treatmentGuidance": [
+      "Spray Bifenthrin 8% SC @ 1ml/L or Thiamethoxam 25% WG @ 0.2g/L or Hexythiazox @ 1ml/L for mites"
+    ],
+    "uses": [
+      "World's most consumed beverage after water: CTC black tea, Darjeeling Orthodox black tea, green tea, white tea",
+      "Rich in epigallocatechin gallate (EGCG) polyphenols and theanine amino acid"
+    ],
+    "regions": [
+      "Assam (Brahmaputra valley leads world production)",
+      "West Bengal (Darjeeling, Dooars, Terai)",
+      "Tamil Nadu (Nilgiris)",
+      "Kerala (Munnar)",
+      "Karnataka",
+      "Himachal Pradesh (Kangra)"
+    ],
+    "searchKeywords": [
+      "tea",
+      "chai",
+      "theeyilai",
+      "theyaaku",
+      "chaha",
+      "camellia sinensis",
+      "plantation"
+    ],
+    "farmerTips": [
+      "Strictly harvest only 'two tender leaves and an apical bud'; plucking coarse third or fourth leaves degrades tea quality from export orthodox grade down to low-value dust grade."
+    ],
+    "iconType": "leaf",
+    "subCategory": "Plantation & Beverages",
+    "description": "Flat-topped evergreen manicured bushes covering mountain slopes, serrated glossy leaves, plucking standard of 'two leaves and a bud', white Camellia flowers.",
+    "identificationFeatures": [
+      "Foliage: Alternate, elliptic to lanceolate, leathery, dark glossy green leaves (5-15 cm) with serrated margins, acute tip, and short petiole; young emerging tender leaves covered in silky white downy hairs (pubescence); rich in caffeine and catechins.",
+      "Stem/Shoot: Heavily branched evergreen woody shrub maintained as a flat-topped plucking table/bush at 1 - 1.2 m height through periodic pruning; grows up to 10-15 m if left unpruned.",
+      "Floral: Solitary or 2-4 clustered white or cream-colored flowers (2.5-4 cm across) in leaf axils; 7-8 rounded petals with numerous bright yellow stamens; fragrant.",
+      "Fruit/Seed: Thick, woody, 3-lobed capsule splitting to reveal 1-3 hard, globose, brown seeds.",
+      "Diagnostic: Flat-topped evergreen manicured bushes covering mountain slopes, serrated glossy leaves, plucking standard of 'two leaves and a bud', white Camellia flowers."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Assam (Brahmaputra valley leads world production)",
+      "West Bengal (Darjeeling, Dooars, Terai)",
+      "Tamil Nadu (Nilgiris)",
+      "Kerala (Munnar)",
+      "Karnataka",
+      "Himachal Pradesh (Kangra)"
+    ],
+    "indianStates": [
+      "Assam (Brahmaputra valley leads world production)",
+      "West Bengal (Darjeeling, Dooars, Terai)",
+      "Tamil Nadu (Nilgiris)",
+      "Kerala (Munnar)",
+      "Karnataka",
+      "Himachal Pradesh (Kangra)"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, well-drained, porous, friable, acidic loam or forest soils with high organic humus; strictly requires acidic pH (cannot grow in alkaline or lime soils)",
+    "temperatureRange": "18°C - 30°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Propagation through single-node cuttings of high-yielding clones (TV-1, B/5/63); plant at 105cm x 75cm or 120cm x 75cm spacing with shade trees (Albizia lebbeck)",
+    "cultivationInformation": "Propagation through single-node cuttings of high-yielding clones (TV-1, B/5/63); plant at 105cm x 75cm or 120cm x 75cm spacing with shade trees (Albizia lebbeck). Fine plucking of 'two leaves and a bud' at 7-10 day intervals; plucked leaves rushed to tea factories for withering, rolling, fermenting (black tea), and drying (CTC or Orthodox). Growth cycle: Perennial (productive life 50-80+ years; first commercial plucking at 4th-5th year). Fertilizer: Per hectare/year: N: 120-150 kg, P2O5: 30-40 kg, K2O: 90-120 kg, Zinc sulfate foliar spray.",
+    "diseaseSymptoms": [
+      "Translucent yellowish circular spots on young tender leaves turning into white blister-like depressions above and velvety white blisters below; leaves curl and wither",
+      "Small dark brown water-soaked spots coalescing into dark black rotting leaves that remain dangling from branches attached by fungal cords"
+    ],
+    "treatment": [
+      "Spray Bifenthrin 8% SC @ 1ml/L or Thiamethoxam 25% WG @ 0.2g/L or Hexythiazox @ 1ml/L for mites",
+      "Foliar spray with Copper Oxychloride 50% WP @ 2.5g/L + Propiconazole @ 0.5ml/L at 7-10 day intervals during monsoon",
+      "Spray Copper Oxychloride @ 2.5g/L or Carbendazim @ 1g/L"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Tea / Chai",
+      "Camellia sinensis",
+      "tea",
+      "chai",
+      "theeyilai",
+      "theyaaku",
+      "chaha",
+      "camellia sinensis",
+      "plantation"
+    ],
+    "identificationKeywords": [
+      "tea",
+      "chai",
+      "theeyilai",
+      "theyaaku",
+      "chaha",
+      "camellia sinensis",
+      "plantation"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Tea / Chai",
+        "description": "Alternate, elliptic to lanceolate, leathery, dark glossy green leaves (5-15 cm) with serrated margins, acute tip, and short petiole; young emerging tender leaves covered in silky white downy hairs (pubescence); rich in caffeine and catechins."
+      },
+      "hi": {
+        "commonName": "चाय (Chai)",
+        "description": "चाय (Chai) - वैज्ञानिक नाम: Camellia sinensis।"
+      },
+      "kn": {
+        "commonName": "ಚಹಾ (Chaha)",
+        "description": "ಚಹಾ (Chaha) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Camellia sinensis।"
+      },
+      "ta": {
+        "commonName": "தேயிலை (Theeyilai)",
+        "description": "தேயிலை (Theeyilai) - அறிவியல் பெயர்: Camellia sinensis."
+      },
+      "te": {
+        "commonName": "తేయాకు (Theyaaku)",
+        "description": "తేయాకు (Theyaaku) - శాస్త్రీయ నామం: Camellia sinensis."
+      },
+      "ml": {
+        "commonName": "തേയില (Theyila)",
+        "description": "തേയില (Theyila) - ശാസ്ത്രീയ നാമം: Camellia sinensis."
+      },
+      "mr": {
+        "commonName": "चहा (Chaha)",
+        "description": "चहा (Chaha) - शास्त्रीय नाव: Camellia sinensis।"
+      },
+      "gu": {
+        "commonName": "ચા (Cha)",
+        "description": "ચા (Cha) - વૈજ્ઞાનિક નામ: Camellia sinensis।"
+      },
+      "bn": {
+        "commonName": "চা (Cha)",
+        "description": "চা (Cha) - বৈজ্ঞানিক নাম: Camellia sinensis।"
+      },
+      "pa": {
+        "commonName": "ਚਾਹ (Chah)",
+        "description": "ਚਾਹ (Chah) - ਵਿਗਿਆਨਕ ਨਾਮ: Camellia sinensis।"
+      },
+      "as": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai - বৈজ্ঞানিক নাম: Camellia sinensis।"
+      },
+      "or": {
+        "commonName": "ଚା' (Cha)",
+        "description": "ଚା' (Cha) - ବୈଜ୍ଞାନିକ ନାମ: Camellia sinensis।"
+      },
+      "ur": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai - سائنسی نام: Camellia sinensis۔"
+      },
+      "ks": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "kok": {
+        "commonName": "चहा (Chaha)",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "ne": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "sa": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "mai": {
+        "commonName": "चाय (Chai)",
+        "description": "चाय (Chai) (Camellia sinensis)"
+      },
+      "mni": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "brx": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "doi": {
+        "commonName": "ਚਾਹ (Chah)",
+        "description": "Tea / Chai (Camellia sinensis)"
+      },
+      "sat": {
+        "commonName": "Tea / Chai",
+        "description": "Tea / Chai (Camellia sinensis)"
+      }
+    }
+  },
+  {
+    "id": "coffee",
+    "commonName": "Coffee / Arabica & Robusta",
+    "scientificName": "Coffea arabica / Coffea canephora",
+    "family": "Rubiaceae",
+    "genus": "Coffea",
+    "species": "arabica",
+    "category": "Plantation / Beverage",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "कॉफ़ी (Coffee)",
+      "kannada": "ಕಾಫಿ (Coffee)",
+      "tamil": "காபி (Kapi)",
+      "telugu": "కాఫీ (Coffee)",
+      "marathi": "कॉफी (Coffee)",
+      "bengali": "কফি (Kofi)",
+      "gujarati": "કોફી (Coffee)",
+      "punjabi": "ਕੌਫੀ (Coffee)",
+      "malayalam": "കാപ്പി (Kaappi)",
+      "odia": "କଫି (Kophi)"
+    },
+    "leafCharacteristics": "Opposite, simple, shiny, dark green, elliptic to oblong leaves (10-20 cm) with undulating wavy margins, acute tip, and prominent veins; thick waxy cuticle.",
+    "stemCharacteristics": "Woody evergreen shrub or small tree trained to a single stem with dimorphic branching: vertical orthotropic main stem and horizontal plagiotropic fruiting branches; topped at 1.5 m (Arabica) or 2.5 m (Robusta).",
+    "flowerCharacteristics": "Dense axillary clusters of pristine snow-white, star-shaped, 5-lobed flowers; intense, intoxicating jasmine-like sweet fragrance; bloom synchronised by first blossom showers.",
+    "fruitSeedCharacteristics": "Fleshy, globose berry ('coffee cherry'); green turning yellow and finally deep glossy crimson red; contains sweet mucilaginous pulp enclosing two flat-sided seeds ('coffee beans') covered in papery parchment (endocarp) and silver skin; caffeine alkaloid.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Glossy wavy-margined leaves on horizontal branches, clusters of fragrant white star flowers turning into glossy crimson red cherries, two beans per cherry.",
+    "confusablePlants": [
+      {
+        "name": "Wild Coffee / Psychotria",
+        "distinction": "Psychotria produces smaller non-fragrant flowers and soft non-caffeinated berries lacking the characteristic parchment-covered coffee seeds."
+      }
+    ],
+    "season": "Perennial; blossom in March-April after backing showers; harvesting from November to January (Arabica) and January to March (Robusta)",
+    "climate": "Cool, humid tropical montane climate (Arabica at 1000-1500 m; Robusta at 500-1000 m); requires canopy shade (silver oak, jungle trees) and blossom showers (25-40 mm in March)",
+    "soil": "Deep, fertile, well-drained, friable volcanic or forest loams rich in organic humus",
+    "preferredPh": "6.0 - 6.5",
+    "temperature": "15°C - 25°C (Arabica), 20°C - 30°C (Robusta)",
+    "waterRequirements": "High (1500 - 2500 mm); blossom and backing showers in March-April are critical for fruit set",
+    "rainfall": "1500 - 3000 mm",
+    "sowingInformation": "Transplant 12-month nursery seedlings at 2m x 2m (Arabica) or 3m x 3m (Robusta) in 60cm3 pits under mixed shade trees",
+    "harvestingInformation": "Selective hand-picking of ripe red cherries in 3-4 rounds; processed via wet method (washed parchment coffee) or dry method (cherry/monsooned coffee)",
+    "growthDuration": "Perennial (productive life 40-50+ years; first crop at 3rd-4th year)",
+    "nutrientRequirements": "Per hectare/year: N: 120-140 kg, P2O5: 90 kg, K2O: 120-140 kg",
+    "commonDiseases": [
+      {
+        "name": "Coffee Leaf Rust (CLR)",
+        "scientificPathogen": "Hemileia vastatrix",
+        "category": "fungal",
+        "symptoms": [
+          "Orange-yellow powdery spots on lower leaf surface corresponding to pale chlorotic patches above; severe defoliation and die-back"
+        ],
+        "prevention": [
+          "Grow rust-resistant cultivars (Selection 5B, Selection 9, Chandragiri)",
+          "Provide two-tier balanced canopy shade"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with 0.5% Bordeaux mixture before monsoon (May) and post-monsoon (October) or Hexaconazole 5% EC @ 1ml/L"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Black Rot / Koleroga",
+        "scientificPathogen": "Corticium koleroga",
+        "category": "fungal",
+        "symptoms": [
+          "Blackening and rotting of leaves and developing cherries which remain suspended by white fungal mycelial threads"
+        ],
+        "prevention": [
+          "Thin out dense canopy shade before monsoon"
+        ],
+        "treatmentGuidance": [
+          "Prophylactic spray of 1% Bordeaux mixture on berries and leaves"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Coffee White Stem Borer (Xylotrechus quadripes - Arabica's worst pest)",
+      "Coffee Berry Borer (Hypothenemus hampei)"
+    ],
+    "symptoms": [
+      "Ridges and swollen rings on trunk caused by stem borer tunneling, leading to wilting tree; pin-hole bore hole on coffee cherry crown"
+    ],
+    "prevention": [
+      "Bark tracing and scrubbing of trunk in October and March; install berry borer trap with ethanol/methanol lures",
+      "Grow rust-resistant cultivars (Selection 5B, Selection 9, Chandragiri)",
+      "Provide two-tier balanced canopy shade",
+      "Thin out dense canopy shade before monsoon"
+    ],
+    "treatmentGuidance": [
+      "Swabbing trunk with 10% lime wash or Chlorpyrifos 20% EC @ 3ml/L during borer flight period"
+    ],
+    "uses": [
+      "World's favorite morning brew (Filter coffee, Espresso, Cappuccino, Monsooned Malabar Arabica)",
+      "Rich source of chlorogenic acid antioxidants and invigorating caffeine"
+    ],
+    "regions": [
+      "Karnataka (Kodagu, Chikmagalur, Hassan produce over 70% of India's coffee)",
+      "Kerala (Wayanad)",
+      "Tamil Nadu (Nilgiris, Yercaud)",
+      "Andhra Pradesh (Araku Valley)",
+      "Odisha (Koraput)"
+    ],
+    "searchKeywords": [
+      "coffee",
+      "kapi",
+      "kaappi",
+      "coffea arabica",
+      "coffea canephora",
+      "plantation"
+    ],
+    "farmerTips": [
+      "Tracing and scrubbing the bark of Arabica trunks with a burlap coir bag twice a year destroys stem borer egg cracks without needing harmful synthetic chemical insecticides."
+    ],
+    "iconType": "tree",
+    "subCategory": "Plantation & Beverages",
+    "description": "Glossy wavy-margined leaves on horizontal branches, clusters of fragrant white star flowers turning into glossy crimson red cherries, two beans per cherry.",
+    "identificationFeatures": [
+      "Foliage: Opposite, simple, shiny, dark green, elliptic to oblong leaves (10-20 cm) with undulating wavy margins, acute tip, and prominent veins; thick waxy cuticle.",
+      "Stem/Shoot: Woody evergreen shrub or small tree trained to a single stem with dimorphic branching: vertical orthotropic main stem and horizontal plagiotropic fruiting branches; topped at 1.5 m (Arabica) or 2.5 m (Robusta).",
+      "Floral: Dense axillary clusters of pristine snow-white, star-shaped, 5-lobed flowers; intense, intoxicating jasmine-like sweet fragrance; bloom synchronised by first blossom showers.",
+      "Fruit/Seed: Fleshy, globose berry ('coffee cherry'); green turning yellow and finally deep glossy crimson red; contains sweet mucilaginous pulp enclosing two flat-sided seeds ('coffee beans') covered in papery parchment (endocarp) and silver skin; caffeine alkaloid.",
+      "Diagnostic: Glossy wavy-margined leaves on horizontal branches, clusters of fragrant white star flowers turning into glossy crimson red cherries, two beans per cherry."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Karnataka (Kodagu, Chikmagalur, Hassan produce over 70% of India's coffee)",
+      "Kerala (Wayanad)",
+      "Tamil Nadu (Nilgiris, Yercaud)",
+      "Andhra Pradesh (Araku Valley)",
+      "Odisha (Koraput)"
+    ],
+    "indianStates": [
+      "Karnataka (Kodagu, Chikmagalur, Hassan produce over 70% of India's coffee)",
+      "Kerala (Wayanad)",
+      "Tamil Nadu (Nilgiris, Yercaud)",
+      "Andhra Pradesh (Araku Valley)",
+      "Odisha (Koraput)"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, fertile, well-drained, friable volcanic or forest loams rich in organic humus",
+    "temperatureRange": "15°C - 25°C (Arabica), 20°C - 30°C (Robusta)",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Transplant 12-month nursery seedlings at 2m x 2m (Arabica) or 3m x 3m (Robusta) in 60cm3 pits under mixed shade trees",
+    "cultivationInformation": "Transplant 12-month nursery seedlings at 2m x 2m (Arabica) or 3m x 3m (Robusta) in 60cm3 pits under mixed shade trees. Selective hand-picking of ripe red cherries in 3-4 rounds; processed via wet method (washed parchment coffee) or dry method (cherry/monsooned coffee). Growth cycle: Perennial (productive life 40-50+ years; first crop at 3rd-4th year). Fertilizer: Per hectare/year: N: 120-140 kg, P2O5: 90 kg, K2O: 120-140 kg.",
+    "diseaseSymptoms": [
+      "Orange-yellow powdery spots on lower leaf surface corresponding to pale chlorotic patches above; severe defoliation and die-back",
+      "Blackening and rotting of leaves and developing cherries which remain suspended by white fungal mycelial threads"
+    ],
+    "treatment": [
+      "Swabbing trunk with 10% lime wash or Chlorpyrifos 20% EC @ 3ml/L during borer flight period",
+      "Foliar spray with 0.5% Bordeaux mixture before monsoon (May) and post-monsoon (October) or Hexaconazole 5% EC @ 1ml/L",
+      "Prophylactic spray of 1% Bordeaux mixture on berries and leaves"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Coffee / Arabica & Robusta",
+      "Coffea arabica / Coffea canephora",
+      "coffee",
+      "kapi",
+      "kaappi",
+      "coffea arabica",
+      "coffea canephora",
+      "plantation"
+    ],
+    "identificationKeywords": [
+      "coffee",
+      "kapi",
+      "kaappi",
+      "coffea arabica",
+      "coffea canephora",
+      "plantation"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Opposite, simple, shiny, dark green, elliptic to oblong leaves (10-20 cm) with undulating wavy margins, acute tip, and prominent veins; thick waxy cuticle."
+      },
+      "hi": {
+        "commonName": "कॉफ़ी (Coffee)",
+        "description": "कॉफ़ी (Coffee) - वैज्ञानिक नाम: Coffea arabica / Coffea canephora।"
+      },
+      "kn": {
+        "commonName": "ಕಾಫಿ (Coffee)",
+        "description": "ಕಾಫಿ (Coffee) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Coffea arabica / Coffea canephora।"
+      },
+      "ta": {
+        "commonName": "காபி (Kapi)",
+        "description": "காபி (Kapi) - அறிவியல் பெயர்: Coffea arabica / Coffea canephora."
+      },
+      "te": {
+        "commonName": "కాఫీ (Coffee)",
+        "description": "కాఫీ (Coffee) - శాస్త్రీయ నామం: Coffea arabica / Coffea canephora."
+      },
+      "ml": {
+        "commonName": "കാപ്പി (Kaappi)",
+        "description": "കാപ്പി (Kaappi) - ശാസ്ത്രീയ നാമം: Coffea arabica / Coffea canephora."
+      },
+      "mr": {
+        "commonName": "कॉफी (Coffee)",
+        "description": "कॉफी (Coffee) - शास्त्रीय नाव: Coffea arabica / Coffea canephora।"
+      },
+      "gu": {
+        "commonName": "કોફી (Coffee)",
+        "description": "કોફી (Coffee) - વૈજ્ઞાનિક નામ: Coffea arabica / Coffea canephora।"
+      },
+      "bn": {
+        "commonName": "কফি (Kofi)",
+        "description": "কফি (Kofi) - বৈজ্ঞানিক নাম: Coffea arabica / Coffea canephora।"
+      },
+      "pa": {
+        "commonName": "ਕੌਫੀ (Coffee)",
+        "description": "ਕੌਫੀ (Coffee) - ਵਿਗਿਆਨਕ ਨਾਮ: Coffea arabica / Coffea canephora।"
+      },
+      "as": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta - বৈজ্ঞানিক নাম: Coffea arabica / Coffea canephora।"
+      },
+      "or": {
+        "commonName": "କଫି (Kophi)",
+        "description": "କଫି (Kophi) - ବୈଜ୍ଞାନିକ ନାମ: Coffea arabica / Coffea canephora।"
+      },
+      "ur": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta - سائنسی نام: Coffea arabica / Coffea canephora۔"
+      },
+      "ks": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "kok": {
+        "commonName": "कॉफी (Coffee)",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "ne": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "sa": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "mai": {
+        "commonName": "कॉफ़ी (Coffee)",
+        "description": "कॉफ़ी (Coffee) (Coffea arabica / Coffea canephora)"
+      },
+      "mni": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "brx": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "doi": {
+        "commonName": "ਕੌਫੀ (Coffee)",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      },
+      "sat": {
+        "commonName": "Coffee / Arabica & Robusta",
+        "description": "Coffee / Arabica & Robusta (Coffea arabica / Coffea canephora)"
+      }
+    }
+  },
+  {
+    "id": "rubber",
+    "commonName": "Natural Rubber / Hevea",
+    "scientificName": "Hevea brasiliensis",
+    "family": "Euphorbiaceae",
+    "genus": "Hevea",
+    "species": "brasiliensis",
+    "category": "Plantation / Beverage",
+    "cropType": "Perennial",
+    "localNames": {
+      "hindi": "रबर (Rubber)",
+      "kannada": "ರಬ್ಬರ್ (Rubber)",
+      "tamil": "ரப்பர் (Rubber)",
+      "telugu": "రబ్బరు (Rabbaru)",
+      "marathi": "रबर (Rubber)",
+      "bengali": "রবার (Rabar)",
+      "gujarati": "રબર (Rabar)",
+      "punjabi": "ਰਬੜ (Rabad)",
+      "malayalam": "റബ്ബർ (Rubber)",
+      "odia": "ରବର (Rabara)"
+    },
+    "leafCharacteristics": "Alternate, spirally arranged, palmately trifoliolate leaves with 3 elliptic to lanceolate leaflets (10-25 cm) on long petioles (10-30 cm) with two glands at the apex; deciduous (winter wintering leaf shed).",
+    "stemCharacteristics": "Tall, straight, smooth, greyish-barked woody forest tree reaching 20 - 30 m height; bark contains extensive network of spiral laticifer vessels exuding white milky polyisoprene latex when tapped.",
+    "flowerCharacteristics": "Small, greenish-yellow, unisexual flowers borne in large axillary panicles; pungent odor.",
+    "fruitSeedCharacteristics": "Large, woody, 3-lobed capsule that dehisces explosively with a loud cracking noise when ripe; flinging 3 large, shiny, mottled brown, bean-like seeds up to 15 meters away.",
+    "growthHabit": "Perennial Tree / Shrub",
+    "distinguishingFeatures": "Straight grey trunk with spiral latex tapping cuts and collection spouts/cups, palmately trifoliolate leaves, explosive woody capsules, white milky liquid latex.",
+    "confusablePlants": [
+      {
+        "name": "Para Rubber vs Ficus elastica (Indian Rubber Tree)",
+        "distinction": "Ficus elastica has massive simple thick leathery leaves with a red stipule sheath and aerial prop roots, unlike trifoliolate deciduous true Hevea rubber."
+      }
+    ],
+    "season": "Perennial; continuous tapping throughout the year except during peak monsoon (if not rain-guarded) and leaf wintering (Jan-Feb)",
+    "climate": "Hot, humid tropical rainforest climate without prolonged dry season; high humidity (80%) and abundant sunshine",
+    "soil": "Deep, well-drained, porous lateritic and red alluvial soils on rolling terrain and hill slopes",
+    "preferredPh": "4.5 - 5.5 (acidic soils)",
+    "temperature": "25°C - 34°C",
+    "waterRequirements": "High (2000 - 3000 mm); well-distributed rainfall with no prolonged dry period",
+    "rainfall": "2000 - 4000 mm",
+    "sowingInformation": "Propagation via brown budgrafting or green budgrafting on polybag rootstocks (RRII-105 clone); plant at 4.9m x 4.9m (square) or 6.7m x 3.4m spacing",
+    "harvestingInformation": "Tapping begins when tree trunk reaches 50 cm girth at 125 cm height (around 7th year); thin shavings of bark cut at 30° angle to sever latex vessels; latex drips into coconut cup and coagulated into ribbed smoked sheets (RSS)",
+    "growthDuration": "Perennial (productive life 30-35 years; tapping begins at 7th year)",
+    "nutrientRequirements": "Per tree/year: N: 30-40 g, P2O5: 20-30 g, K2O: 30-40 g, Magnesium: 5 g",
+    "commonDiseases": [
+      {
+        "name": "Abnormal Leaf Fall",
+        "scientificPathogen": "Phytophthora botryosa / Phytophthora meadii",
+        "category": "fungal",
+        "symptoms": [
+          "Water-soaked lesions with drop of coagulated white latex on petioles during heavy monsoon; massive premature defoliation of green leaves"
+        ],
+        "prevention": [
+          "Aerial or ground prophylactic spray of Copper Oxychloride in mineral oil before South-West monsoon in May"
+        ],
+        "treatmentGuidance": [
+          "Foliar spray with Mancozeb @ 2.5g/L or 1% Bordeaux mixture"
+        ],
+        "severity": "severe"
+      },
+      {
+        "name": "Pink Disease",
+        "scientificPathogen": "Corticium salmonicolor",
+        "category": "fungal",
+        "symptoms": [
+          "Pink cobweb-like fungal crust on branch forks causing ring barking, dieback, and shoot death"
+        ],
+        "prevention": [
+          "Prune dead shoots and open up canopy"
+        ],
+        "treatmentGuidance": [
+          "Apply Bordeaux paste or Thiram paste to affected branch crotches"
+        ],
+        "severity": "severe"
+      }
+    ],
+    "commonPests": [
+      "Scale Insects",
+      "Mealybugs",
+      "Termites"
+    ],
+    "symptoms": [
+      "Bark damage and drying of tapping cut surfaces"
+    ],
+    "prevention": [
+      "Regular plantation weeding and ant control",
+      "Aerial or ground prophylactic spray of Copper Oxychloride in mineral oil before South-West monsoon in May",
+      "Prune dead shoots and open up canopy"
+    ],
+    "treatmentGuidance": [
+      "Apply Chlorpyrifos 20% EC around tree base for termites"
+    ],
+    "uses": [
+      "Automotive and aircraft tires, surgical gloves, condoms, conveyor belts, footwear soles, rubber foam mattresses",
+      "Rubber wood treated into durable eco-friendly timber furniture"
+    ],
+    "regions": [
+      "Kerala (leads India with over 75% of national natural rubber output - Kottayam, Pathanamthitta)",
+      "Tripura (2nd largest)",
+      "Tamil Nadu (Kanyakumari)",
+      "Assam",
+      "Meghalaya"
+    ],
+    "searchKeywords": [
+      "rubber",
+      "hevea",
+      "natural rubber",
+      "kottayam",
+      "hevea brasiliensis",
+      "plantation"
+    ],
+    "farmerTips": [
+      "Fixing a plastic rain-guard skirt above the tapping cut before the monsoon allows uninterrupted daily rubber tapping and latex collection throughout the 4 months of torrential rain."
+    ],
+    "iconType": "tree",
+    "subCategory": "Plantation & Beverages",
+    "description": "Straight grey trunk with spiral latex tapping cuts and collection spouts/cups, palmately trifoliolate leaves, explosive woody capsules, white milky liquid latex.",
+    "identificationFeatures": [
+      "Foliage: Alternate, spirally arranged, palmately trifoliolate leaves with 3 elliptic to lanceolate leaflets (10-25 cm) on long petioles (10-30 cm) with two glands at the apex; deciduous (winter wintering leaf shed).",
+      "Stem/Shoot: Tall, straight, smooth, greyish-barked woody forest tree reaching 20 - 30 m height; bark contains extensive network of spiral laticifer vessels exuding white milky polyisoprene latex when tapped.",
+      "Floral: Small, greenish-yellow, unisexual flowers borne in large axillary panicles; pungent odor.",
+      "Fruit/Seed: Large, woody, 3-lobed capsule that dehisces explosively with a loud cracking noise when ripe; flinging 3 large, shiny, mottled brown, bean-like seeds up to 15 meters away.",
+      "Diagnostic: Straight grey trunk with spiral latex tapping cuts and collection spouts/cups, palmately trifoliolate leaves, explosive woody capsules, white milky liquid latex."
+    ],
+    "nativeOrIntroduced": "cultivated",
+    "nativeRegions": [
+      "Kerala (leads India with over 75% of national natural rubber output - Kottayam, Pathanamthitta)",
+      "Tripura (2nd largest)",
+      "Tamil Nadu (Kanyakumari)",
+      "Assam",
+      "Meghalaya"
+    ],
+    "indianStates": [
+      "Kerala (leads India with over 75% of national natural rubber output - Kottayam, Pathanamthitta)",
+      "Tripura (2nd largest)",
+      "Tamil Nadu (Kanyakumari)",
+      "Assam",
+      "Meghalaya"
+    ],
+    "habitat": "Agricultural fields, cultivated lands across India",
+    "soilRequirements": "Deep, well-drained, porous lateritic and red alluvial soils on rolling terrain and hill slopes",
+    "temperatureRange": "25°C - 34°C",
+    "sunlightRequirements": "Full Sun (6-8 hours daily daylight)",
+    "propagation": "Propagation via brown budgrafting or green budgrafting on polybag rootstocks (RRII-105 clone); plant at 4.9m x 4.9m (square) or 6.7m x 3.4m spacing",
+    "cultivationInformation": "Propagation via brown budgrafting or green budgrafting on polybag rootstocks (RRII-105 clone); plant at 4.9m x 4.9m (square) or 6.7m x 3.4m spacing. Tapping begins when tree trunk reaches 50 cm girth at 125 cm height (around 7th year); thin shavings of bark cut at 30° angle to sever latex vessels; latex drips into coconut cup and coagulated into ribbed smoked sheets (RSS). Growth cycle: Perennial (productive life 30-35 years; tapping begins at 7th year). Fertilizer: Per tree/year: N: 30-40 g, P2O5: 20-30 g, K2O: 30-40 g, Magnesium: 5 g.",
+    "diseaseSymptoms": [
+      "Water-soaked lesions with drop of coagulated white latex on petioles during heavy monsoon; massive premature defoliation of green leaves",
+      "Pink cobweb-like fungal crust on branch forks causing ring barking, dieback, and shoot death"
+    ],
+    "treatment": [
+      "Apply Chlorpyrifos 20% EC around tree base for termites",
+      "Foliar spray with Mancozeb @ 2.5g/L or 1% Bordeaux mixture",
+      "Apply Bordeaux paste or Thiram paste to affected branch crotches"
+    ],
+    "toxicityWarning": "",
+    "edibleParts": [],
+    "economicImportance": "Extensively traded in APMC agricultural mandis across Indian states; vital for farmer livelihoods and regional food security.",
+    "synonyms": [
+      "Natural Rubber / Hevea",
+      "Hevea brasiliensis",
+      "rubber",
+      "hevea",
+      "natural rubber",
+      "kottayam",
+      "hevea brasiliensis",
+      "plantation"
+    ],
+    "identificationKeywords": [
+      "rubber",
+      "hevea",
+      "natural rubber",
+      "kottayam",
+      "hevea brasiliensis",
+      "plantation"
+    ],
+    "languages": {
+      "en": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Alternate, spirally arranged, palmately trifoliolate leaves with 3 elliptic to lanceolate leaflets (10-25 cm) on long petioles (10-30 cm) with two glands at the apex; deciduous (winter wintering leaf shed)."
+      },
+      "hi": {
+        "commonName": "रबर (Rubber)",
+        "description": "रबर (Rubber) - वैज्ञानिक नाम: Hevea brasiliensis।"
+      },
+      "kn": {
+        "commonName": "ರಬ್ಬರ್ (Rubber)",
+        "description": "ರಬ್ಬರ್ (Rubber) - ವೈಜ್ಞಾನಿಕ ಹೆಸರು: Hevea brasiliensis।"
+      },
+      "ta": {
+        "commonName": "ரப்பர் (Rubber)",
+        "description": "ரப்பர் (Rubber) - அறிவியல் பெயர்: Hevea brasiliensis."
+      },
+      "te": {
+        "commonName": "రబ్బరు (Rabbaru)",
+        "description": "రబ్బరు (Rabbaru) - శాస్త్రీయ నామం: Hevea brasiliensis."
+      },
+      "ml": {
+        "commonName": "റബ്ബർ (Rubber)",
+        "description": "റബ്ബർ (Rubber) - ശാസ്ത്രീയ നാമം: Hevea brasiliensis."
+      },
+      "mr": {
+        "commonName": "रबर (Rubber)",
+        "description": "रबर (Rubber) - शास्त्रीय नाव: Hevea brasiliensis।"
+      },
+      "gu": {
+        "commonName": "રબર (Rabar)",
+        "description": "રબર (Rabar) - વૈજ્ઞાનિક નામ: Hevea brasiliensis।"
+      },
+      "bn": {
+        "commonName": "রবার (Rabar)",
+        "description": "রবার (Rabar) - বৈজ্ঞানিক নাম: Hevea brasiliensis।"
+      },
+      "pa": {
+        "commonName": "ਰਬੜ (Rabad)",
+        "description": "ਰਬੜ (Rabad) - ਵਿਗਿਆਨਕ ਨਾਮ: Hevea brasiliensis।"
+      },
+      "as": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea - বৈজ্ঞানিক নাম: Hevea brasiliensis।"
+      },
+      "or": {
+        "commonName": "ରବର (Rabara)",
+        "description": "ରବର (Rabara) - ବୈଜ୍ଞାନିକ ନାମ: Hevea brasiliensis।"
+      },
+      "ur": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea - سائنسی نام: Hevea brasiliensis۔"
+      },
+      "ks": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "kok": {
+        "commonName": "रबर (Rubber)",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "ne": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "sa": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "mai": {
+        "commonName": "रबर (Rubber)",
+        "description": "रबर (Rubber) (Hevea brasiliensis)"
+      },
+      "mni": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "brx": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "doi": {
+        "commonName": "ਰਬੜ (Rabad)",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      },
+      "sat": {
+        "commonName": "Natural Rubber / Hevea",
+        "description": "Natural Rubber / Hevea (Hevea brasiliensis)"
+      }
+    }
+  }
+]
